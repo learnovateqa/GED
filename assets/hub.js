@@ -559,7 +559,7 @@
 
   /* ---------- Syllabus ---------- */
   function pageSyllabus() {
-    main.innerHTML = `${banner("🧭", "12-session syllabus", CFG.COURSE, "Prepared for Learnovate students by Ms. Maria.")}
+    main.innerHTML = `${banner("🧭", "12-session syllabus", CFG.COURSE, "Prepared for Learnovate students by Ms. Maria.", `<div class="row" style="margin-top:12px"><a class="btn primary sm" href="syllabus.pdf" target="_blank" rel="noopener">⬇️ Download the syllabus (PDF)</a></div>`)}
       <div class="box t-blue"><span class="lab">Course goal</span>${esc(COURSE.goal)}</div>
       <div class="sh"><span class="no">01</span><h2>By the end, you can</h2></div><ul>${COURSE.outcomes.map(o => `<li>${esc(o)}</li>`).join("")}</ul>
       <div class="sh"><span class="no">02</span><h2>The twelve sessions</h2></div>

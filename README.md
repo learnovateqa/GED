@@ -104,6 +104,10 @@ The site follows Ms. Maria's two student syllabi. These corrections and addition
 - S9: added mean, median, mode, range and percent change with the calculator.
 - (All Social Studies additions from S2 to S9 are *teaching judgment*.)
 
+## Syllabus documents
+
+`node tools/make_syllabus.js rla` (and `social-studies`) builds the printable student syllabus from `data.js`: `rla/syllabus.html` (A4 pages, importable into Canva) and a PDF. Copy the PDF to `rla/syllabus.pdf` for the download button on the Syllabus page.
+
 ## Adding a session
 
 1. Write the session source file with the quiz answers and keep it out of the repository (`private/source/…`).
