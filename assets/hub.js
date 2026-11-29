@@ -156,6 +156,12 @@
     return String(text).split("\n\n").map(p => {
       const lines = p.split("\n"), m = lines[0].match(/^\[(bar|line)\]\s*(.*)$/);
       if (m) { let unit = ""; const rows = lines.slice(1).filter(l => { const u = l.match(/^unit:\s*(.*)$/); if (u) { unit = u[1].trim(); return false; } return l.trim(); }).map(l => { const i = l.lastIndexOf(":"); return [l.slice(0, i).trim(), parseFloat(l.slice(i + 1).replace(/[^0-9.\-]/g, ""))]; }); return chartSVG(m[1], m[2], rows, unit); }
+      if (/^\[map\]/.test(lines[0])) {   /* a schematic shaded map: "Name: label : shade" lines (shade 1 = darkest), "key: a | b | c", "scale: …" */
+        let key = [], scale = ""; const regs = [];
+        lines.slice(1).forEach(l => { const k = l.match(/^key:\s*(.*)$/), sc = l.match(/^scale:\s*(.*)$/); if (k) key = k[1].split("|").map(x => x.trim()); else if (sc) scale = sc[1].trim(); else if (l.trim()) { const parts = l.split(":"); regs.push([parts[0].trim(), (parts[1] || "").trim(), +(parts[2] || 3)]); } });
+        return `<figure class="smap"><figcaption>${fmt(lines[0].replace(/^\[map\]\s*/, ""))}</figcaption><div class="sgrid">${regs.map(r => `<div class="sreg s${r[2]}"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join("")}</div>
+          <div class="skey">${key.map((k, i) => `<span><i class="s${i + 1}"></i>${esc(k)}</span>`).join("")}<span class="scomp">N ▲</span>${scale ? `<span class="sscale">${esc(scale)}</span>` : ""}</div></figure>`;
+      }
       if (lines.every(l => /^\|/.test(l.trim()))) { const rows = lines.map(l => l.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim())); return `<div class="scroll"><table class="tbl dtab"><thead><tr>${rows[0].map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; }
       return `<p>${fmt(p)}</p>`;
     }).join("");

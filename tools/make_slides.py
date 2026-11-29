@@ -15,12 +15,33 @@ def fmt(s):
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"\*([^*]+?)\*", r"<i>\1</i>", s)
     return s.replace("\n", "<br>")
+def passage(t):
+    """tables and maps in passages, as on the site (charts are written as a simple table here)"""
+    out = []
+    for part in t.split("\n\n"):
+        lines = part.split("\n")
+        if lines[0].startswith("[map]"):
+            key, scale, regs = [], "", []
+            for l in lines[1:]:
+                if l.startswith("key:"): key = [x.strip() for x in l[4:].split("|")]
+                elif l.startswith("scale:"): scale = l[6:].strip()
+                elif l.strip(): x = l.split(":"); regs.append((x[0].strip(), x[1].strip() if len(x) > 1 else "", int(x[2]) if len(x) > 2 else 3))
+            shade = {1: "background:#1f5c38;color:#fff", 2: "background:#7fbf95", 3: "background:#e3f3e8"}
+            out.append(f'<div style="text-align:center;font-weight:700">{html.escape(lines[0][5:].strip())}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0">' + "".join(f'<div style="{shade[r[2]]};border-radius:10px;padding:14px;text-align:center"><b>{html.escape(r[0])}</b><br>{html.escape(r[1])}</div>' for r in regs) + '</div><div style="font-size:24px">' + " · ".join(f"{i+1 and ['■ dark','■ medium','□ light'][i]}: {html.escape(k)}" for i, k in enumerate(key)) + f" · N ▲ · {html.escape(scale)}</div>")
+        elif re.match(r"^\[(bar|line)\]", lines[0]):
+            rows = [l.rsplit(":", 1) for l in lines[1:] if l.strip() and not l.startswith("unit:")]
+            out.append(f'<b>{html.escape(re.sub(r"^\[(bar|line)\]\s*", "", lines[0]))}</b><table>' + "".join(f"<tr><td>{html.escape(a)}</td><td>{html.escape(v.strip())}</td></tr>" for a, v in rows) + "</table>")
+        elif all(l.strip().startswith("|") for l in lines):
+            rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines]
+            out.append("<table><tr>" + "".join(f"<th>{fmt(c)}</th>" for c in rows[0]) + "</tr>" + "".join("<tr>" + "".join(f"<td>{fmt(c)}</td>" for c in r) + "</tr>" for r in rows[1:]) + "</table>")
+        else: out.append(fmt(part))
+    return "<br>".join(out)
 def block(b):
     if "p" in b: return f"<p>{fmt(b['p'])}</p>"
     if "list" in b: return "<ul>" + "".join(f"<li>{fmt(x)}</li>" for x in b["list"]) + "</ul>"
     if "steps" in b: return "<ol>" + "".join(f"<li>{fmt(x)}</li>" for x in b["steps"]) + "</ol>"
     if "flow" in b: return '<div class="flow">' + '<i>→</i>'.join(f"<span>{html.escape(x)}</span>" for x in b["flow"]) + "</div>"
-    if "passage" in b: return f'<div class="pass"><b class="lab">{html.escape(b.get("title","Passage"))}</b>{fmt(b["passage"])}</div>'
+    if "passage" in b: return f'<div class="pass"><b class="lab">{html.escape(b.get("title","Passage"))}</b>{passage(b["passage"])}</div>'
     if "question" in b: return f"<p><b>Question:</b> {fmt(b['question'])}</p>"
     if "weak" in b: return f'<div class="box weak"><b class="lab">X Weak {html.escape(b.get("label","answer"))}</b>{fmt(b["weak"])}' + (f'<small>{fmt(b["note"])}</small>' if b.get("note") else "") + "</div>"
     if "strong" in b: return f'<div class="box strong"><b class="lab">✓ Strong {html.escape(b.get("label","answer"))}</b>{fmt(b["strong"])}' + (f'<small>{fmt(b["note"])}</small>' if b.get("note") else "") + "</div>"

@@ -1,0 +1,1559 @@
+{
+ "n": 4,
+ "title": "U.S. History: Major Events & Historical Reasoning",
+ "minutes": 120,
+ "intro": "You study four eras of U.S. history: the founding, the Civil War and Reconstruction, industrialization and the Progressive Era, and the 20th century. You learn two thinking tools, CAUSE → EVENT → EFFECT and EVENT → CHANGE → CONSEQUENCE, and use them to read passages and timelines. History on the GED is about relationships, not just dates.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "History is about relationships, not just dates.",
+   "sub": "U.S. History: Major Events & Historical Reasoning"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Name** four eras of U.S. history.",
+      "**Explain** causes and effects of major events.",
+      "**Use** two reasoning models.",
+      "**Find** the evidence that proves your answer."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two thinking tools",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Model 1",
+       "Model 2"
+      ],
+      "rows": [
+       [
+        "CAUSE: what made it happen?",
+        "EVENT: what happened?"
+       ],
+       [
+        "EVENT: what happened?",
+        "CHANGE: what was different after?"
+       ],
+       [
+        "EFFECT: what came after?",
+        "CONSEQUENCE: what did it lead to?"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Four eras",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Era",
+       "Key events",
+       "Why it matters"
+      ],
+      "rows": [
+       [
+        "Founding (1770s–1790s)",
+        "Revolution, Declaration, Constitution",
+        "a new nation and government"
+       ],
+       [
+        "Civil War & Reconstruction (1860s–1870s)",
+        "war, emancipation, 13th–15th",
+        "slavery ended; rights redefined"
+       ],
+       [
+        "Industrial & Progressive (1870s–1910s)",
+        "factories, cities, immigration, reform",
+        "a new economy; government steps in"
+       ],
+       [
+        "20th century (1910s–1960s)",
+        "Depression, World Wars, civil rights",
+        "bigger government, world power, more rights"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The American Revolution",
+   "blocks": [
+    {
+     "flow": [
+      "British taxes, no representation",
+      "Protest",
+      "War 1775–1783",
+      "Independence"
+     ]
+    },
+    {
+     "tip": "The test cares about “no representation → resistance”, not the name of each tax."
+    }
+   ]
+  },
+  {
+   "h": "The Declaration, 1776",
+   "blocks": [
+    {
+     "p": "“…all men are created equal… with certain unalienable Rights… Life, Liberty and the pursuit of Happiness.”"
+    },
+    {
+     "tip": "In 1776 these words did not apply to enslaved people, Native Americans or women. Later movements used them to demand equality."
+    }
+   ]
+  },
+  {
+   "h": "Westward expansion",
+   "blocks": [
+    {
+     "flow": [
+      "Land and gold",
+      "Settlers move west",
+      "Native nations lose land",
+      "Debate: slavery in new states?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why the Civil War happened",
+   "blocks": [
+    {
+     "flow": [
+      "Slavery and its expansion",
+      "Sectional conflict",
+      "Secession after 1860",
+      "War 1861–1865"
+     ]
+    },
+    {
+     "remember": "The central issue was **slavery**."
+    }
+   ]
+  },
+  {
+   "h": "Proclamation ≠ 13th Amendment",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Emancipation Proclamation (1863)",
+       "13th Amendment (1865)"
+      ],
+      "rows": [
+       [
+        "a wartime order by Lincoln",
+        "a change to the Constitution"
+       ],
+       [
+        "freed people in areas in rebellion",
+        "ended slavery everywhere"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "13 · 14 · 15",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Amendment",
+       "Year",
+       "Key word"
+      ],
+      "rows": [
+       [
+        "13th",
+        "1865",
+        "FREE: slavery abolished"
+       ],
+       [
+        "14th",
+        "1868",
+        "CITIZEN: citizenship, equal protection"
+       ],
+       [
+        "15th",
+        "1870",
+        "VOTE: not denied because of race"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Rights on paper vs. in life",
+   "blocks": [
+    {
+     "weak": "15th Amendment (1870): the vote cannot be denied because of race.",
+     "label": "on paper"
+    },
+    {
+     "strong": "Poll taxes and literacy tests blocked many Black voters for decades.",
+     "label": "in practice"
+    },
+    {
+     "tip": "The answer is usually about enforcement, barriers or resistance."
+    }
+   ]
+  },
+  {
+   "h": "Industry → cities → reform",
+   "blocks": [
+    {
+     "flow": [
+      "Factories",
+      "Urbanization",
+      "Immigration",
+      "Problems",
+      "Progressive reform"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Push and pull",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Push (leave)",
+       "Pull (come)"
+      ],
+      "rows": [
+       [
+        "poverty, crop failure",
+        "factory jobs, wages"
+       ],
+       [
+        "persecution",
+        "freedom"
+       ],
+       [
+        "war",
+        "family already there"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Votes for women",
+   "blocks": [
+    {
+     "flow": [
+      "Suffrage movement",
+      "19th Amendment, 1920",
+      "Women can vote nationwide"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Depression and New Deal",
+   "blocks": [
+    {
+     "flow": [
+      "Weak economy, risky credit",
+      "Crash, 1929",
+      "Bank failures, mass unemployment",
+      "New Deal: relief, recovery, reform"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "World Wars",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "WWI (U.S. 1917–18)",
+       "WWII (U.S. 1941–45)"
+      ],
+      "rows": [
+       [
+        "U.S. enters",
+        "attacks on shipping",
+        "Pearl Harbor, 1941"
+       ],
+       [
+        "After",
+        "League of Nations (no U.S.)",
+        "United Nations; Cold War"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Civil Rights Movement",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Year",
+       "Event"
+      ],
+      "rows": [
+       [
+        "1954",
+        "Brown v. Board of Education"
+       ],
+       [
+        "1955–56",
+        "Montgomery Bus Boycott"
+       ],
+       [
+        "1964",
+        "Civil Rights Act"
+       ],
+       [
+        "1965",
+        "Voting Rights Act"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Six traps",
+   "blocks": [
+    {
+     "list": [
+      "Cause and effect flipped",
+      "True, but not the answer",
+      "A famous name in the option",
+      "Your own knowledge, not the passage",
+      "Extreme words: always, never",
+      "Missing “mainly”, “best explains”"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "What happened? Why? What changed? What did it lead to? What evidence proves it?"
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 5: Economics."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "History on the GED",
+   "blocks": [
+    {
+     "p": "U.S. History is about **20%** of the Social Studies test, and civics questions often use the same history. You will rarely be asked “what year did this happen?” You will be asked **why** it happened, **what changed**, and **which line proves it**."
+    },
+    {
+     "table": {
+      "head": [
+       "Model 1",
+       "Model 2"
+      ],
+      "rows": [
+       [
+        "CAUSE: What made it happen?",
+        "EVENT: What happened?"
+       ],
+       [
+        "EVENT: What happened?",
+        "CHANGE: What was different after?"
+       ],
+       [
+        "EFFECT: What happened afterward?",
+        "CONSEQUENCE: What did that difference lead to?"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "History is about **relationships**, not just dates."
+    }
+   ]
+  },
+  {
+   "h": "1 · The founding era (1770s–1790s)",
+   "blocks": [
+    {
+     "flow": [
+      "British taxes and trade rules, with no colonial representation in Parliament",
+      "Protest and resistance",
+      "Revolutionary War, 1775–1783",
+      "Independence"
+     ]
+    },
+    {
+     "p": "In **1776** the colonies declared independence. The Declaration said that rights come first and that government exists by the **consent of the governed**. With help from France, the colonies won, and Britain recognized U.S. independence in **1783**."
+    },
+    {
+     "p": "The first government, under the **Articles of Confederation**, was too weak. The **Constitution** (1787) created a stronger but limited national government, and the **Bill of Rights** (1791) protected individual freedoms."
+    },
+    {
+     "tip": "In 1776, “all men are created equal” did not apply to enslaved people, Native Americans or women. Later movements used these words to demand equal rights."
+    }
+   ]
+  },
+  {
+   "h": "2 · Westward expansion",
+   "blocks": [
+    {
+     "p": "In the 1800s, the United States grew west through land purchases, wars and treaties. Settlers moved for **land**, **gold** and **opportunity**. Railroads sped up settlement."
+    },
+    {
+     "table": {
+      "head": [
+       "Effects",
+       ""
+      ],
+      "rows": [
+       [
+        "Native American nations",
+        "lost most of their land, often through broken treaties and forced removal"
+       ],
+       [
+        "The economy",
+        "new farms, mines and railroads"
+       ],
+       [
+        "Politics",
+        "a fierce debate over whether slavery could spread into new territories"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "3 · The Civil War and Reconstruction (1860s–1870s)",
+   "blocks": [
+    {
+     "flow": [
+      "Slavery and the fight over its expansion",
+      "Sectional conflict",
+      "Southern states secede after the 1860 election",
+      "Civil War, 1861–1865"
+     ]
+    },
+    {
+     "p": "**Slavery** was the central cause. You may read that the war was about “states' rights”; the right most in dispute was the right to hold people in slavery and to extend slavery into new territory."
+    },
+    {
+     "table": {
+      "head": [
+       "Emancipation Proclamation",
+       "13th Amendment"
+      ],
+      "rows": [
+       [
+        "took effect January 1, 1863",
+        "ratified December 1865"
+       ],
+       [
+        "a wartime order by President Lincoln",
+        "a permanent change to the Constitution"
+       ],
+       [
+        "declared enslaved people in areas in rebellion free; did not apply to loyal border states",
+        "abolished slavery throughout the United States"
+       ],
+       [
+        "allowed Black men to serve in the Union army and navy",
+        "gave Congress power to enforce it"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Amendment",
+       "Year",
+       "What it did"
+      ],
+      "rows": [
+       [
+        "13th",
+        "1865",
+        "FREE: abolished slavery"
+       ],
+       [
+        "14th",
+        "1868",
+        "CITIZEN: citizenship for all persons born or naturalized in the U.S.; due process and equal protection"
+       ],
+       [
+        "15th",
+        "1870",
+        "VOTE: the vote cannot be denied because of race, color or previous servitude"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Reconstruction** brought real gains (Black men voted and held office; new schools). But violence, the end of federal enforcement, poll taxes, literacy tests and segregation laws rolled many gains back."
+    },
+    {
+     "remember": "A right written in law and a right actually enjoyed are different. The GED asks about that gap."
+    }
+   ]
+  },
+  {
+   "h": "4 · Industrialization, immigration and reform (1870s–1910s)",
+   "blocks": [
+    {
+     "flow": [
+      "Factories, machines, railroads",
+      "Millions of new jobs in cities",
+      "Urbanization and immigration",
+      "Crowded housing, unsafe work, child labor",
+      "Progressive reform"
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Push factors (reasons to leave)",
+       "Pull factors (reasons to come)"
+      ],
+      "rows": [
+       [
+        "poverty, hunger, crop failure",
+        "factory jobs and higher wages"
+       ],
+       [
+        "no land or work",
+        "land in some regions"
+       ],
+       [
+        "religious or political persecution",
+        "religious and political freedom"
+       ],
+       [
+        "war and violence",
+        "family and community already there"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**The Progressive Era:** journalists and reformers exposed unsafe factories, child labor, unsafe food and corruption. New laws brought workplace safety rules, food and drug inspection, and limits on big business. Government was now expected to protect workers and consumers."
+    },
+    {
+     "p": "**Women's suffrage:** after decades of activism, the **19th Amendment (1920)** said the right to vote cannot be denied because of sex."
+    }
+   ]
+  },
+  {
+   "h": "5 · The 20th century",
+   "blocks": [
+    {
+     "p": "**The Great Depression:** after the stock market crash of **1929**, banks failed and unemployment rose to about **one in four** workers. The **Dust Bowl** (drought plus farming practices) made life harder for farm families, but it did not cause the financial collapse."
+    },
+    {
+     "p": "**The New Deal** (from 1933): relief (jobs and aid), recovery (support for banks, farms and industry) and reform (bank rules, **Social Security**, labor rights). The federal government's role grew permanently."
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "World War I (U.S. 1917–1918)",
+       "World War II (U.S. 1941–1945)"
+      ],
+      "rows": [
+       [
+        "Why the U.S. entered",
+        "attacks on shipping ended neutrality",
+        "the attack on Pearl Harbor, December 1941"
+       ],
+       [
+        "At home",
+        "war production; women in new jobs",
+        "full employment; rationing; incarceration of Japanese Americans"
+       ],
+       [
+        "After",
+        "League of Nations formed without the U.S.",
+        "the U.S. a superpower; the United Nations; the Cold War"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Civil Rights Movement",
+       ""
+      ],
+      "rows": [
+       [
+        "1954",
+        "Brown v. Board of Education: segregated public schools are unconstitutional"
+       ],
+       [
+        "1955–1956",
+        "Montgomery Bus Boycott, after Rosa Parks' arrest; Dr. Martin Luther King Jr. becomes a national leader"
+       ],
+       [
+        "1964",
+        "Civil Rights Act: bans discrimination in public places, jobs and federally funded programs"
+       ],
+       [
+        "1965",
+        "Voting Rights Act: outlaws discriminatory voting practices"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "6 · The history detective and the traps",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Ask",
+       ""
+      ],
+      "rows": [
+       [
+        "WHO?",
+        "Who made this source, and who is it about?"
+       ],
+       [
+        "WHEN?",
+        "What era? What came before?"
+       ],
+       [
+        "WHY?",
+        "Why did it happen, and why was this written?"
+       ],
+       [
+        "WHAT CHANGED?",
+        "What was different after?"
+       ],
+       [
+        "THE EVIDENCE?",
+        "Which line proves my answer?"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "**Six traps:** cause and effect flipped · true but not the answer · the famous-name magnet · answering from memory instead of the passage · extreme words (always, never) · ignoring key words (mainly, best explains). Also: two things in the same decade do not prove one caused the other."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "cause",
+   "what made something happen"
+  ],
+  [
+   "effect",
+   "what happened as a result"
+  ],
+  [
+   "consequence",
+   "a later result of a change"
+  ],
+  [
+   "era",
+   "a period of history"
+  ],
+  [
+   "independence",
+   "freedom from control by another country"
+  ],
+  [
+   "secession",
+   "states leaving the Union"
+  ],
+  [
+   "emancipation",
+   "freeing people from slavery"
+  ],
+  [
+   "Reconstruction",
+   "the period after the Civil War when the South was rebuilt and rights were redefined"
+  ],
+  [
+   "industrialization",
+   "the growth of factories and machine production"
+  ],
+  [
+   "urbanization",
+   "the growth of cities as people move to them"
+  ],
+  [
+   "immigration",
+   "moving into a new country to live"
+  ],
+  [
+   "suffrage",
+   "the right to vote"
+  ],
+  [
+   "Progressive Era",
+   "a time of reforms to fix problems of industry and cities"
+  ],
+  [
+   "New Deal",
+   "government programs in the 1930s to fight the Great Depression"
+  ],
+  [
+   "segregation",
+   "separating people by race by law or custom"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Eras",
+   "type": "drag",
+   "q": "Which era?",
+   "items": [
+    "the Declaration of Independence",
+    "the Emancipation Proclamation",
+    "factories and tenements",
+    "the New Deal"
+   ],
+   "targets": [
+    "Founding",
+    "Civil War & Reconstruction",
+    "Industrial & Progressive",
+    "20th century"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "1776, 1863, the late 1800s, the 1930s."
+  },
+  {
+   "level": "easy",
+   "skill": "Cause and effect",
+   "type": "drag",
+   "q": "Cause or effect?",
+   "items": [
+    "British taxes without colonial representation",
+    "the colonies declared independence",
+    "factory jobs in cities",
+    "rapid growth of cities"
+   ],
+   "targets": [
+    "Cause",
+    "Effect"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Taxes without representation led to independence. Factory jobs led to city growth."
+  },
+  {
+   "level": "easy",
+   "skill": "Amendments",
+   "type": "drag",
+   "q": "Match the amendment.",
+   "items": [
+    "abolished slavery",
+    "citizenship and equal protection",
+    "voting not denied because of race",
+    "women's right to vote"
+   ],
+   "targets": [
+    "13th",
+    "14th",
+    "15th",
+    "19th"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "13 · 14 · 15 = free · citizen · vote. The 19th (1920) is women's suffrage."
+  },
+  {
+   "level": "easy",
+   "skill": "Timelines",
+   "type": "drag",
+   "q": "Put the events in order.",
+   "items": [
+    "American Revolution",
+    "Civil War",
+    "Great Depression",
+    "Civil Rights Act"
+   ],
+   "targets": [
+    "1st",
+    "2nd",
+    "3rd",
+    "4th"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "1775–83, 1861–65, 1930s, 1964."
+  },
+  {
+   "level": "easy",
+   "skill": "Immigration",
+   "type": "drag",
+   "q": "Push factor or pull factor?",
+   "items": [
+    "crop failure at home",
+    "factory jobs in America",
+    "religious persecution",
+    "family already living in America"
+   ],
+   "targets": [
+    "Push",
+    "Pull"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Push factors are problems at home. Pull factors are attractions in the new country."
+  },
+  {
+   "level": "guided",
+   "skill": "Civil War",
+   "type": "mc",
+   "q": "What was the central cause of the Civil War?",
+   "options": [
+    "slavery and whether it could spread to new territories",
+    "taxes on tea",
+    "the Great Depression",
+    "World War I"
+   ],
+   "answer": 0,
+   "why": "Slavery and its expansion were at the center of the conflict."
+  },
+  {
+   "level": "guided",
+   "skill": "Civil War",
+   "type": "mc",
+   "q": "How was the 13th Amendment different from the Emancipation Proclamation?",
+   "options": [
+    "It only applied to areas in rebellion.",
+    "It was a wartime order.",
+    "It gave women the vote.",
+    "It ended slavery everywhere in the U.S., permanently."
+   ],
+   "answer": 3,
+   "why": "The Proclamation was a wartime order for areas in rebellion. The 13th Amendment ended slavery everywhere."
+  },
+  {
+   "level": "guided",
+   "skill": "Primary sources",
+   "type": "mc",
+   "ptitle": "Declaration of Independence, 1776",
+   "passage": "“He has refused his Assent to Laws, the most wholesome and necessary for the public good.” … “For imposing Taxes on us without our Consent.”",
+   "q": "What is the purpose of these lines?",
+   "options": [
+    "to praise the king",
+    "to describe the Constitution",
+    "to list complaints against the British king",
+    "to end slavery"
+   ],
+   "answer": 2,
+   "why": "The Declaration lists grievances (complaints) against the king to justify independence."
+  },
+  {
+   "level": "guided",
+   "skill": "Cause and effect",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "Between 1870 and 1910 the number of Americans living in cities grew enormously. Factory owners advertised for workers, and railroads made travel cheaper. Newcomers found jobs, but also crowded housing, unsafe water and long working hours. By 1900, reformers were demanding laws to fix conditions that city governments had not been able to manage.",
+   "q": "Why did reformers demand new laws by 1900?",
+   "options": [
+    "Railroads had made travel too expensive.",
+    "City conditions had become more than local governments could handle.",
+    "Factory owners had stopped hiring.",
+    "People were leaving cities for farms."
+   ],
+   "answer": 1,
+   "why": "The last sentence: conditions “that city governments had not been able to manage.”"
+  },
+  {
+   "level": "guided",
+   "skill": "Cause and effect",
+   "type": "mc",
+   "again": true,
+   "q": "Which option reverses what the passage says?",
+   "options": [
+    "Railroads made travel more expensive.",
+    "Cities grew between 1870 and 1910.",
+    "Factory owners advertised for workers.",
+    "Housing was crowded."
+   ],
+   "answer": 0,
+   "why": "The passage says railroads made travel cheaper."
+  },
+  {
+   "level": "application",
+   "skill": "Rights in practice",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "The 15th Amendment (1870) said the right to vote could not be denied because of race. Yet by 1900, in several Southern states, very few Black men were registered to vote. Poll taxes, literacy tests and violence kept many away from the polls.",
+   "q": "What best explains the gap between the amendment and what happened?",
+   "options": [
+    "The amendment was never ratified.",
+    "Black men did not want to vote.",
+    "The 15th Amendment was about taxes.",
+    "Barriers and resistance blocked the right in practice."
+   ],
+   "answer": 3,
+   "why": "When a right exists on paper but not in life, look for barriers, weak enforcement or resistance."
+  },
+  {
+   "level": "application",
+   "skill": "20th century",
+   "type": "drag",
+   "q": "Put the Great Depression story in order.",
+   "items": [
+    "risky speculation and buying stock on credit",
+    "the stock market crash of 1929",
+    "bank failures and mass unemployment",
+    "the New Deal"
+   ],
+   "targets": [
+    "Cause",
+    "Event",
+    "Effect",
+    "Government response"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Cause → event → effect → response."
+  },
+  {
+   "level": "application",
+   "skill": "Charts",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] U.S. unemployment rate, estimates (%)\n1929: 3\n1931: 16\n1933: 25\n1937: 14\n1941: 10\nunit: %",
+   "q": "What does the chart show?",
+   "options": [
+    "Unemployment fell every year.",
+    "Unemployment was highest in 1941.",
+    "Unemployment rose sharply from 1929 to 1933, then fell but stayed high.",
+    "Unemployment did not change."
+   ],
+   "answer": 2,
+   "why": "It climbs from 3% to 25%, then falls to 10% by 1941, still well above 1929."
+  },
+  {
+   "level": "application",
+   "skill": "Charts",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "In 1933, about one in {0} workers had no job.",
+   "blanks": [
+    {
+     "accept": [
+      "4",
+      "four"
+     ]
+    }
+   ],
+   "why": "25% = one quarter = one in four."
+  },
+  {
+   "level": "application",
+   "skill": "Civil rights",
+   "type": "drag",
+   "q": "Match the date to the event.",
+   "items": [
+    "Brown v. Board of Education",
+    "Montgomery Bus Boycott begins",
+    "Civil Rights Act",
+    "Voting Rights Act"
+   ],
+   "targets": [
+    "1954",
+    "1955",
+    "1964",
+    "1965"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Court ruling, boycott, then two federal laws."
+  },
+  {
+   "level": "challenge",
+   "skill": "Traps",
+   "type": "mc",
+   "q": "A student says: “The Civil War caused the conflict over slavery.” What is the error?",
+   "options": [
+    "The dates are wrong.",
+    "Cause and effect are flipped.",
+    "It uses an extreme word.",
+    "It is about the wrong era."
+   ],
+   "answer": 1,
+   "why": "The conflict over slavery caused the war, not the other way round."
+  },
+  {
+   "level": "challenge",
+   "skill": "Reasoning models",
+   "type": "drag",
+   "q": "Use EVENT → CHANGE → CONSEQUENCE for the New Deal.",
+   "items": [
+    "The government creates relief, recovery and reform programs.",
+    "The federal government takes a bigger role in the economy.",
+    "Programs like Social Security still exist today."
+   ],
+   "targets": [
+    "Event",
+    "Change",
+    "Consequence"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "What happened, what was different after, what it led to."
+  },
+  {
+   "level": "challenge",
+   "skill": "Primary sources",
+   "type": "mc",
+   "ptitle": "Letter from an immigrant, 1905 (adapted)",
+   "passage": "“There was no land for us at home, and the harvest failed two years running. Here my brother found work in a shoe factory the week we arrived. We share two rooms with another family, but there is bread on the table.”",
+   "q": "Which push factor does the writer give?",
+   "options": [
+    "no land and failed harvests at home",
+    "work in a shoe factory",
+    "sharing two rooms",
+    "bread on the table"
+   ],
+   "answer": 0,
+   "why": "Push factors are reasons to leave home: no land and failed harvests."
+  },
+  {
+   "level": "challenge",
+   "skill": "Primary sources",
+   "type": "mc",
+   "again": true,
+   "q": "What does “We share two rooms with another family” show about city life?",
+   "options": [
+    "Immigrants were wealthy.",
+    "Cities had too many empty houses.",
+    "Factories provided free homes.",
+    "Housing for new immigrants was crowded."
+   ],
+   "answer": 3,
+   "why": "Two families in two rooms shows crowded housing, a common problem of rapid urbanization."
+  },
+  {
+   "level": "challenge",
+   "skill": "20th century",
+   "type": "mc",
+   "q": "Which best explains why the United States entered World War II?",
+   "options": [
+    "The stock market crashed.",
+    "The 19th Amendment passed.",
+    "Japan attacked Pearl Harbor in December 1941.",
+    "The League of Nations asked it to."
+   ],
+   "answer": 2,
+   "why": "The attack on Pearl Harbor brought the U.S. into the war."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Reasoning models",
+   "type": "mc",
+   "q": "In CAUSE → EVENT → EFFECT, the effect is:",
+   "options": [
+    "what happened afterward",
+    "what made it happen",
+    "the date",
+    "the place"
+   ]
+  },
+  {
+   "skill": "Reasoning models",
+   "type": "drag",
+   "q": "Use EVENT → CHANGE → CONSEQUENCE.",
+   "items": [
+    "The 19th Amendment is ratified (1920).",
+    "Women can vote in every state.",
+    "More women run for and win public office."
+   ],
+   "targets": [
+    "Event",
+    "Change",
+    "Consequence"
+   ]
+  },
+  {
+   "skill": "Founding",
+   "type": "mc",
+   "q": "Which was a main cause of the American Revolution?",
+   "options": [
+    "the Civil War",
+    "industrialization",
+    "the Great Depression",
+    "British taxes without colonial representation"
+   ]
+  },
+  {
+   "skill": "Founding",
+   "type": "mc",
+   "ptitle": "Declaration of Independence, 1776",
+   "passage": "“…That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government…”",
+   "q": "What does this passage claim?",
+   "options": [
+    "People must always obey the king.",
+    "Government should have no limits.",
+    "People have the right to change a government that destroys their rights.",
+    "Only kings can make laws."
+   ]
+  },
+  {
+   "skill": "Founding",
+   "type": "mc",
+   "again": true,
+   "q": "This idea most directly justified:",
+   "options": [
+    "the New Deal",
+    "the colonies breaking away from Britain",
+    "the Civil Rights Act",
+    "westward expansion"
+   ]
+  },
+  {
+   "skill": "Timelines",
+   "type": "drag",
+   "q": "Put the events in order.",
+   "items": [
+    "Declaration of Independence",
+    "Emancipation Proclamation",
+    "19th Amendment",
+    "Civil Rights Act"
+   ],
+   "targets": [
+    "1776",
+    "1863",
+    "1920",
+    "1964"
+   ]
+  },
+  {
+   "skill": "Westward expansion",
+   "type": "mc",
+   "q": "What was one major effect of westward expansion on Native American nations?",
+   "options": [
+    "They lost most of their land.",
+    "They gained new land in the East.",
+    "They were given the vote in 1870.",
+    "They were not affected."
+   ]
+  },
+  {
+   "skill": "Westward expansion",
+   "type": "mc",
+   "q": "Why did westward expansion increase conflict between North and South?",
+   "options": [
+    "They disagreed about railroads only.",
+    "They both wanted gold in the East.",
+    "They disagreed about the 19th Amendment.",
+    "They disagreed about whether slavery could spread into new territories."
+   ]
+  },
+  {
+   "skill": "Civil War",
+   "type": "mc",
+   "q": "What happened right before the Civil War began?",
+   "options": [
+    "The 13th Amendment was ratified.",
+    "Reconstruction ended.",
+    "Southern states seceded after the 1860 election.",
+    "The New Deal began."
+   ]
+  },
+  {
+   "skill": "Civil War",
+   "type": "mc",
+   "ptitle": "Emancipation Proclamation, 1863",
+   "passage": "“…all persons held as slaves within any State or designated part of a State, the people whereof shall then be in rebellion against the United States, shall be then, thenceforward, and forever free…”",
+   "q": "Which enslaved people did the Proclamation declare free?",
+   "options": [
+    "those in every state",
+    "those in areas in rebellion against the United States",
+    "those in the North only",
+    "no one"
+   ]
+  },
+  {
+   "skill": "Civil War",
+   "type": "mc",
+   "again": true,
+   "q": "Why was the 13th Amendment still needed after the Proclamation?",
+   "options": [
+    "The Proclamation did not end slavery everywhere or permanently.",
+    "The Proclamation was never issued.",
+    "The 13th Amendment gave women the vote.",
+    "Slavery had already ended."
+   ]
+  },
+  {
+   "skill": "Amendments",
+   "type": "drag",
+   "q": "Free, citizen or vote?",
+   "items": [
+    "13th Amendment",
+    "14th Amendment",
+    "15th Amendment"
+   ],
+   "targets": [
+    "Free",
+    "Citizen",
+    "Vote"
+   ]
+  },
+  {
+   "skill": "Rights in practice",
+   "type": "mc",
+   "q": "Which kept many Black citizens from voting after the 15th Amendment?",
+   "options": [
+    "the Bill of Rights",
+    "the New Deal",
+    "the Emancipation Proclamation",
+    "poll taxes and literacy tests"
+   ]
+  },
+  {
+   "skill": "Rights in practice",
+   "type": "hotspot",
+   "ptitle": "Passage",
+   "q": "Tap the sentence that shows a gap between a right on paper and in practice.",
+   "sentences": [
+    "The 14th Amendment promised equal protection of the laws.",
+    "Yet for decades, many states kept laws that separated people by race in schools, trains and restaurants.",
+    "Reformers challenged these laws in court.",
+    "In 1954 the Supreme Court ruled school segregation unconstitutional."
+   ]
+  },
+  {
+   "skill": "Industrialization",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "Factories offered thousands of jobs in Chicago, so families arrived from farms and from Europe. The city's population grew from about 300,000 in 1870 to over 1.6 million by 1900. Many lived in tenements without clean water.",
+   "q": "What was a cause of Chicago's growth?",
+   "options": [
+    "clean water",
+    "farm work",
+    "factory jobs",
+    "tenements"
+   ]
+  },
+  {
+   "skill": "Industrialization",
+   "type": "mc",
+   "again": true,
+   "q": "What was an effect of fast growth?",
+   "options": [
+    "fewer factories",
+    "crowded housing without clean water",
+    "lower population",
+    "more farms in the city"
+   ]
+  },
+  {
+   "skill": "Industrialization",
+   "type": "fill",
+   "again": true,
+   "q": "Use the passage.",
+   "text": "By 1900, Chicago had over {0} million people.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Immigration",
+   "type": "drag",
+   "q": "Push or pull?",
+   "items": [
+    "war at home",
+    "higher wages",
+    "no land to farm",
+    "religious freedom"
+   ],
+   "targets": [
+    "Push",
+    "Pull"
+   ]
+  },
+  {
+   "skill": "Progressive Era",
+   "type": "mc",
+   "q": "What did Progressive reformers want?",
+   "options": [
+    "laws to fix unsafe work, child labor and unsafe food",
+    "more child labor",
+    "an end to all government",
+    "the return of slavery"
+   ]
+  },
+  {
+   "skill": "Progressive Era",
+   "type": "mc",
+   "q": "How did the government's role change in the Progressive Era?",
+   "options": [
+    "It stopped making laws.",
+    "It sold all factories.",
+    "It banned cities.",
+    "It began protecting workers and consumers."
+   ]
+  },
+  {
+   "skill": "20th century",
+   "type": "mc",
+   "q": "Which was NOT a cause of the Great Depression?",
+   "options": [
+    "risky stock buying on credit",
+    "bank failures",
+    "the Dust Bowl",
+    "falling spending"
+   ]
+  },
+  {
+   "skill": "20th century",
+   "type": "drag",
+   "q": "Relief, recovery or reform?",
+   "items": [
+    "jobs programs for the unemployed",
+    "support to restart farms and industry",
+    "new rules for banks and Social Security"
+   ],
+   "targets": [
+    "Relief",
+    "Recovery",
+    "Reform"
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[bar] Immigrants arriving in the U.S., by decade (millions, rounded)\n1870s: 2.8\n1880s: 5.2\n1890s: 3.7\n1900s: 8.2",
+   "q": "In which decade did the most immigrants arrive?",
+   "options": [
+    "1870s",
+    "1880s",
+    "1890s",
+    "1900s"
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement does the chart support?",
+   "options": [
+    "Immigration rose every decade.",
+    "Immigration fell in the 1890s, then rose sharply in the 1900s.",
+    "Most immigrants came from Asia.",
+    "Immigration stopped in 1900."
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "From the 1890s to the 1900s, immigration rose by {0} million.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "World Wars",
+   "type": "mc",
+   "q": "What was a major result of World War II?",
+   "options": [
+    "The United Nations was founded, and the U.S. became a superpower.",
+    "The League of Nations was formed with the U.S.",
+    "Slavery ended.",
+    "The Articles of Confederation returned."
+   ]
+  },
+  {
+   "skill": "World Wars",
+   "type": "mc",
+   "q": "During World War II, many Japanese Americans were:",
+   "options": [
+    "given extra voting rights",
+    "made generals",
+    "sent to Europe as diplomats",
+    "forced into incarceration camps"
+   ]
+  },
+  {
+   "skill": "Civil rights",
+   "type": "mc",
+   "ptitle": "Civil Rights Act of 1964 (summary)",
+   "passage": "The law banned discrimination based on race, color, religion, sex or national origin in employment and in public places like hotels and restaurants.",
+   "q": "What did the law do?",
+   "options": [
+    "allowed segregation",
+    "ended the Civil War",
+    "banned many kinds of discrimination",
+    "created the Electoral College"
+   ]
+  },
+  {
+   "skill": "Civil rights",
+   "type": "mc",
+   "q": "The Montgomery Bus Boycott began after:",
+   "options": [
+    "the 13th Amendment passed",
+    "Rosa Parks was arrested for refusing to give up her seat",
+    "the Great Depression",
+    "Pearl Harbor"
+   ]
+  },
+  {
+   "skill": "Civil rights",
+   "type": "mc",
+   "q": "Which law outlawed discriminatory voting practices?",
+   "options": [
+    "the Voting Rights Act of 1965",
+    "the 13th Amendment",
+    "the New Deal",
+    "the Declaration of Independence"
+   ]
+  },
+  {
+   "skill": "Traps",
+   "type": "mc",
+   "q": "Two things happened in the same decade. What can you conclude?",
+   "options": [
+    "Not that one caused the other, unless the evidence shows it.",
+    "The first one caused the second.",
+    "They are the same event.",
+    "Neither happened."
+   ]
+  },
+  {
+   "skill": "Traps",
+   "type": "mc",
+   "q": "Which answer choice is most likely a trap?",
+   "options": [
+    "Reconstruction brought some gains for formerly enslaved people.",
+    "Reconstruction followed the Civil War.",
+    "Some gains were later rolled back.",
+    "Reconstruction always succeeded in protecting every right."
+   ]
+  },
+  {
+   "skill": "Primary sources",
+   "type": "mc",
+   "q": "Which is a primary source about the Civil War?",
+   "options": [
+    "a 2010 documentary",
+    "a modern textbook",
+    "a soldier's letter from 1863",
+    "a website summary"
+   ]
+  },
+  {
+   "skill": "Reasoning models",
+   "type": "mc",
+   "q": "If you only have time for two detective questions, which are most useful?",
+   "options": [
+    "What changed? and What is the evidence?",
+    "What color is it? and Who printed it?",
+    "How long is it? and How old am I?",
+    "none"
+   ]
+  },
+  {
+   "skill": "Suffrage",
+   "type": "mc",
+   "q": "What did the 19th Amendment (1920) do?",
+   "options": [
+    "It ended slavery.",
+    "It said the right to vote cannot be denied because of sex.",
+    "It created the New Deal.",
+    "It made the President's term four years."
+   ]
+  }
+ ],
+ "checklist": [
+  "use CAUSE → EVENT → EFFECT and EVENT → CHANGE → CONSEQUENCE",
+  "name the four eras of U.S. history and what each changed",
+  "explain the causes of the Revolution and the Civil War",
+  "tell the Emancipation Proclamation from the 13th Amendment",
+  "explain the 13th, 14th, 15th and 19th Amendments",
+  "explain industrialization, urbanization, immigration and reform",
+  "explain the Great Depression, the New Deal and the Civil Rights Movement",
+  "avoid the six history traps and point to the evidence"
+ ]
+}

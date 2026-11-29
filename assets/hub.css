@@ -289,3 +289,12 @@ main.gatev .glog{margin-top:3vh;margin-bottom:3vh}
 .pass .dtab{background:#fff;margin:6px 0 10px;font-size:.92rem}
 .pass .chart{margin:6px 0 10px;background:#fff;border:1.5px solid var(--line2);border-radius:12px;padding:6px}
 .pass .chart svg{width:100%;height:auto;display:block}
+.pass .smap{margin:6px 0 10px;background:#fff;border:1.5px solid var(--line2);border-radius:12px;padding:10px}
+.smap figcaption{font-weight:700;text-align:center;margin-bottom:8px;font-size:.95rem}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.sreg{border-radius:8px;padding:12px 8px;min-height:64px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1.5px solid #fff}
+.sreg b{font-size:.9rem}.sreg span{font-size:.82rem}
+.s1{background:#1f5c38;color:#fff}.s2{background:#7fbf95;color:#10301d}.s3{background:#e3f3e8;color:#10301d}
+.skey{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.82rem;align-items:center}
+.skey i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-inline-end:5px;border:1px solid #bbb}
+.skey .scomp{font-weight:700;margin-inline-start:auto}.skey .sscale{font-family:monospace}

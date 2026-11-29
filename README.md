@@ -24,7 +24,7 @@ A learning website for GED® students. It is the sister site of *The English Aca
 6. **Extra practice (Session 6)** – two optional supplementary workbooks, one for Session 5 (sentences) and one for Session 6 (punctuation), each with answers and WHY. Not needed for the badge.
 7. **Checklist and badge.**
 
-Tables and charts in passages: a block of lines that start with `|` becomes a table (the first row is the header). A block that starts with `[bar] Title` or `[line] Title`, followed by `label: value` lines (and an optional `unit: %` line), becomes a chart drawn on the page with every value written on it.
+Tables and charts in passages: a block of lines that start with `|` becomes a table (the first row is the header). A block that starts with `[bar] Title` or `[line] Title`, followed by `label: value` lines (and an optional `unit: %` line), becomes a chart drawn on the page with every value written on it. A block that starts with `[map] Title`, with `key: a | b | c`, `scale: …` and `Region: label : shade` lines (shade 1 = darkest), becomes a simple shaded map with a key, compass and scale.
 
 Question types: multiple choice, drag and drop (tap an item, then tap a box), drop-down, hot spot (select an area) and fill in the blank.
 

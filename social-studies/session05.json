@@ -1,0 +1,1443 @@
+{
+ "n": 5,
+ "title": "Economics: Fundamentals & the Role of Government",
+ "minutes": 120,
+ "intro": "You learn the ideas under all of economics: scarcity, choice and opportunity cost, and how supply and demand set prices. Then you learn what the numbers in the news mean: inflation, unemployment and GDP, and how government uses taxes, spending and the central bank to influence the economy. Every question comes back to one key question: how does this decision affect people, businesses and society?",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "How does this decision affect people, businesses and society?",
+   "sub": "Economics: Fundamentals & the Role of Government"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Explain** scarcity and opportunity cost.",
+      "**Predict** what happens to a price.",
+      "**Read** inflation and unemployment in plain words.",
+      "**Explain** how government uses taxes and spending."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bridge from Session 4",
+   "blocks": [
+    {
+     "p": "In the Great Depression, about **1 in 4** workers had no job, banks failed, and people stopped buying."
+    },
+    {
+     "list": [
+      "That is **unemployment**.",
+      "That is **demand collapsing**.",
+      "The New Deal was **fiscal policy**."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Scarcity",
+   "blocks": [
+    {
+     "p": "**20 flats. 60 families.** There is not enough for everyone."
+    },
+    {
+     "remember": "Scarcity = wants are bigger than resources. So we must **choose**."
+    }
+   ]
+  },
+  {
+   "h": "Opportunity cost",
+   "blocks": [
+    {
+     "p": "Amir can work an 8-hour shift and earn $120, or study for the GED. He studies."
+    },
+    {
+     "strong": "His opportunity cost is the $120 shift he gave up.",
+     "label": "the next best choice"
+    },
+    {
+     "mistake": "The price is not the opportunity cost. It is what you would have done instead."
+    }
+   ]
+  },
+  {
+   "h": "Demand and supply",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Demand (buyers)",
+       "Supply (sellers)"
+      ],
+      "rows": [
+       [
+        "price ↑ → people buy less",
+        "price ↑ → sellers offer more"
+       ],
+       [
+        "buyers want low prices",
+        "sellers want high prices"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The four patterns",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Change",
+       "Price",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Demand ↑",
+        "↑",
+        "holiday flights"
+       ],
+       [
+        "Demand ↓",
+        "↓",
+        "winter coats in April"
+       ],
+       [
+        "Supply ↑",
+        "↓",
+        "a very good harvest"
+       ],
+       [
+        "Supply ↓",
+        "↑",
+        "a storm destroys onions"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Two sentences",
+   "blocks": [
+    {
+     "remember": "Demand and price move in the **same** direction. Supply and price move in **opposite** directions."
+    }
+   ]
+  },
+  {
+   "h": "Markets",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Competition",
+       "Monopoly"
+      ],
+      "rows": [
+       [
+        "many sellers",
+        "one seller"
+       ],
+       [
+        "lower prices, more choice",
+        "higher prices, less choice"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Inflation",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Year",
+       "1 loaf",
+       "$20 buys"
+      ],
+      "rows": [
+       [
+        "2023",
+        "$1.00",
+        "20 loaves"
+       ],
+       [
+        "2024",
+        "$1.10",
+        "18 loaves"
+       ],
+       [
+        "2025",
+        "$1.25",
+        "16 loaves"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Inflation falling from 6% to 3% does **not** mean prices fell. They rise more slowly."
+    }
+   ]
+  },
+  {
+   "h": "Who is unemployed?",
+   "blocks": [
+    {
+     "p": "Unemployed = **no job + able to work + actively looking**."
+    },
+    {
+     "list": [
+      "Retired? Not counted.",
+      "Full-time student? Not counted.",
+      "Stopped looking? Not counted.",
+      "Part-time, wants full-time? Has a job: underemployed."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "GDP",
+   "blocks": [
+    {
+     "p": "**GDP** = the total value of goods and services produced in a country in a year."
+    },
+    {
+     "flow": [
+      "GDP rises: growth",
+      "GDP falls: recession"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fiscal policy",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Weak economy",
+       "Overheating economy"
+      ],
+      "rows": [
+       [
+        "Taxes",
+        "cut",
+        "raise"
+       ],
+       [
+        "Spending",
+        "increase",
+        "reduce"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Fiscal policy = Congress and the President using taxes and spending."
+    }
+   ]
+  },
+  {
+   "h": "Monetary policy",
+   "blocks": [
+    {
+     "p": "The **Federal Reserve** (the central bank) changes interest rates."
+    },
+    {
+     "flow": [
+      "Lower rates → cheaper loans → more spending",
+      "Higher rates → less borrowing → slower inflation"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Trade",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "Import",
+        "buy from another country"
+       ],
+       [
+        "Export",
+        "sell to another country"
+       ],
+       [
+        "Tariff",
+        "a tax on imports"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Percent change",
+   "blocks": [
+    {
+     "p": "(new − old) ÷ old × 100"
+    },
+    {
+     "strong": "Bread $1.00 → $1.25: 0.25 ÷ 1.00 = **25%** increase.",
+     "label": "worked example"
+    }
+   ]
+  },
+  {
+   "h": "The most expensive habit",
+   "blocks": [
+    {
+     "mistake": "Answering from your own life or country instead of the passage. If you cannot point to the line, it is not the answer."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Same direction for demand. Opposite for supply. Opportunity cost = the next best thing you gave up."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 6: Geography & the World."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Why economics?",
+   "blocks": [
+    {
+     "p": "Economics is about **15%** of the Social Studies test. Questions give you a scenario, a table or a graph. You name the idea (supply? demand? inflation?), apply the rule, and choose what the source supports."
+    },
+    {
+     "remember": "Key question: **How does this economic decision affect people, businesses and society?**"
+    }
+   ]
+  },
+  {
+   "h": "1 · Scarcity and opportunity cost",
+   "blocks": [
+    {
+     "p": "**Scarcity:** resources (land, water, workers, machines, money, time) are limited, but wants are unlimited. So people, businesses and governments must **choose**. Rich countries have scarcity too."
+    },
+    {
+     "p": "**Opportunity cost** is the **next best choice** you give up. Ask: “What was my second choice?” There is only one opportunity cost."
+    },
+    {
+     "strong": "A city spends its budget on a new bridge instead of a new school. The opportunity cost is the school.",
+     "label": "government choice"
+    },
+    {
+     "mistake": "“I bought a $30 shirt, so my opportunity cost is $30.” No: $30 is the price. The opportunity cost is what you would have bought instead."
+    }
+   ]
+  },
+  {
+   "h": "2 · Supply, demand and price",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Demand (buyers)",
+       "Supply (sellers)"
+      ],
+      "rows": [
+       [
+        "wanting something and being able to pay for it",
+        "how much is offered for sale"
+       ],
+       [
+        "when price goes up, people buy less",
+        "when price goes up, sellers offer more"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Change",
+       "Price",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Demand ↑",
+        "rises",
+        "a holiday week: flight tickets cost more"
+       ],
+       [
+        "Demand ↓",
+        "falls",
+        "winter coats are cheap in April"
+       ],
+       [
+        "Supply ↑",
+        "falls",
+        "a very good harvest: tomatoes are cheap"
+       ],
+       [
+        "Supply ↓",
+        "rises",
+        "a storm destroys the crop: onions cost more"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Demand and price move in the **same** direction. Supply and price move in **opposite** directions."
+    },
+    {
+     "p": "**Markets and competition:** a market is anywhere buyers and sellers meet. **Competition** among many sellers usually lowers prices and improves quality. A **monopoly** (one seller) can charge more. **Incentives** (rewards like profit or lower prices) change behavior."
+    }
+   ]
+  },
+  {
+   "h": "3 · Inflation",
+   "blocks": [
+    {
+     "p": "**Inflation** is a general rise in prices over time. The same money buys less: you lose **buying power**. If your wage stays the same while prices rise, you are poorer."
+    },
+    {
+     "mistake": "“Inflation fell from 6% to 3%” does **not** mean prices fell. Inflation is the **speed** of price rises. At 3%, prices still rise, just more slowly. Prices fall only if inflation goes below zero."
+    }
+   ]
+  },
+  {
+   "h": "4 · Unemployment and GDP",
+   "blocks": [
+    {
+     "p": "**Counted as unemployed** = no job + able to work + **actively looking**."
+    },
+    {
+     "table": {
+      "head": [
+       "Person",
+       "Counted as unemployed?",
+       "Why"
+      ],
+      "rows": [
+       [
+        "lost her job; applies every week",
+        "Yes",
+        "all three conditions"
+       ],
+       [
+        "retired at 70",
+        "No",
+        "not looking"
+       ],
+       [
+        "full-time student, no job",
+        "No",
+        "not looking"
+       ],
+       [
+        "gave up looking two years ago",
+        "No",
+        "not actively looking"
+       ],
+       [
+        "works 12 hours, wants full-time",
+        "No",
+        "has a job (underemployed)"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "So the real jobs problem can be bigger than the unemployment rate shows."
+    },
+    {
+     "p": "**GDP (gross domestic product)** is the total value of goods and services produced in a country in a year. Rising GDP = growth. A **recession** is a period when the economy shrinks and unemployment usually rises."
+    }
+   ]
+  },
+  {
+   "h": "5 · The role of government",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Fiscal policy (Congress and the President)",
+       "Monetary policy (the Federal Reserve)"
+      ],
+      "rows": [
+       [
+        "taxes and government spending",
+        "interest rates and the money supply"
+       ],
+       [
+        "weak economy: cut taxes, spend more",
+        "weak economy: lower interest rates"
+       ],
+       [
+        "economy too hot (high inflation): raise taxes, spend less",
+        "high inflation: raise interest rates"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Follow the money one step at a time:** taxes fall → a family keeps $200 more each month → they spend it at a shop → the shop sells more → the shop hires a worker → that worker has wages to spend."
+    },
+    {
+     "p": "**Banks and credit:** banks keep savings and lend money. **Interest** is the price of borrowing. Higher interest rates make loans more expensive, so people and businesses borrow and spend less."
+    }
+   ]
+  },
+  {
+   "h": "6 · Trade and reading numbers",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "import",
+        "a good bought from another country"
+       ],
+       [
+        "export",
+        "a good sold to another country"
+       ],
+       [
+        "tariff",
+        "a tax on imports; makes imported goods more expensive"
+       ],
+       [
+        "trade deficit",
+        "a country imports more than it exports"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "On the test",
+       "Example",
+       "Tip"
+      ],
+      "rows": [
+       [
+        "large numbers",
+        "1,250,000",
+        "a comma separates thousands; it is never a decimal"
+       ],
+       [
+        "money",
+        "$1,250.75",
+        "the $ comes before the number"
+       ],
+       [
+        "sales tax",
+        "$40 jacket + 8% tax = $43.20",
+        "in the U.S. tax is added at the register"
+       ],
+       [
+        "dates",
+        "3/7/2025",
+        "U.S. order is month/day/year: March 7"
+       ],
+       [
+        "percent change",
+        "(new − old) ÷ old × 100",
+        "$1.00 → $1.25 = 25% increase"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Answering from your own life or country instead of the passage. An option can be true in real life and still be wrong, because the passage never says it."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "scarcity",
+   "not having enough resources to meet all wants"
+  ],
+  [
+   "opportunity cost",
+   "the next best choice you give up"
+  ],
+  [
+   "demand",
+   "how much people want a good and can pay for it"
+  ],
+  [
+   "supply",
+   "how much of a good is offered for sale"
+  ],
+  [
+   "market",
+   "anywhere buyers and sellers meet"
+  ],
+  [
+   "competition",
+   "many sellers trying to win customers"
+  ],
+  [
+   "monopoly",
+   "one seller controls a market"
+  ],
+  [
+   "inflation",
+   "a general rise in prices over time"
+  ],
+  [
+   "unemployment",
+   "people who want work, are able to work and are looking, but have no job"
+  ],
+  [
+   "GDP",
+   "the total value of goods and services a country produces in a year"
+  ],
+  [
+   "recession",
+   "a period when the economy shrinks"
+  ],
+  [
+   "fiscal policy",
+   "government use of taxes and spending to influence the economy"
+  ],
+  [
+   "monetary policy",
+   "the central bank's use of interest rates and the money supply"
+  ],
+  [
+   "interest",
+   "the price of borrowing money"
+  ],
+  [
+   "tariff",
+   "a tax on imported goods"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Supply and demand",
+   "type": "drag",
+   "q": "Does the price go up or down?",
+   "items": [
+    "A storm destroys half the onion crop.",
+    "A new factory doubles the phones for sale.",
+    "A film makes a jacket fashionable.",
+    "Winter is over; few people want heaters."
+   ],
+   "targets": [
+    "Price goes UP",
+    "Price goes DOWN"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Supply down or demand up → price up. Supply up or demand down → price down."
+  },
+  {
+   "level": "easy",
+   "skill": "Opportunity cost",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "On Saturday, Amir can work an 8-hour shift for $120 or study for the GED. He studies.",
+   "q": "What is Amir's opportunity cost?",
+   "options": [
+    "the $120 shift he gave up",
+    "the GED test fee",
+    "his books",
+    "nothing"
+   ],
+   "answer": 0,
+   "why": "The opportunity cost is the next best choice he gave up: the $120 shift."
+  },
+  {
+   "level": "easy",
+   "skill": "Scarcity",
+   "type": "mc",
+   "q": "Why do people and governments have to make economic choices?",
+   "options": [
+    "Prices never change.",
+    "Everything is free.",
+    "Governments print unlimited money.",
+    "Resources are limited, but wants are not."
+   ],
+   "answer": 3,
+   "why": "Scarcity forces choices."
+  },
+  {
+   "level": "easy",
+   "skill": "Vocabulary",
+   "type": "drag",
+   "q": "Match the word.",
+   "items": [
+    "a tax on imports",
+    "prices rising over time",
+    "total value a country produces",
+    "one seller controls a market"
+   ],
+   "targets": [
+    "tariff",
+    "inflation",
+    "GDP",
+    "monopoly"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "These four terms appear often in economics questions."
+  },
+  {
+   "level": "easy",
+   "skill": "Government",
+   "type": "drag",
+   "q": "Fiscal or monetary policy?",
+   "items": [
+    "Congress cuts income taxes.",
+    "The Federal Reserve raises interest rates.",
+    "The government spends more on roads.",
+    "The central bank lowers interest rates."
+   ],
+   "targets": [
+    "Fiscal",
+    "Monetary"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Taxes and spending = fiscal. Interest rates = monetary (the Federal Reserve)."
+  },
+  {
+   "level": "guided",
+   "skill": "Supply and demand",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A long drought damaged the coffee harvest in Brazil, the world's largest coffee producer. Coffee shops in the United States paid more for beans the following year.",
+   "q": "Why did the price of coffee most likely rise?",
+   "options": [
+    "The supply of coffee beans decreased.",
+    "Demand for coffee increased.",
+    "Coffee shops wanted higher profits.",
+    "The government raised taxes on coffee."
+   ],
+   "answer": 0,
+   "why": "The drought reduced the harvest: supply down → price up. C may feel true, but the passage never says it."
+  },
+  {
+   "level": "guided",
+   "skill": "Inflation",
+   "type": "mc",
+   "q": "Inflation falls from 6% to 3%. What is happening to prices?",
+   "options": [
+    "They are falling.",
+    "They are not changing.",
+    "They are still rising, but more slowly.",
+    "They doubled."
+   ],
+   "answer": 2,
+   "why": "Inflation is the speed of price rises. At 3%, prices still go up."
+  },
+  {
+   "level": "guided",
+   "skill": "Unemployment",
+   "type": "drag",
+   "q": "Counted as unemployed?",
+   "items": [
+    "lost her job and applies every week",
+    "retired at 70",
+    "a full-time student with no job",
+    "gave up looking for work"
+   ],
+   "targets": [
+    "Counted",
+    "Not counted"
+   ],
+   "answer": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "why": "Only people who are able to work and actively looking are counted."
+  },
+  {
+   "level": "guided",
+   "skill": "Math",
+   "type": "fill",
+   "q": "Calculate the percent change.",
+   "passage": "A bus ticket rose from $2.00 to $2.50.",
+   "ptitle": "Scenario",
+   "text": "The price rose by {0}%.",
+   "blanks": [
+    {
+     "accept": [
+      "25"
+     ]
+    }
+   ],
+   "why": "(2.50 − 2.00) ÷ 2.00 × 100 = 25%."
+  },
+  {
+   "level": "guided",
+   "skill": "Government",
+   "type": "mc",
+   "q": "During a recession, which fiscal policy is most likely?",
+   "options": [
+    "raise taxes and cut spending",
+    "cut taxes and increase spending",
+    "close all banks",
+    "ban imports"
+   ],
+   "answer": 1,
+   "why": "To help a weak economy, government leaves people more money and spends to create jobs."
+  },
+  {
+   "level": "application",
+   "skill": "Data",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "In 2020 Country X entered a recession. The government increased spending on roads and schools and cut taxes for small businesses.\n\n| Year | 2020 | 2021 | 2022 | 2023 | 2024 |\n| Unemployment rate | 9.1% | 7.4% | 6.0% | 5.2% | 5.0% |",
+   "q": "In which year was unemployment highest?",
+   "options": [
+    "2020",
+    "2021",
+    "2023",
+    "2024"
+   ],
+   "answer": 0,
+   "why": "9.1% in 2020 is the highest value in the table."
+  },
+  {
+   "level": "application",
+   "skill": "Data",
+   "type": "dropdown",
+   "again": true,
+   "q": "Complete the sentences.",
+   "text": "Unemployment fell the most between {0}. The government's actions are called {1} policy.",
+   "blanks": [
+    {
+     "options": [
+      "2020 and 2021",
+      "2022 and 2023",
+      "2023 and 2024"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "fiscal",
+      "monetary",
+      "foreign"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "9.1 → 7.4 is a fall of 1.7 points, the biggest. Taxes and spending are fiscal policy."
+  },
+  {
+   "level": "application",
+   "skill": "Data",
+   "type": "mc",
+   "again": true,
+   "q": "Which conclusion does the passage and table support best?",
+   "options": [
+    "Unemployment fell after the government's actions, though the table alone does not prove they were the only cause.",
+    "The tax cuts caused all the new jobs.",
+    "Unemployment rose every year.",
+    "The recession never ended."
+   ],
+   "answer": 0,
+   "why": "The data show a fall after the actions. Careful: timing alone does not prove cause."
+  },
+  {
+   "level": "application",
+   "skill": "Trade",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "Country Y puts a 25% tariff on imported steel.",
+   "q": "What is the most likely effect?",
+   "options": [
+    "Imported steel becomes more expensive in Country Y.",
+    "Imported steel becomes cheaper.",
+    "Country Y stops making steel.",
+    "Steel exports from Country Y become illegal."
+   ],
+   "answer": 0,
+   "why": "A tariff is a tax on imports, so their price rises."
+  },
+  {
+   "level": "application",
+   "skill": "Markets",
+   "type": "mc",
+   "q": "A town has only one internet company. A second company opens. What is most likely?",
+   "options": [
+    "Prices fall or service improves as the companies compete.",
+    "Prices rise for everyone.",
+    "Both companies close.",
+    "Nothing changes."
+   ],
+   "answer": 0,
+   "why": "Competition usually lowers prices or improves quality."
+  },
+  {
+   "level": "challenge",
+   "skill": "Government",
+   "type": "drag",
+   "q": "Follow the chain after a tax cut. Put it in order.",
+   "items": [
+    "Taxes fall.",
+    "Families keep more money.",
+    "Shops sell more.",
+    "Shops hire more workers."
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Follow the money one link at a time."
+  },
+  {
+   "level": "challenge",
+   "skill": "Monetary policy",
+   "type": "mc",
+   "q": "The Federal Reserve raises interest rates. What is the most likely result?",
+   "options": [
+    "Loans become cheaper.",
+    "Prices rise faster.",
+    "Taxes fall.",
+    "Borrowing becomes more expensive, so spending slows and inflation may fall."
+   ],
+   "answer": 3,
+   "why": "Higher rates make loans cost more, which slows spending and can reduce inflation."
+  },
+  {
+   "level": "challenge",
+   "skill": "Inflation",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Year | Price of 1 loaf |\n| 2023 | $1.00 |\n| 2024 | $1.10 |\n| 2025 | $1.25 |",
+   "q": "Sara earns the same wage each year. What happens to her buying power?",
+   "options": [
+    "It rises.",
+    "It stays the same.",
+    "It falls, because the same wage buys less bread.",
+    "The table cannot show this."
+   ],
+   "answer": 2,
+   "why": "With $20, she can buy 20 loaves in 2023 but only 16 in 2025."
+  },
+  {
+   "level": "challenge",
+   "skill": "Math",
+   "type": "fill",
+   "again": true,
+   "q": "Use the table.",
+   "text": "From 2023 to 2025, the price of bread rose by {0}%.",
+   "blanks": [
+    {
+     "accept": [
+      "25"
+     ]
+    }
+   ],
+   "why": "(1.25 − 1.00) ÷ 1.00 × 100 = 25%."
+  },
+  {
+   "level": "challenge",
+   "skill": "Opportunity cost",
+   "type": "mc",
+   "q": "A city has money for either a new hospital wing or a new park. It builds the hospital wing. What is the opportunity cost?",
+   "options": [
+    "the hospital wing",
+    "the park",
+    "the money",
+    "the doctors' wages"
+   ],
+   "answer": 1,
+   "why": "The opportunity cost is the next best option given up: the park."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Scarcity",
+   "type": "mc",
+   "q": "Scarcity means:",
+   "options": [
+    "there are too many resources",
+    "wants are greater than the resources available",
+    "prices are always low",
+    "nobody wants anything"
+   ]
+  },
+  {
+   "skill": "Opportunity cost",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "Layla has one free evening. She can go to a cooking class or work extra hours for $60. She chooses the cooking class.",
+   "q": "What is her opportunity cost?",
+   "options": [
+    "the $60 from working",
+    "the cooking class",
+    "her free evening",
+    "the bus fare"
+   ]
+  },
+  {
+   "skill": "Opportunity cost",
+   "type": "mc",
+   "q": "Which statement about opportunity cost is correct?",
+   "options": [
+    "It is always the price you pay.",
+    "It is everything you did not choose.",
+    "It only applies to businesses.",
+    "It is the next best choice you give up."
+   ]
+  },
+  {
+   "skill": "Supply and demand",
+   "type": "dropdown",
+   "q": "Complete the rules.",
+   "text": "Demand and price move in the {0} direction. Supply and price move in {1} directions.",
+   "blanks": [
+    {
+     "options": [
+      "same",
+      "opposite"
+     ]
+    },
+    {
+     "options": [
+      "the same",
+      "opposite"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Supply and demand",
+   "type": "drag",
+   "q": "Price up or down?",
+   "items": [
+    "A frost destroys orange trees.",
+    "A new mine doubles the copper supply.",
+    "A heat wave makes everyone want fans.",
+    "A diet trend makes people avoid sugar."
+   ],
+   "targets": [
+    "UP",
+    "DOWN"
+   ]
+  },
+  {
+   "skill": "Supply and demand",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A popular singer wears a certain brand of sneakers. Millions of fans try to buy the same pair. The company cannot make them fast enough.",
+   "q": "What will most likely happen to the price?",
+   "options": [
+    "It will fall.",
+    "It will not change.",
+    "It will rise.",
+    "The sneakers will be free."
+   ]
+  },
+  {
+   "skill": "Supply and demand",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "Farmers in a region have an excellent tomato harvest, far bigger than usual. Demand stays the same.",
+   "q": "What will most likely happen?",
+   "options": [
+    "Tomato prices will rise.",
+    "Tomato prices will fall.",
+    "Farmers will grow fewer potatoes.",
+    "Shops will stop selling tomatoes."
+   ]
+  },
+  {
+   "skill": "Markets",
+   "type": "mc",
+   "q": "Why can a monopoly charge high prices?",
+   "options": [
+    "Buyers have no other seller to choose.",
+    "The government sets its prices low.",
+    "It has many competitors.",
+    "Its products are free."
+   ]
+  },
+  {
+   "skill": "Markets",
+   "type": "mc",
+   "q": "A store offers a 20% discount to get more customers. The discount is an example of:",
+   "options": [
+    "a tariff",
+    "inflation",
+    "a recession",
+    "an incentive"
+   ]
+  },
+  {
+   "skill": "Inflation",
+   "type": "mc",
+   "q": "What does inflation do to the buying power of money?",
+   "options": [
+    "It increases it.",
+    "It does not change it.",
+    "It reduces it.",
+    "It doubles it."
+   ]
+  },
+  {
+   "skill": "Inflation",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] Inflation rate in Country Q (%)\n2021: 2\n2022: 7\n2023: 5\n2024: 3\nunit: %",
+   "q": "What happened to prices in 2024?",
+   "options": [
+    "They fell by 3%.",
+    "They rose by about 3%.",
+    "They stayed the same.",
+    "They fell by 7%."
+   ]
+  },
+  {
+   "skill": "Inflation",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "Inflation was highest in {0}.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Inflation",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement is a trap based on the chart?",
+   "options": [
+    "Prices fell from 2022 to 2024.",
+    "Inflation slowed after 2022.",
+    "Inflation was 2% in 2021.",
+    "Inflation was higher in 2023 than in 2024."
+   ]
+  },
+  {
+   "skill": "Unemployment",
+   "type": "mc",
+   "q": "Which person is counted as unemployed?",
+   "options": [
+    "a retired teacher",
+    "a full-time student who is not looking for work",
+    "a woman who stopped looking for work",
+    "a man who lost his job and is applying for new ones"
+   ]
+  },
+  {
+   "skill": "Unemployment",
+   "type": "mc",
+   "q": "A worker has a part-time job but wants full-time work. This worker is:",
+   "options": [
+    "unemployed",
+    "retired",
+    "underemployed",
+    "not in the economy"
+   ]
+  },
+  {
+   "skill": "GDP",
+   "type": "mc",
+   "q": "GDP measures:",
+   "options": [
+    "the number of people without jobs",
+    "the total value of goods and services a country produces",
+    "the price of bread",
+    "the money in one bank"
+   ]
+  },
+  {
+   "skill": "GDP",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Year | GDP (billions) |\n| 2021 | 500 |\n| 2022 | 520 |\n| 2023 | 505 |\n| 2024 | 530 |",
+   "q": "In which year did the economy shrink?",
+   "options": [
+    "2023",
+    "2022",
+    "2024",
+    "none"
+   ]
+  },
+  {
+   "skill": "GDP",
+   "type": "fill",
+   "again": true,
+   "q": "Use the table.",
+   "text": "From 2023 to 2024, GDP grew by {0} billion.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Government",
+   "type": "drag",
+   "q": "Fiscal or monetary?",
+   "items": [
+    "raising income taxes",
+    "lowering interest rates",
+    "building highways",
+    "the Federal Reserve tightening credit"
+   ],
+   "targets": [
+    "Fiscal",
+    "Monetary"
+   ]
+  },
+  {
+   "skill": "Government",
+   "type": "mc",
+   "q": "Who makes fiscal policy in the United States?",
+   "options": [
+    "Congress and the President",
+    "the Federal Reserve",
+    "private banks",
+    "the states only"
+   ]
+  },
+  {
+   "skill": "Government",
+   "type": "mc",
+   "q": "To fight high inflation, the Federal Reserve is most likely to:",
+   "options": [
+    "lower interest rates",
+    "cut taxes",
+    "print more money",
+    "raise interest rates"
+   ]
+  },
+  {
+   "skill": "Government",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "During the Great Depression, the government hired millions of people to build roads, dams and schools.",
+   "q": "This is an example of:",
+   "options": [
+    "monetary policy",
+    "a tariff",
+    "fiscal policy: government spending",
+    "a monopoly"
+   ]
+  },
+  {
+   "skill": "Banks and credit",
+   "type": "mc",
+   "q": "If interest rates on loans rise, what will most likely happen?",
+   "options": [
+    "People will borrow more.",
+    "People will borrow less.",
+    "Loans will be free.",
+    "Banks will close."
+   ]
+  },
+  {
+   "skill": "Trade",
+   "type": "drag",
+   "q": "Import or export?",
+   "items": [
+    "The U.S. buys cars made in Japan.",
+    "Qatar sells natural gas to Korea.",
+    "A U.S. farmer sells wheat to Egypt.",
+    "A store in Texas buys shoes from Vietnam."
+   ],
+   "targets": [
+    "Import (for the buyer's country)",
+    "Export (for the seller's country)"
+   ]
+  },
+  {
+   "skill": "Trade",
+   "type": "mc",
+   "q": "A tariff on imported shoes will most likely:",
+   "options": [
+    "raise the price of imported shoes",
+    "lower the price of imported shoes",
+    "ban all shoes",
+    "raise wages abroad"
+   ]
+  },
+  {
+   "skill": "Math",
+   "type": "fill",
+   "q": "Calculate.",
+   "text": "A shirt costs $50. With 8% sales tax, the total is ${0}.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Math",
+   "type": "fill",
+   "q": "Calculate the percent change.",
+   "text": "Rent rose from $800 to $880. That is a {0}% increase.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Math",
+   "type": "mc",
+   "q": "In U.S. format, 4/9/2025 means:",
+   "options": [
+    "September 4, 2025",
+    "April 2025, week 9",
+    "9 April 2024",
+    "April 9, 2025"
+   ]
+  },
+  {
+   "skill": "Data",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[bar] Monthly spending on groceries by one family ($)\nJan: 400\nFeb: 420\nMar: 460\nApr: 480",
+   "q": "What does the chart show?",
+   "options": [
+    "Grocery spending fell.",
+    "The family ate less.",
+    "Grocery spending rose each month.",
+    "Prices fell."
+   ]
+  },
+  {
+   "skill": "Data",
+   "type": "mc",
+   "again": true,
+   "q": "Which conclusion goes beyond the chart?",
+   "options": [
+    "Spending was highest in April.",
+    "Spending rose because of inflation.",
+    "Spending rose by $80 from January to April.",
+    "Spending was lowest in January."
+   ]
+  },
+  {
+   "skill": "Reasoning",
+   "type": "mc",
+   "q": "An answer is true in real life, but the passage never says it. On the GED, it is:",
+   "options": [
+    "probably the wrong answer",
+    "always the right answer",
+    "the best answer",
+    "a fact you must choose"
+   ]
+  },
+  {
+   "skill": "Reasoning",
+   "type": "hotspot",
+   "ptitle": "News report",
+   "q": "Tap the sentence that explains why the price of cooking oil rose.",
+   "sentences": [
+    "Cooking oil prices rose 15% this month.",
+    "Shoppers were unhappy.",
+    "A fire closed the country's largest oil-processing plant, cutting supply.",
+    "Shops expect prices to settle next year."
+   ]
+  },
+  {
+   "skill": "Scarcity",
+   "type": "mc",
+   "q": "Which example shows scarcity?",
+   "options": [
+    "A shop has more bread than buyers.",
+    "A river has plenty of water.",
+    "A library is empty.",
+    "A school has 30 computers for 90 students."
+   ]
+  },
+  {
+   "skill": "Government",
+   "type": "mc",
+   "q": "Which is a likely result of a large tax cut during a recession?",
+   "options": [
+    "People have less money to spend.",
+    "Prices fall to zero.",
+    "People have more money to spend, which can help businesses.",
+    "The Federal Reserve closes."
+   ]
+  },
+  {
+   "skill": "Markets",
+   "type": "mc",
+   "q": "Why do sellers offer more of a product when its price rises?",
+   "options": [
+    "They want to lose money.",
+    "They can earn more profit.",
+    "The government orders them to.",
+    "Buyers stop buying."
+   ]
+  }
+ ],
+ "checklist": [
+  "explain scarcity and opportunity cost with an example",
+  "predict what happens to a price when supply or demand changes",
+  "explain competition, monopoly and incentives",
+  "explain inflation and why a lower inflation rate does not mean lower prices",
+  "decide who is counted as unemployed",
+  "explain GDP and a recession",
+  "tell fiscal policy from monetary policy",
+  "calculate a percent change and read U.S. numbers, money and dates"
+ ]
+}

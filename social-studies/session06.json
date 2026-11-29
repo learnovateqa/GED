@@ -1,0 +1,1514 @@
+{
+ "n": 6,
+ "title": "Geography & the World",
+ "minutes": 120,
+ "intro": "You learn to read any map in twenty seconds with the five-part check, to tell physical, political and thematic maps apart, and to read density without confusing it with total population. Then you study why people move (push and pull), renewable and non-renewable resources, and how people depend on, adapt to and modify the land. The key question: what does the geographic information tell me?",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "What does the geographic information tell me?",
+   "sub": "Geography & the World"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Read** any map with the five-part check.",
+      "**Tell** density from total population.",
+      "**Explain** why people move: push and pull.",
+      "**Describe** how people and the land change each other."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not a memory test",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "The GED does NOT ask",
+       "The GED DOES ask"
+      ],
+      "rows": [
+       [
+        "What is the capital of Peru?",
+        "According to the map, which region…?"
+       ],
+       [
+        "List the Midwest states.",
+        "Which factor best explains why…?"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Everything you need is printed in front of you."
+    }
+   ]
+  },
+  {
+   "h": "The five-part map check",
+   "blocks": [
+    {
+     "steps": [
+      "**TITLE:** what is the map about? Which year?",
+      "**KEY:** what does each color or symbol mean?",
+      "**COMPASS:** which way is north?",
+      "**SCALE:** how far is it really?",
+      "**LABELS:** what are the places called?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Practise on this map",
+   "blocks": [
+    {
+     "passage": "[map] Population density, Country Z (people per square mile, 2024)\nkey: 150 or more | 50–149 | under 50\nNorth Ridge: mountains · 12 : 3\nWest Coast: ports · 480 : 1\nCentral Plains: farmland · 95 : 2\nSouth Basin: desert · 8 : 3\nscale: 0 — 150 — 300 miles",
+     "title": "Map"
+    }
+   ]
+  },
+  {
+   "h": "Density is not total",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Total population",
+       "Population density"
+      ],
+      "rows": [
+       [
+        "how many people",
+        "how crowded"
+       ],
+       [
+        "count of people",
+        "people ÷ area"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Sometimes the right answer is “cannot be determined from the information given.”"
+    }
+   ]
+  },
+  {
+   "h": "Three kinds of map",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Shows",
+       "Answers"
+      ],
+      "rows": [
+       [
+        "Physical",
+        "mountains, rivers, deserts",
+        "why people settled there"
+       ],
+       [
+        "Political",
+        "borders, countries, capitals",
+        "who governs"
+       ],
+       [
+        "Thematic",
+        "one topic in color",
+        "where high, where low"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "U.S. regions",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Region",
+       "Known for"
+      ],
+      "rows": [
+       [
+        "Northeast",
+        "old cities, finance, crowded"
+       ],
+       [
+        "Southeast",
+        "warm, wet, farming, growing"
+       ],
+       [
+        "Midwest",
+        "middle-NORTH, Great Lakes: farms, factories"
+       ],
+       [
+        "Southwest",
+        "dry, oil and gas, border with Mexico"
+       ],
+       [
+        "West",
+        "mountains, Pacific ports, technology"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Push and pull",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Push: reasons to leave",
+       "Pull: reasons to come"
+      ],
+      "rows": [
+       [
+        "no jobs, low wages",
+        "jobs, higher wages"
+       ],
+       [
+        "war, violence",
+        "safety"
+       ],
+       [
+        "drought, flood",
+        "good land, water"
+       ],
+       [
+        "no school or hospital",
+        "schools, healthcare"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Emigrate, immigrate, migrate",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Think"
+      ],
+      "rows": [
+       [
+        "Emigrate FROM",
+        "E = exit"
+       ],
+       [
+        "Immigrate TO",
+        "I = in"
+       ],
+       [
+        "Migrate",
+        "move, also inside a country"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Resources",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Renewable",
+       "Non-renewable"
+      ],
+      "rows": [
+       [
+        "sun, wind, water",
+        "oil, coal, gas"
+       ],
+       [
+        "forests, fish (if managed)",
+        "iron, copper"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Less oil left = lower supply = higher price (Session 5)."
+    }
+   ]
+  },
+  {
+   "h": "Depend · Adapt · Modify",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Depend on",
+        "farming, fishing, drinking river water"
+       ],
+       [
+        "Adapt to (the person changes)",
+        "air conditioning, warm coats"
+       ],
+       [
+        "Modify (the land changes)",
+        "dams, canals, clearing forest"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Units on the GED",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Unit",
+       "Quick sense"
+      ],
+      "rows": [
+       [
+        "1 mile",
+        "≈ 1.6 km"
+       ],
+       [
+        "density",
+        "per square mile"
+       ],
+       [
+        "32°F",
+        "freezing"
+       ],
+       [
+        "100°F",
+        "very hot"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Little words matter",
+   "blocks": [
+    {
+     "p": "“**in** the north **of** Texas” = inside Texas."
+    },
+    {
+     "p": "“**to** the north **of** Texas” = outside, further north."
+    }
+   ]
+  },
+  {
+   "h": "Common traps",
+   "blocks": [
+    {
+     "mistake": "Answering from what you know about a place, not from the map."
+    },
+    {
+     "mistake": "Reading a density map as total population."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Title, key, compass, scale, labels. Density is how crowded. Push = leave. Pull = go."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 7: Primary & Secondary Sources."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Geography on the GED",
+   "blocks": [
+    {
+     "p": "Geography & the World is about **15%** of the test. You will **not** be asked to name a place from memory. You will be asked what a map, table or graph **shows**. The danger is answering from what you already know instead of what is printed."
+    },
+    {
+     "remember": "Key question: **What does the geographic information tell me?**"
+    }
+   ]
+  },
+  {
+   "h": "1 · The five-part map check",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Ask",
+       "If you miss it…"
+      ],
+      "rows": [
+       [
+        "TITLE",
+        "What is this map about? Which year?",
+        "you answer about the wrong topic"
+       ],
+       [
+        "KEY (legend)",
+        "What does each color or symbol mean?",
+        "you guess what a color means"
+       ],
+       [
+        "COMPASS",
+        "Which way is north?",
+        "you swap north and south"
+       ],
+       [
+        "SCALE",
+        "How far is it really? Miles or kilometers?",
+        "every distance answer is wrong"
+       ],
+       [
+        "LABELS",
+        "What are the places called?",
+        "you point at the wrong place"
+       ]
+      ]
+     }
+    },
+    {
+     "passage": "[map] Population density, Country Z (people per square mile, 2024)\nkey: 150 or more | 50–149 | under 50\nNorth Ridge: mountains · 12 : 3\nWest Coast: ports · 480 : 1\nCentral Plains: farmland · 95 : 2\nSouth Basin: desert · 8 : 3\nscale: 0 — 150 — 300 miles",
+     "title": "Practice map"
+    }
+   ]
+  },
+  {
+   "h": "2 · Types of maps and density",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Shows",
+       "Helps you explain"
+      ],
+      "rows": [
+       [
+        "Physical",
+        "mountains, rivers, deserts, coasts",
+        "why people settled where they did"
+       ],
+       [
+        "Political",
+        "borders, countries, states, capitals",
+        "who governs an area"
+       ],
+       [
+        "Thematic",
+        "one topic: population, rainfall, income, elections, migration",
+        "a pattern: where high, where low"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "Total population",
+       "Population density"
+      ],
+      "rows": [
+       [
+        "What it counts",
+        "how many people altogether",
+        "how many people per square mile"
+       ],
+       [
+        "What it tells you",
+        "the size of the group",
+        "how crowded the place is"
+       ],
+       [
+        "To work it out",
+        "a count of people",
+        "people ÷ area"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "A density map does **not** show total population. You would also need the area. If a map does not show it, “cannot be determined” can be the right answer."
+    }
+   ]
+  },
+  {
+   "h": "3 · Regions of the United States",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Region",
+       "Where",
+       "Some states",
+       "Known for"
+      ],
+      "rows": [
+       [
+        "Northeast",
+        "top right",
+        "New York, Massachusetts, Pennsylvania",
+        "oldest cities, crowded, finance"
+       ],
+       [
+        "Southeast",
+        "bottom right",
+        "Georgia, Florida, Alabama",
+        "warm and wet, farming, growing fast"
+       ],
+       [
+        "Midwest",
+        "middle-north, around the Great Lakes",
+        "Illinois, Ohio, Michigan, Iowa",
+        "farmland and heavy industry"
+       ],
+       [
+        "Southwest",
+        "bottom left",
+        "Texas, Arizona, New Mexico",
+        "dry, desert, oil and gas, border with Mexico"
+       ],
+       [
+        "West",
+        "left side, Pacific coast",
+        "California, Washington, Colorado",
+        "mountains, ports, technology"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "GED passages use these names without explaining them."
+    }
+   ]
+  },
+  {
+   "h": "4 · Why people move",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "PUSH: reasons to leave",
+       "PULL: reasons to come"
+      ],
+      "rows": [
+       [
+        "no jobs, very low wages",
+        "jobs and higher wages"
+       ],
+       [
+        "war or violence",
+        "safety and peace"
+       ],
+       [
+        "drought, famine, flood, earthquake",
+        "good farmland, reliable water"
+       ],
+       [
+        "no school or hospital",
+        "better schools and healthcare"
+       ],
+       [
+        "no land available",
+        "family already living there"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Push is about the place you **leave** (something bad). Pull is about the place you **go to** (something good). Most moves have both."
+    },
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "emigrate",
+        "leave a country (E = exit)",
+        "They emigrated from Sri Lanka."
+       ],
+       [
+        "immigrate",
+        "enter a new country (I = in)",
+        "They immigrated to Canada."
+       ],
+       [
+        "migrate",
+        "move, in either direction, also within a country",
+        "Workers migrated to the cities."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "5 · Resources and the environment",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Renewable",
+       "Non-renewable"
+      ],
+      "rows": [
+       [
+        "can be replaced or does not run out",
+        "once used, it is gone"
+       ],
+       [
+        "sunlight, wind, moving water; forests and fish if managed",
+        "oil, coal, natural gas, iron, copper"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Human-environment interaction:** people **depend on** the land (farming, fishing, water), **adapt to** it (air conditioning, warm clothing, houses on stilts) and **modify** it (dams, irrigation canals, tunnels, clearing forests). Ask: what changed, the **person** (adapt) or the **land** (modify)?"
+    },
+    {
+     "p": "**Geography shapes how people live:** cities grow near water, ports and good land; mountains and deserts often have few people. Resources and trade routes link regions, and borders over land, water or resources can lead to conflict."
+    }
+   ]
+  },
+  {
+   "h": "6 · Units and little words",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "On the GED",
+       "Quick sense"
+      ],
+      "rows": [
+       [
+        "distance in miles",
+        "1 mile ≈ 1.6 km; 100 miles ≈ 160 km"
+       ],
+       [
+        "density per square mile",
+        "not per square kilometer"
+       ],
+       [
+        "temperature in °F",
+        "32°F freezing · 68°F pleasant · 100°F very hot"
+       ],
+       [
+        "height in feet",
+        "1 meter ≈ 3.3 feet"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "“**in** the north **of** Texas” = inside Texas. “**to** the north **of** Texas” = outside Texas, further north."
+    },
+    {
+     "mistake": "Answering from what you know about a real place instead of what the map shows."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "map key (legend)",
+   "the box that explains a map's colors and symbols"
+  ],
+  [
+   "compass rose",
+   "the symbol that shows north, south, east and west"
+  ],
+  [
+   "scale",
+   "the bar that shows real distance on a map"
+  ],
+  [
+   "physical map",
+   "a map of landforms and water"
+  ],
+  [
+   "political map",
+   "a map of borders, countries and capitals"
+  ],
+  [
+   "thematic map",
+   "a map that shows one topic, like rainfall or population"
+  ],
+  [
+   "population density",
+   "the number of people per square mile"
+  ],
+  [
+   "region",
+   "an area with shared features"
+  ],
+  [
+   "migration",
+   "moving from one place to another"
+  ],
+  [
+   "push factor",
+   "a reason to leave a place"
+  ],
+  [
+   "pull factor",
+   "a reason to move to a place"
+  ],
+  [
+   "renewable resource",
+   "a resource that can be replaced"
+  ],
+  [
+   "non-renewable resource",
+   "a resource that runs out once used"
+  ],
+  [
+   "adapt",
+   "change yourself to fit the environment"
+  ],
+  [
+   "modify",
+   "change the environment to fit your needs"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Map skills",
+   "type": "drag",
+   "q": "Which map part answers each question?",
+   "items": [
+    "What does dark green mean?",
+    "Which way is north?",
+    "How far apart are the cities?",
+    "What is the map about?"
+   ],
+   "targets": [
+    "Key",
+    "Compass",
+    "Scale",
+    "Title"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Key = meaning of colors. Compass = direction. Scale = distance. Title = topic."
+  },
+  {
+   "level": "easy",
+   "skill": "Map types",
+   "type": "drag",
+   "q": "Which kind of map?",
+   "items": [
+    "shows mountains and rivers",
+    "shows borders and capitals",
+    "shows rainfall in colors"
+   ],
+   "targets": [
+    "Physical",
+    "Political",
+    "Thematic"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Land, lines people drew, one topic."
+  },
+  {
+   "level": "easy",
+   "skill": "Migration",
+   "type": "drag",
+   "q": "Push or pull?",
+   "items": [
+    "a long drought",
+    "higher wages",
+    "war",
+    "good schools"
+   ],
+   "targets": [
+    "Push",
+    "Pull"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Push = reasons to leave. Pull = reasons to come."
+  },
+  {
+   "level": "easy",
+   "skill": "Resources",
+   "type": "drag",
+   "q": "Renewable or non-renewable?",
+   "items": [
+    "wind",
+    "oil",
+    "sunlight",
+    "coal"
+   ],
+   "targets": [
+    "Renewable",
+    "Non-renewable"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Wind and sun do not run out. Oil and coal are gone once used."
+  },
+  {
+   "level": "easy",
+   "skill": "Human-environment",
+   "type": "drag",
+   "q": "Adapt or modify?",
+   "items": [
+    "wearing a warm coat in winter",
+    "building a dam",
+    "using air conditioning",
+    "digging an irrigation canal"
+   ],
+   "targets": [
+    "Adapt (the person changes)",
+    "Modify (the land changes)"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Ask: did the person change, or the land?"
+  },
+  {
+   "level": "guided",
+   "skill": "Map skills",
+   "type": "mc",
+   "ptitle": "Map",
+   "passage": "[map] Population density, Country Z (people per square mile, 2024)\nkey: 150 or more | 50–149 | under 50\nNorth Ridge: mountains · 12 : 3\nWest Coast: ports · 480 : 1\nCentral Plains: farmland · 95 : 2\nSouth Basin: desert · 8 : 3\nscale: 0 — 150 — 300 miles",
+   "q": "Which region is the most crowded?",
+   "options": [
+    "North Ridge",
+    "Central Plains",
+    "South Basin",
+    "West Coast"
+   ],
+   "answer": 3,
+   "why": "West Coast has the darkest shade: 480 people per square mile."
+  },
+  {
+   "level": "guided",
+   "skill": "Density",
+   "type": "mc",
+   "again": true,
+   "q": "Which region has the largest total population?",
+   "options": [
+    "West Coast",
+    "North Ridge",
+    "It cannot be determined from this map.",
+    "South Basin"
+   ],
+   "answer": 2,
+   "why": "The map shows density, not total. You would also need each region's area."
+  },
+  {
+   "level": "guided",
+   "skill": "Map skills",
+   "type": "mc",
+   "again": true,
+   "q": "Which best explains why the West Coast is the most crowded?",
+   "options": [
+    "It has the most farmland.",
+    "It has ports on the coast.",
+    "It is the largest region.",
+    "It has the coolest climate."
+   ],
+   "answer": 1,
+   "why": "The label says “ports”. The map does not show size or climate."
+  },
+  {
+   "level": "guided",
+   "skill": "Migration",
+   "type": "dropdown",
+   "q": "Choose the correct word.",
+   "text": "In 2010, Ravi {0} from India. Today he lives in Canada; he {1} to Canada.",
+   "blanks": [
+    {
+     "options": [
+      "emigrated",
+      "immigrated"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "emigrated",
+      "immigrated"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Emigrate FROM (exit). Immigrate TO (in)."
+  },
+  {
+   "level": "guided",
+   "skill": "U.S. regions",
+   "type": "mc",
+   "q": "Where is the Midwest?",
+   "options": [
+    "the middle-north, around the Great Lakes",
+    "the Pacific coast",
+    "the far south",
+    "the northeast coast"
+   ],
+   "answer": 0,
+   "why": "Despite its name, the Midwest is around the Great Lakes."
+  },
+  {
+   "level": "application",
+   "skill": "Density",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Region | Total population | Area (sq. miles) | People per sq. mile |\n| North Ridge | 1,200,000 | 100,000 | 12 |\n| West Coast | 9,600,000 | 20,000 | 480 |\n| Central Plains | 5,700,000 | 60,000 | 95 |\n| South Basin | 320,000 | 40,000 | 8 |",
+   "q": "Which region has the largest total population?",
+   "options": [
+    "Central Plains",
+    "North Ridge",
+    "South Basin",
+    "West Coast"
+   ],
+   "answer": 3,
+   "why": "9,600,000 is the largest number in the Total population column."
+  },
+  {
+   "level": "application",
+   "skill": "Density",
+   "type": "mc",
+   "again": true,
+   "q": "Which region is the largest in area?",
+   "options": [
+    "West Coast",
+    "Central Plains",
+    "North Ridge",
+    "South Basin"
+   ],
+   "answer": 2,
+   "why": "100,000 square miles is the largest area."
+  },
+  {
+   "level": "application",
+   "skill": "Density",
+   "type": "fill",
+   "again": true,
+   "q": "Check the math.",
+   "text": "Central Plains: 5,700,000 ÷ 60,000 = {0} people per square mile.",
+   "blanks": [
+    {
+     "accept": [
+      "95"
+     ]
+    }
+   ],
+   "why": "Density = people ÷ area."
+  },
+  {
+   "level": "application",
+   "skill": "Human-environment",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "Farmers in a dry valley built canals to bring river water to their fields. Over twenty years, the valley became one of the region's main fruit-growing areas, but the river downstream became shallower.",
+   "q": "Which statement best describes this?",
+   "options": [
+    "People adapted by wearing lighter clothes.",
+    "People modified the land, which brought benefits and a cost.",
+    "The canals had no effect.",
+    "The river grew deeper."
+   ],
+   "answer": 1,
+   "why": "Canals change the land (modify). Fruit is the benefit; the shallower river is the cost."
+  },
+  {
+   "level": "application",
+   "skill": "Chart",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[bar] Share of a country's people living in cities (%)\n1960: 30\n1980: 45\n2000: 60\n2020: 74\nunit: %",
+   "q": "Which trend does the chart show?",
+   "options": [
+    "Urbanization: more people living in cities over time",
+    "People moving from cities to farms",
+    "A falling population",
+    "No change"
+   ],
+   "answer": 0,
+   "why": "The share in cities rises from 30% to 74%."
+  },
+  {
+   "level": "challenge",
+   "skill": "Map skills",
+   "type": "hotspot",
+   "ptitle": "Map labels",
+   "q": "A company wants to open a new port. Using the Country Z map, tap the best region.",
+   "sentences": [
+    "North Ridge (mountains)",
+    "West Coast (ports)",
+    "Central Plains (farmland)",
+    "South Basin (desert)"
+   ],
+   "answer": 1,
+   "why": "The West Coast is on the ocean and already has ports."
+  },
+  {
+   "level": "challenge",
+   "skill": "Units",
+   "type": "mc",
+   "q": "Two towns are 50 miles apart. About how far is that in kilometers?",
+   "options": [
+    "about 31 km",
+    "about 50 km",
+    "about 500 km",
+    "about 80 km"
+   ],
+   "answer": 3,
+   "why": "1 mile ≈ 1.6 km, so 50 × 1.6 = 80."
+  },
+  {
+   "level": "challenge",
+   "skill": "Little words",
+   "type": "mc",
+   "q": "“The storm hit the area to the north of Texas.” Where was the storm?",
+   "options": [
+    "inside northern Texas",
+    "in southern Texas",
+    "outside Texas, further north",
+    "in Mexico"
+   ],
+   "answer": 2,
+   "why": "“To the north of” = outside, further north. “In the north of” would mean inside."
+  },
+  {
+   "level": "challenge",
+   "skill": "Resources",
+   "type": "mc",
+   "q": "A country's oil fields are slowly running dry, and demand stays the same. What is the most likely long-term effect on oil prices there?",
+   "options": [
+    "Prices fall.",
+    "Prices rise as supply falls.",
+    "Prices do not change.",
+    "Oil becomes renewable."
+   ],
+   "answer": 1,
+   "why": "Oil is non-renewable. Less supply with the same demand pushes prices up."
+  },
+  {
+   "level": "challenge",
+   "skill": "Migration",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In the 2010s, many young people left rural villages in Country M, where farm jobs were disappearing, and moved to the capital, where new factories and offices were hiring.",
+   "q": "Which pair gives the push and pull factors?",
+   "options": [
+    "Push: farm jobs disappearing · Pull: new jobs in the capital",
+    "Push: new factories · Pull: villages",
+    "Push: the capital · Pull: farm jobs",
+    "Push: offices · Pull: villages"
+   ],
+   "answer": 0,
+   "why": "Push = the problem where they lived. Pull = the attraction where they went."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Map skills",
+   "type": "mc",
+   "q": "Which part of a map tells you what each color means?",
+   "options": [
+    "the title",
+    "the scale",
+    "the key",
+    "the compass"
+   ]
+  },
+  {
+   "skill": "Map skills",
+   "type": "drag",
+   "q": "Put the five-part check in order.",
+   "items": [
+    "Title",
+    "Key",
+    "Compass",
+    "Scale",
+    "Labels"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "skill": "Map types",
+   "type": "mc",
+   "q": "Which map would best show the borders of countries in Africa?",
+   "options": [
+    "a physical map",
+    "a political map",
+    "a rainfall map",
+    "a population density map"
+   ]
+  },
+  {
+   "skill": "Map types",
+   "type": "mc",
+   "q": "A map shows average income in each state using five colors. What kind of map is it?",
+   "options": [
+    "thematic",
+    "physical",
+    "political",
+    "a timeline"
+   ]
+  },
+  {
+   "skill": "Map skills",
+   "type": "mc",
+   "ptitle": "Map",
+   "passage": "[map] Average yearly rainfall, Country K\nkey: over 60 inches | 20–60 inches | under 20 inches\nEast Hills: forests : 1\nCoastal Strip: fishing towns : 2\nCentral Valley: farms : 2\nWest Desert: oil fields : 3\nscale: 0 — 100 — 200 miles",
+   "q": "Which region gets the least rain?",
+   "options": [
+    "East Hills",
+    "Coastal Strip",
+    "Central Valley",
+    "West Desert"
+   ]
+  },
+  {
+   "skill": "Map skills",
+   "type": "mc",
+   "again": true,
+   "q": "Which region gets over 60 inches of rain a year?",
+   "options": [
+    "West Desert",
+    "Central Valley",
+    "East Hills",
+    "Coastal Strip"
+   ]
+  },
+  {
+   "skill": "Reasoning",
+   "type": "mc",
+   "again": true,
+   "q": "Which conclusion is best supported by the map?",
+   "options": [
+    "The desert has the most people.",
+    "The driest region has oil fields.",
+    "Country K is in Africa.",
+    "Farms are in the desert."
+   ]
+  },
+  {
+   "skill": "Reasoning",
+   "type": "mc",
+   "again": true,
+   "q": "Which question can the map NOT answer?",
+   "options": [
+    "How many people live in the Central Valley?",
+    "Which region is driest?",
+    "Where are the forests?",
+    "Which regions get 20–60 inches of rain?"
+   ]
+  },
+  {
+   "skill": "Density",
+   "type": "mc",
+   "q": "Population density tells you:",
+   "options": [
+    "how many people live in a country in total",
+    "how old people are",
+    "how rich a place is",
+    "how crowded a place is"
+   ]
+  },
+  {
+   "skill": "Density",
+   "type": "fill",
+   "q": "Calculate the density.",
+   "text": "A region has 200,000 people and an area of 4,000 square miles. Its density is {0} people per square mile.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Density",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| City | Population | Area (sq. miles) |\n| City A | 800,000 | 400 |\n| City B | 1,200,000 | 1,200 |",
+   "q": "Which statement is true?",
+   "options": [
+    "City B is more crowded and has more people.",
+    "City A has more people.",
+    "City A is more crowded, but City B has more people.",
+    "They have the same density."
+   ]
+  },
+  {
+   "skill": "Density",
+   "type": "fill",
+   "again": true,
+   "q": "Use the table.",
+   "text": "City A has a density of {0} people per square mile.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "U.S. regions",
+   "type": "drag",
+   "q": "Which region?",
+   "items": [
+    "New York and Massachusetts",
+    "Ohio and Michigan, near the Great Lakes",
+    "Arizona and New Mexico",
+    "California and Washington"
+   ],
+   "targets": [
+    "Northeast",
+    "Midwest",
+    "Southwest",
+    "West"
+   ]
+  },
+  {
+   "skill": "U.S. regions",
+   "type": "mc",
+   "q": "Which region shares a long border with Mexico?",
+   "options": [
+    "the Northeast",
+    "the Southwest",
+    "the Midwest",
+    "New England"
+   ]
+  },
+  {
+   "skill": "Migration",
+   "type": "drag",
+   "q": "Push or pull?",
+   "items": [
+    "an earthquake destroys homes",
+    "family members already live there",
+    "no hospital in the village",
+    "safe neighborhoods"
+   ],
+   "targets": [
+    "Push",
+    "Pull"
+   ]
+  },
+  {
+   "skill": "Migration",
+   "type": "dropdown",
+   "q": "Choose the correct words.",
+   "text": "Maria {0} from the Philippines in 2015 and {1} to Qatar.",
+   "blanks": [
+    {
+     "options": [
+      "emigrated",
+      "immigrated"
+     ]
+    },
+    {
+     "options": [
+      "emigrated",
+      "immigrated"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Migration",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] People moving into City R each year (thousands)\n2015: 20\n2017: 35\n2019: 50\n2021: 30\n2023: 45",
+   "q": "In which year did the most people move into City R?",
+   "options": [
+    "2019",
+    "2015",
+    "2021",
+    "2023"
+   ]
+  },
+  {
+   "skill": "Migration",
+   "type": "mc",
+   "again": true,
+   "q": "What happened between 2019 and 2021?",
+   "options": [
+    "Fewer people moved in.",
+    "More people moved in.",
+    "No one moved in.",
+    "The city doubled in size."
+   ]
+  },
+  {
+   "skill": "Migration",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "From 2015 to 2019, the number rose by {0} thousand.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Resources",
+   "type": "mc",
+   "q": "Which is a non-renewable resource?",
+   "options": [
+    "wind",
+    "sunlight",
+    "flowing water",
+    "natural gas"
+   ]
+  },
+  {
+   "skill": "Resources",
+   "type": "mc",
+   "q": "Why can forests be called renewable only “if managed”?",
+   "options": [
+    "Forests never regrow.",
+    "Trees are made of oil.",
+    "Trees regrow only if people do not cut them faster than they grow.",
+    "Forests are not resources."
+   ]
+  },
+  {
+   "skill": "Human-environment",
+   "type": "drag",
+   "q": "Depend, adapt or modify?",
+   "items": [
+    "fishing in the sea",
+    "building houses on stilts in flood areas",
+    "draining a wetland for farms"
+   ],
+   "targets": [
+    "Depend on",
+    "Adapt to",
+    "Modify"
+   ]
+  },
+  {
+   "skill": "Human-environment",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "A coastal city built a large sea wall to protect homes from storm waves. Since then, beaches beside the wall have become narrower.",
+   "q": "What does the passage show?",
+   "options": [
+    "The city adapted by moving inland.",
+    "Modifying the environment can have side effects.",
+    "Storms stopped.",
+    "The beaches grew."
+   ]
+  },
+  {
+   "skill": "Settlement",
+   "type": "mc",
+   "q": "Why have many large cities grown near rivers or coasts?",
+   "options": [
+    "Water supports drinking, farming, trade and transport.",
+    "Rivers are always cold.",
+    "Coasts have no storms.",
+    "Mountains are next to every river."
+   ]
+  },
+  {
+   "skill": "Settlement",
+   "type": "hotspot",
+   "ptitle": "Map labels",
+   "q": "Using the Country K rainfall map, tap the region most likely to have the fewest farms.",
+   "sentences": [
+    "East Hills (forests)",
+    "Coastal Strip (fishing towns)",
+    "Central Valley (farms)",
+    "West Desert (oil fields)"
+   ]
+  },
+  {
+   "skill": "Units",
+   "type": "mc",
+   "q": "A weather report says 95°F. What does that mean?",
+   "options": [
+    "freezing",
+    "cool",
+    "mild",
+    "very hot"
+   ]
+  },
+  {
+   "skill": "Units",
+   "type": "mc",
+   "q": "About how many kilometers is 100 miles?",
+   "options": [
+    "160",
+    "62",
+    "100",
+    "1,000"
+   ]
+  },
+  {
+   "skill": "Little words",
+   "type": "mc",
+   "q": "“The new airport is in the east of the city.” The airport is:",
+   "options": [
+    "outside the city, to the east",
+    "in the west",
+    "inside the city, in its eastern part",
+    "in another country"
+   ]
+  },
+  {
+   "skill": "Reasoning",
+   "type": "mc",
+   "q": "You know a fact about a real country, but the map shows something different. What should you answer?",
+   "options": [
+    "what you remember",
+    "what the map shows",
+    "a guess",
+    "nothing"
+   ]
+  },
+  {
+   "skill": "Global links",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "Country A has rich farmland but no oil. Country B has large oil fields but little rain. The two countries trade wheat for oil.",
+   "q": "Why do the countries trade?",
+   "options": [
+    "Each has a resource the other lacks.",
+    "They have the same resources.",
+    "They have no resources.",
+    "Trade is illegal."
+   ]
+  },
+  {
+   "skill": "Global links",
+   "type": "mc",
+   "again": true,
+   "q": "What might happen if a border dispute stopped this trade?",
+   "options": [
+    "Country B would have more wheat.",
+    "Oil would become renewable.",
+    "Nothing would change.",
+    "Country B could face higher food prices."
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[bar] Water used by sector in Region W (%)\nFarming: 70\nIndustry: 20\nHomes: 10\nunit: %",
+   "q": "Which sector uses the most water?",
+   "options": [
+    "industry",
+    "homes",
+    "farming",
+    "they are equal"
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "again": true,
+   "q": "During a drought, which change would save the most water?",
+   "options": [
+    "shorter showers at home",
+    "more efficient irrigation on farms",
+    "closing one office",
+    "painting roofs"
+   ]
+  },
+  {
+   "skill": "Map types",
+   "type": "mc",
+   "q": "Which map best explains why few people live in a mountain range?",
+   "options": [
+    "a physical map",
+    "a political map",
+    "a road map of another country",
+    "a voting map"
+   ]
+  },
+  {
+   "skill": "Map skills",
+   "type": "mc",
+   "q": "On a map, the scale bar shows 1 inch = 50 miles. Two cities are 3 inches apart. How far apart are they?",
+   "options": [
+    "150 miles",
+    "50 miles",
+    "53 miles",
+    "3 miles"
+   ]
+  }
+ ],
+ "checklist": [
+  "use the five-part map check: title, key, compass, scale, labels",
+  "tell physical, political and thematic maps apart",
+  "explain the difference between density and total population",
+  "say when the answer cannot be determined from a map",
+  "name the regions of the United States",
+  "explain push and pull factors and use emigrate, immigrate and migrate",
+  "tell renewable from non-renewable resources",
+  "explain how people depend on, adapt to and modify the land"
+ ]
+}
