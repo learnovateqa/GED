@@ -1,0 +1,1484 @@
+{
+ "n": 3,
+ "title": "Civics & Government II: Branches, Rights & Participation",
+ "minutes": 120,
+ "intro": "You learn what each branch of government does, how a bill becomes a law, and how the branches check one another. You study the Bill of Rights, due process and equal protection, the clauses the test uses most, and how citizens take part: duties, responsibilities, elections and public policy.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Who has power, and what limits it?",
+   "sub": "Civics & Government II: Branches, Rights & Participation"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Explain** the three branches.",
+      "**Follow** a bill as it becomes a law.",
+      "**Use** checks and balances in scenarios.",
+      "**Name** rights, duties and how citizens take part."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The big question",
+   "blocks": [
+    {
+     "remember": "How does the government **use** power and **limit** power while protecting individual rights?"
+    }
+   ]
+  },
+  {
+   "h": "Legislative: Congress",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "House of Representatives",
+       "Senate"
+      ],
+      "rows": [
+       [
+        "435 members",
+        "100 members"
+       ],
+       [
+        "by state population",
+        "2 per state"
+       ],
+       [
+        "2-year terms",
+        "6-year terms"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Bicameral = two houses. Taxes, spending, declaring war → Congress."
+    }
+   ]
+  },
+  {
+   "h": "Executive: the President",
+   "blocks": [
+    {
+     "list": [
+      "Enforces laws",
+      "Commander in chief of the military",
+      "4-year term, at most 2 terms",
+      "Cabinet and agencies carry out laws",
+      "Makes treaties and chooses judges (with the Senate's approval)"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Judicial: the courts",
+   "blocks": [
+    {
+     "list": [
+      "Supreme Court: 9 justices",
+      "Chosen by the President, confirmed by the Senate",
+      "Serve for life (during good behavior)",
+      "**Judicial review:** can declare a law unconstitutional"
+     ]
+    },
+    {
+     "tip": "Judicial review comes from Marbury v. Madison (1803)."
+    }
+   ]
+  },
+  {
+   "h": "How a bill becomes a law",
+   "blocks": [
+    {
+     "flow": [
+      "Introduced",
+      "Committee",
+      "House vote",
+      "Senate vote",
+      "President signs"
+     ]
+    },
+    {
+     "p": "If the President **vetoes** it, Congress can override with **2/3** of both houses."
+    }
+   ]
+  },
+  {
+   "h": "Checks and balances",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Action",
+       "Check"
+      ],
+      "rows": [
+       [
+        "Congress passes a bill",
+        "President can veto"
+       ],
+       [
+        "President vetoes",
+        "Congress overrides (2/3)"
+       ],
+       [
+        "President appoints a judge",
+        "Senate confirms or rejects"
+       ],
+       [
+        "A law breaks the Constitution",
+        "Courts strike it down"
+       ],
+       [
+        "President abuses power",
+        "House impeaches, Senate tries"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The Bill of Rights",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Amendment",
+       "Protects"
+      ],
+      "rows": [
+       [
+        "1st",
+        "speech, religion, press, assembly, petition"
+       ],
+       [
+        "4th",
+        "no unreasonable searches"
+       ],
+       [
+        "5th",
+        "due process; no forced self-incrimination"
+       ],
+       [
+        "6th",
+        "speedy, public trial; a lawyer"
+       ],
+       [
+        "8th",
+        "no cruel and unusual punishment"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Due process and equal protection",
+   "blocks": [
+    {
+     "p": "**Due process (5th and 14th):** fair legal steps before taking life, liberty or property."
+    },
+    {
+     "p": "**Equal protection (14th):** laws must treat people equally."
+    },
+    {
+     "strong": "Brown v. Board of Education (1954): segregated public schools are unconstitutional.",
+     "label": "equal protection"
+    }
+   ]
+  },
+  {
+   "h": "Five clauses the test uses",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Clause",
+       "Power"
+      ],
+      "rows": [
+       [
+        "Commerce",
+        "Congress regulates trade between states"
+       ],
+       [
+        "Necessary and Proper",
+        "implied powers (“elastic”)"
+       ],
+       [
+        "Supremacy",
+        "federal law over conflicting state law"
+       ],
+       [
+        "Equal Protection",
+        "equal treatment by states"
+       ],
+       [
+        "Due Process",
+        "fair legal procedures"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Duties or responsibilities?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Duties (required)",
+       "Responsibilities (should do)"
+      ],
+      "rows": [
+       [
+        "obey laws",
+        "vote"
+       ],
+       [
+        "pay taxes",
+        "stay informed"
+       ],
+       [
+        "serve on a jury",
+        "volunteer"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Elections and parties",
+   "blocks": [
+    {
+     "list": [
+      "Two major parties: Democrats and Republicans",
+      "President chosen by the **Electoral College**: 270 of 538 votes to win",
+      "Citizens influence policy: vote, petition, contact leaders, join groups, protest peacefully"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "3-step question method",
+   "blocks": [
+    {
+     "steps": [
+      "Which branch or level? (make · enforce · interpret)",
+      "Is it a **check** or a **right**?",
+      "Eliminate answers that give one person unlimited power."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Try one",
+   "blocks": [
+    {
+     "passage": "Police search a person's home without a warrant or the owner's permission.",
+     "title": "Scenario"
+    },
+    {
+     "question": "Which amendment is most involved?"
+    },
+    {
+     "p": "**The 4th:** protection from unreasonable searches."
+    }
+   ]
+  },
+  {
+   "h": "Common traps",
+   "blocks": [
+    {
+     "mistake": "Thinking the President makes laws. **Congress** makes laws."
+    },
+    {
+     "mistake": "Thinking voting is a legal duty. In the U.S., it is a **responsibility**."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Legislative makes · Executive enforces · Judicial interprets. Rights limit what government can do."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 4: U.S. History."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "The big question",
+   "blocks": [
+    {
+     "p": "The founders broke away from a king with great power. They built a government strong enough to keep order, but limited enough to protect freedom. Every civics question asks **who holds power** and **what limits it**."
+    },
+    {
+     "remember": "Legislative **makes** laws · Executive **enforces** laws · Judicial **interprets** laws."
+    }
+   ]
+  },
+  {
+   "h": "1 · The legislative branch: Congress",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "House of Representatives",
+       "Senate"
+      ],
+      "rows": [
+       [
+        "Members",
+        "435",
+        "100"
+       ],
+       [
+        "Seats per state",
+        "by population (a large state has many; a small state may have 1)",
+        "2 for every state"
+       ],
+       [
+        "Term",
+        "2 years",
+        "6 years"
+       ],
+       [
+        "Special powers",
+        "starts tax bills; impeaches (accuses) officials",
+        "confirms judges and officials; approves treaties; holds impeachment trials"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Congress is **bicameral** (two houses). It makes laws, sets taxes, controls the budget and has the power to declare war."
+    },
+    {
+     "tip": "Taxes, spending or declaring war in a question? Think **Congress**."
+    }
+   ]
+  },
+  {
+   "h": "2 · How a bill becomes a law",
+   "blocks": [
+    {
+     "steps": [
+      "A member of Congress introduces a **bill**.",
+      "A **committee** studies it and may change it.",
+      "The **House** and the **Senate** each vote. Both must pass the same version.",
+      "The **President** signs it (it becomes law) or **vetoes** it.",
+      "Congress can **override** a veto with a two-thirds vote in both houses."
+     ]
+    },
+    {
+     "mistake": "The President does not make laws. The President signs or vetoes the laws Congress passes."
+    }
+   ]
+  },
+  {
+   "h": "3 · The executive and judicial branches",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Executive",
+       "Judicial"
+      ],
+      "rows": [
+       [
+        "The President: head of state and government; commander in chief",
+        "The Supreme Court: 9 justices, plus lower federal courts"
+       ],
+       [
+        "Elected for 4 years; at most two terms (22nd Amendment)",
+        "Justices are nominated by the President, confirmed by the Senate, and serve for life (during good behavior)"
+       ],
+       [
+        "The Cabinet and agencies carry out laws",
+        "Judicial review: courts can declare laws or actions unconstitutional"
+       ],
+       [
+        "Executive orders direct federal agencies; they must rest on the Constitution or a law, and courts can strike them down",
+        "Judicial review was set by Marbury v. Madison (1803)"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Judges serve for life so they can decide cases fairly, without fear of losing their job."
+    }
+   ]
+  },
+  {
+   "h": "4 · Checks and balances in action",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "When…",
+       "the check is…",
+       "by…"
+      ],
+      "rows": [
+       [
+        "Congress passes a bill",
+        "a veto",
+        "the President"
+       ],
+       [
+        "the President vetoes a bill",
+        "an override (2/3 of both houses)",
+        "Congress"
+       ],
+       [
+        "the President appoints a judge or signs a treaty",
+        "confirmation or approval",
+        "the Senate"
+       ],
+       [
+        "a law or action breaks the Constitution",
+        "judicial review",
+        "the courts"
+       ],
+       [
+        "the President commits serious wrongdoing",
+        "impeachment (House) and trial (Senate)",
+        "Congress"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Separation of powers **divides** the work. Checks and balances let each branch **block** the others."
+    }
+   ]
+  },
+  {
+   "h": "5 · Rights: the Bill of Rights and the 14th Amendment",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Amendment",
+       "Protects"
+      ],
+      "rows": [
+       [
+        "1st",
+        "freedom of speech, religion, press, assembly and petition"
+       ],
+       [
+        "2nd",
+        "the right to keep and bear arms"
+       ],
+       [
+        "4th",
+        "no unreasonable searches and seizures; warrants need probable cause"
+       ],
+       [
+        "5th",
+        "due process; no double jeopardy; no forced self-incrimination (“the right to remain silent”); fair payment if the government takes property"
+       ],
+       [
+        "6th",
+        "a speedy, public trial, an impartial jury and a lawyer"
+       ],
+       [
+        "8th",
+        "no excessive bail or fines; no cruel and unusual punishment"
+       ],
+       [
+        "10th",
+        "powers not given to the national government stay with the states or the people"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Due process** (5th and 14th): the government must follow fair legal steps before taking anyone's life, liberty or property. **Equal protection** (14th): states must treat people equally under the law."
+    },
+    {
+     "strong": "Brown v. Board of Education (1954): the Supreme Court ruled that racially segregated public schools violated equal protection.",
+     "label": "landmark case"
+    }
+   ]
+  },
+  {
+   "h": "6 · Clauses the test uses",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Clause",
+       "Where",
+       "What it does",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Commerce Clause",
+        "Article I",
+        "Congress regulates trade between states and with other nations",
+        "the Civil Rights Act of 1964 banned discrimination in hotels and restaurants, upheld as regulating interstate commerce"
+       ],
+       [
+        "Necessary and Proper (“Elastic”) Clause",
+        "Article I",
+        "Congress can make laws needed to carry out its listed powers (implied powers)",
+        "a national bank (McCulloch v. Maryland, 1819)"
+       ],
+       [
+        "Supremacy Clause",
+        "Article VI",
+        "the Constitution and federal laws are the supreme law",
+        "a valid federal law overrides a conflicting state law"
+       ],
+       [
+        "Equal Protection Clause",
+        "14th Amendment",
+        "states must treat people equally",
+        "Brown v. Board of Education"
+       ],
+       [
+        "Due Process Clause",
+        "5th and 14th Amendments",
+        "fair legal procedures",
+        "a fair trial before prison"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "7 · Citizens, elections and public policy",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Duties (required by law)",
+       "Responsibilities (expected, voluntary)"
+      ],
+      "rows": [
+       [
+        "obey laws",
+        "vote in elections"
+       ],
+       [
+        "pay taxes",
+        "stay informed about issues"
+       ],
+       [
+        "serve on a jury when called",
+        "volunteer and help the community"
+       ],
+       [
+        "(men 18–25) register for the Selective Service",
+        "respect others' rights"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Elections:** U.S. politics has two major parties, Democrats and Republicans. The President is chosen by the **Electoral College**: each state has electors, and a candidate needs **270 of 538** electoral votes to win."
+    },
+    {
+     "p": "**Public policy** is what government does to solve problems (health, schools, roads). Citizens influence it by voting, signing petitions, contacting officials, joining interest groups and protesting peacefully."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "bicameral",
+   "having two houses (the House and the Senate)"
+  ],
+  [
+   "bill",
+   "a proposed law"
+  ],
+  [
+   "veto",
+   "the President's rejection of a bill"
+  ],
+  [
+   "override",
+   "Congress passing a bill after a veto, with a 2/3 vote"
+  ],
+  [
+   "impeach",
+   "to formally accuse an official of wrongdoing (done by the House)"
+  ],
+  [
+   "judicial review",
+   "the courts' power to declare a law unconstitutional"
+  ],
+  [
+   "unconstitutional",
+   "against the Constitution"
+  ],
+  [
+   "Bill of Rights",
+   "the first ten amendments"
+  ],
+  [
+   "due process",
+   "fair legal procedures before taking life, liberty or property"
+  ],
+  [
+   "equal protection",
+   "the rule that laws must treat people equally"
+  ],
+  [
+   "civil liberties",
+   "basic freedoms protected from government, like speech and religion"
+  ],
+  [
+   "Electoral College",
+   "the system of electors that chooses the President"
+  ],
+  [
+   "civic duty",
+   "something citizens must do by law"
+  ],
+  [
+   "civic responsibility",
+   "something citizens should do to help democracy"
+  ],
+  [
+   "public policy",
+   "government action to solve a public problem"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Branches",
+   "type": "drag",
+   "q": "Which branch?",
+   "items": [
+    "passes laws",
+    "vetoes a bill",
+    "decides if a law is constitutional",
+    "declares war"
+   ],
+   "targets": [
+    "Legislative",
+    "Executive",
+    "Judicial"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "why": "Congress passes laws and declares war. The President vetoes. The courts decide constitutionality."
+  },
+  {
+   "level": "easy",
+   "skill": "Congress",
+   "type": "dropdown",
+   "q": "Complete the facts.",
+   "text": "The Senate has {0} members: {1} from each state.",
+   "blanks": [
+    {
+     "options": [
+      "100",
+      "435",
+      "50"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "1",
+      "2",
+      "it depends on population"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Every state has two senators, so there are 100."
+  },
+  {
+   "level": "easy",
+   "skill": "Rights",
+   "type": "drag",
+   "q": "Which amendment?",
+   "items": [
+    "freedom of speech and religion",
+    "no unreasonable searches",
+    "the right to a lawyer and a speedy trial",
+    "no cruel and unusual punishment"
+   ],
+   "targets": [
+    "1st",
+    "4th",
+    "6th",
+    "8th"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "These are four of the most tested rights in the Bill of Rights."
+  },
+  {
+   "level": "easy",
+   "skill": "Citizenship",
+   "type": "drag",
+   "q": "Duty or responsibility?",
+   "items": [
+    "pay taxes",
+    "vote",
+    "serve on a jury when called",
+    "volunteer in your community"
+   ],
+   "targets": [
+    "Duty (required)",
+    "Responsibility (voluntary)"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Duties are required by law. Responsibilities are what good citizens should do."
+  },
+  {
+   "level": "easy",
+   "skill": "Bill to law",
+   "type": "drag",
+   "q": "Put the steps in order.",
+   "items": [
+    "A member introduces a bill.",
+    "A committee studies it.",
+    "Both houses pass it.",
+    "The President signs it."
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Introduce, committee, both houses, President."
+  },
+  {
+   "level": "guided",
+   "skill": "Checks and balances",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "The President nominates a new Supreme Court justice. The Senate votes 52 to 48 against the nominee.",
+   "q": "Which check is shown?",
+   "options": [
+    "The courts check Congress.",
+    "The President checks the courts.",
+    "The Senate checks the President's power to appoint.",
+    "The states check Congress."
+   ],
+   "answer": 2,
+   "why": "Appointments need Senate approval. Rejecting a nominee is a legislative check on the executive."
+  },
+  {
+   "level": "guided",
+   "skill": "Rights",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A newspaper prints an article that criticizes the governor. The governor orders the police to close the newspaper.",
+   "q": "Which right is being violated?",
+   "options": [
+    "the right to a lawyer (6th)",
+    "freedom of the press (1st Amendment)",
+    "protection from searches (4th)",
+    "the right to bear arms (2nd)"
+   ],
+   "answer": 1,
+   "why": "The 1st Amendment protects the press, including criticism of officials."
+  },
+  {
+   "level": "guided",
+   "skill": "Judicial review",
+   "type": "mc",
+   "q": "Which branch can declare a law passed by Congress unconstitutional?",
+   "options": [
+    "the Supreme Court",
+    "the President",
+    "the Senate",
+    "the states"
+   ],
+   "answer": 0,
+   "why": "That power is judicial review, held by the courts."
+  },
+  {
+   "level": "guided",
+   "skill": "Bill to law",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "The President vetoes a bill. Later, 70 of 100 senators and 300 of 435 representatives vote to pass it again.",
+   "q": "What happens to the bill?",
+   "options": [
+    "It dies, because the President vetoed it.",
+    "It goes to the Supreme Court.",
+    "It goes to the states.",
+    "It becomes law, because both houses passed it by at least two-thirds."
+   ],
+   "answer": 3,
+   "why": "Two-thirds of 100 is about 67 and of 435 is 290. Both votes are above two-thirds, so the veto is overridden."
+  },
+  {
+   "level": "guided",
+   "skill": "Executive",
+   "type": "mc",
+   "q": "How long is a President's term, and how many terms can a President be elected to?",
+   "options": [
+    "6 years, 1 term",
+    "2 years, no limit",
+    "4 years, at most 2 terms",
+    "life"
+   ],
+   "answer": 2,
+   "why": "Four-year terms, and the 22nd Amendment limits a President to two elected terms."
+  },
+  {
+   "level": "application",
+   "skill": "Equal protection",
+   "type": "mc",
+   "ptitle": "Brown v. Board of Education, 1954 (from the Court's opinion)",
+   "passage": "“We conclude that, in the field of public education, the doctrine of ‘separate but equal’ has no place. Separate educational facilities are inherently unequal.”",
+   "q": "Which part of the Constitution was the basis for this decision?",
+   "options": [
+    "the 2nd Amendment",
+    "the Equal Protection Clause of the 14th Amendment",
+    "the Commerce Clause",
+    "the Preamble"
+   ],
+   "answer": 1,
+   "why": "The Court held that segregated schools denied equal protection of the laws."
+  },
+  {
+   "level": "application",
+   "skill": "Equal protection",
+   "type": "mc",
+   "again": true,
+   "q": "What was the effect of this ruling?",
+   "options": [
+    "Racial segregation in public schools was declared unconstitutional.",
+    "Schools closed for good.",
+    "States could keep segregated schools.",
+    "Private schools became illegal."
+   ],
+   "answer": 0,
+   "why": "“Separate educational facilities are inherently unequal” ended legal segregation in public schools."
+  },
+  {
+   "level": "application",
+   "skill": "Clauses",
+   "type": "drag",
+   "q": "Which clause?",
+   "items": [
+    "Congress creates a national bank to carry out its money powers.",
+    "Congress regulates trucks that cross state lines.",
+    "A federal law overrides a conflicting state law.",
+    "The police must follow fair legal steps before jailing someone."
+   ],
+   "targets": [
+    "Necessary and Proper",
+    "Commerce",
+    "Supremacy",
+    "Due Process"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Implied powers, interstate trade, federal over state, fair procedures."
+  },
+  {
+   "level": "application",
+   "skill": "Elections",
+   "type": "fill",
+   "q": "Type the number.",
+   "text": "A candidate needs {0} electoral votes to become President.",
+   "blanks": [
+    {
+     "accept": [
+      "270"
+     ]
+    }
+   ],
+   "why": "There are 538 electors; a majority is 270."
+  },
+  {
+   "level": "application",
+   "skill": "Rights",
+   "type": "hotspot",
+   "ptitle": "Police report",
+   "q": "Tap the sentence that may raise a 4th Amendment problem.",
+   "sentences": [
+    "Officers received a call about a break-in.",
+    "They spoke with neighbors on the street.",
+    "Officers entered and searched a nearby house without a warrant or the owner's permission.",
+    "They wrote a report at the station."
+   ],
+   "answer": 2,
+   "why": "A search without a warrant or permission may be an unreasonable search under the 4th Amendment."
+  },
+  {
+   "level": "challenge",
+   "skill": "Checks and balances",
+   "type": "drag",
+   "q": "Match the action to the check.",
+   "items": [
+    "Congress passes a bill.",
+    "The President vetoes the bill.",
+    "The President signs a treaty.",
+    "Congress passes a law that breaks the Constitution."
+   ],
+   "targets": [
+    "The President may veto it.",
+    "Congress may override with 2/3.",
+    "The Senate must approve it.",
+    "The courts may strike it down."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each action by one branch can be limited by another."
+  },
+  {
+   "level": "challenge",
+   "skill": "Clauses",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In 1964, Congress passed a law banning racial discrimination in hotels and restaurants. Congress argued that discrimination made it harder for people to travel and do business across state lines.",
+   "q": "Which power did Congress mainly rely on?",
+   "options": [
+    "the power to declare war",
+    "the Supremacy Clause",
+    "the 2nd Amendment",
+    "the Commerce Clause"
+   ],
+   "answer": 3,
+   "why": "Linking the law to travel and business between states is the Commerce Clause."
+  },
+  {
+   "level": "challenge",
+   "skill": "Public policy",
+   "type": "mc",
+   "q": "Which is the best example of a citizen influencing public policy?",
+   "options": [
+    "buying a new car",
+    "watching a film",
+    "writing to a member of Congress about a proposed law",
+    "changing jobs"
+   ],
+   "answer": 2,
+   "why": "Contacting officials is one way citizens influence what government does."
+  },
+  {
+   "level": "challenge",
+   "skill": "Executive",
+   "type": "mc",
+   "q": "Which statement about executive orders is most accurate?",
+   "options": [
+    "They are laws passed by Congress.",
+    "They direct federal agencies, but they must be based on the Constitution or a law, and courts can strike them down.",
+    "They can change the Constitution.",
+    "They cannot be challenged."
+   ],
+   "answer": 1,
+   "why": "Executive orders guide agencies within the President's legal authority, and they are subject to judicial review."
+  },
+  {
+   "level": "challenge",
+   "skill": "Rights",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A man is found not guilty of a crime. Later, the government tries to put him on trial again for the same crime.",
+   "q": "Which protection applies?",
+   "options": [
+    "protection from double jeopardy (5th Amendment)",
+    "freedom of religion (1st)",
+    "the right to bear arms (2nd)",
+    "protection from cruel punishment (8th)"
+   ],
+   "answer": 0,
+   "why": "The 5th Amendment says a person cannot be tried twice for the same crime after being found not guilty."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Branches",
+   "type": "drag",
+   "q": "Which branch?",
+   "items": [
+    "interprets laws",
+    "enforces laws",
+    "makes laws"
+   ],
+   "targets": [
+    "Legislative",
+    "Executive",
+    "Judicial"
+   ]
+  },
+  {
+   "skill": "Branches",
+   "type": "mc",
+   "q": "Which branch has the power to declare war?",
+   "options": [
+    "the President",
+    "the Supreme Court",
+    "the states",
+    "Congress"
+   ]
+  },
+  {
+   "skill": "Congress",
+   "type": "mc",
+   "q": "How is the number of representatives for each state in the House decided?",
+   "options": [
+    "two per state",
+    "by the President",
+    "by the state's population",
+    "by the state's size in square miles"
+   ]
+  },
+  {
+   "skill": "Congress",
+   "type": "fill",
+   "q": "Type the number.",
+   "text": "The House of Representatives has {0} members.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Congress",
+   "type": "mc",
+   "q": "A legislature with two houses is called:",
+   "options": [
+    "unicameral",
+    "bicameral",
+    "federal",
+    "judicial"
+   ]
+  },
+  {
+   "skill": "Bill to law",
+   "type": "mc",
+   "q": "After both houses pass a bill, where does it go?",
+   "options": [
+    "to the President",
+    "to the Supreme Court",
+    "to the states",
+    "to the voters"
+   ]
+  },
+  {
+   "skill": "Bill to law",
+   "type": "dropdown",
+   "q": "Complete the sentence.",
+   "text": "If the President vetoes a bill, Congress can override the veto with a {0} vote in both houses.",
+   "blanks": [
+    {
+     "options": [
+      "simple majority",
+      "two-thirds",
+      "unanimous"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Executive",
+   "type": "mc",
+   "q": "The President's role as commander in chief means the President:",
+   "options": [
+    "writes laws",
+    "chooses state governors",
+    "runs the Supreme Court",
+    "leads the military"
+   ]
+  },
+  {
+   "skill": "Executive",
+   "type": "mc",
+   "q": "Which amendment limits a President to two elected terms?",
+   "options": [
+    "the 1st",
+    "the 10th",
+    "the 14th",
+    "the 22nd"
+   ]
+  },
+  {
+   "skill": "Judicial review",
+   "type": "mc",
+   "q": "Which case established judicial review?",
+   "options": [
+    "Marbury v. Madison (1803)",
+    "Brown v. Board of Education (1954)",
+    "McCulloch v. Maryland (1819)",
+    "none"
+   ]
+  },
+  {
+   "skill": "Judicial review",
+   "type": "mc",
+   "q": "Why do federal judges serve for life (during good behavior)?",
+   "options": [
+    "Because no one wants the job.",
+    "So the President can control them.",
+    "So they can decide cases fairly without fear of losing their job.",
+    "Because they are elected."
+   ]
+  },
+  {
+   "skill": "Checks and balances",
+   "type": "drag",
+   "q": "Who checks whom?",
+   "items": [
+    "The House impeaches the President.",
+    "The President vetoes a bill.",
+    "The Supreme Court strikes down a law.",
+    "The Senate rejects a judge."
+   ],
+   "targets": [
+    "Legislative checks Executive",
+    "Executive checks Legislative",
+    "Judicial checks Legislative",
+    "Legislative checks Executive and Judicial"
+   ]
+  },
+  {
+   "skill": "Checks and balances",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "The President signs a treaty with another country. The Senate votes, but fewer than two-thirds of senators approve it.",
+   "q": "What is the result?",
+   "options": [
+    "The treaty becomes law anyway.",
+    "The treaty is not approved.",
+    "The Supreme Court signs it.",
+    "The House decides."
+   ]
+  },
+  {
+   "skill": "Checks and balances",
+   "type": "mc",
+   "q": "Which is the main purpose of checks and balances?",
+   "options": [
+    "to keep any one branch from becoming too powerful",
+    "to make laws faster",
+    "to give states more money",
+    "to choose the President"
+   ]
+  },
+  {
+   "skill": "Rights",
+   "type": "drag",
+   "q": "Which amendment protects each right?",
+   "items": [
+    "freedom of religion",
+    "protection from unreasonable searches",
+    "the right to remain silent",
+    "a speedy, public trial"
+   ],
+   "targets": [
+    "1st",
+    "4th",
+    "5th",
+    "6th"
+   ]
+  },
+  {
+   "skill": "Rights",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A group of workers holds a peaceful march outside city hall to ask for safer working conditions.",
+   "q": "Which rights are they using?",
+   "options": [
+    "a speedy trial (6th)",
+    "bearing arms (2nd)",
+    "protection from searches (4th)",
+    "assembly and petition (1st Amendment)"
+   ]
+  },
+  {
+   "skill": "Rights",
+   "type": "hotspot",
+   "ptitle": "Report",
+   "q": "Tap the sentence that describes cruel and unusual punishment, banned by the 8th Amendment.",
+   "sentences": [
+    "The man was arrested for stealing bread.",
+    "He was given a lawyer.",
+    "The judge sentenced him to be whipped in public.",
+    "The trial was held in public."
+   ]
+  },
+  {
+   "skill": "Equal protection",
+   "type": "mc",
+   "q": "The 14th Amendment says no state may deny any person:",
+   "options": [
+    "a driver's license",
+    "a job",
+    "the equal protection of the laws",
+    "free housing"
+   ]
+  },
+  {
+   "skill": "Equal protection",
+   "type": "mc",
+   "ptitle": "Brown v. Board of Education, 1954",
+   "passage": "“Separate educational facilities are inherently unequal.”",
+   "q": "What was the Court's decision about?",
+   "options": [
+    "school taxes",
+    "racial segregation in public schools",
+    "the right to vote",
+    "freedom of the press"
+   ]
+  },
+  {
+   "skill": "Due process",
+   "type": "mc",
+   "q": "Due process means the government must:",
+   "options": [
+    "follow fair legal steps before taking life, liberty or property",
+    "process every request in one day",
+    "never arrest anyone",
+    "approve every law"
+   ]
+  },
+  {
+   "skill": "Clauses",
+   "type": "drag",
+   "q": "Match the clause.",
+   "items": [
+    "regulate trade between states",
+    "make laws needed to carry out listed powers",
+    "federal law is supreme"
+   ],
+   "targets": [
+    "Commerce Clause",
+    "Necessary and Proper Clause",
+    "Supremacy Clause"
+   ]
+  },
+  {
+   "skill": "Clauses",
+   "type": "mc",
+   "q": "The Necessary and Proper Clause is called the “elastic clause” because:",
+   "options": [
+    "it can be removed",
+    "it is about rubber",
+    "it limits Congress",
+    "it lets Congress's powers stretch to include implied powers"
+   ]
+  },
+  {
+   "skill": "Clauses",
+   "type": "mc",
+   "q": "Which case said Congress could create a national bank using implied powers?",
+   "options": [
+    "McCulloch v. Maryland (1819)",
+    "Brown v. Board of Education",
+    "Marbury v. Madison",
+    "none"
+   ]
+  },
+  {
+   "skill": "Citizenship",
+   "type": "drag",
+   "q": "Duty or responsibility?",
+   "items": [
+    "obey the law",
+    "stay informed about issues",
+    "pay taxes",
+    "vote"
+   ],
+   "targets": [
+    "Duty",
+    "Responsibility"
+   ]
+  },
+  {
+   "skill": "Citizenship",
+   "type": "mc",
+   "q": "Which is a civic duty required by law?",
+   "options": [
+    "joining a political party",
+    "volunteering at a library",
+    "serving on a jury when called",
+    "watching the news"
+   ]
+  },
+  {
+   "skill": "Elections",
+   "type": "mc",
+   "q": "How is the President chosen?",
+   "options": [
+    "by Congress only",
+    "by the Electoral College",
+    "by the Supreme Court",
+    "by the governors"
+   ]
+  },
+  {
+   "skill": "Elections",
+   "type": "fill",
+   "q": "Type the number.",
+   "text": "There are {0} electoral votes in total.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Elections",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Candidate | Electoral votes |\n| Candidate A | 281 |\n| Candidate B | 257 |",
+   "q": "Who wins the election?",
+   "options": [
+    "Candidate A, with more than 270",
+    "Candidate B",
+    "No one",
+    "Congress decides"
+   ]
+  },
+  {
+   "skill": "Public policy",
+   "type": "mc",
+   "q": "Which is an example of public policy?",
+   "options": [
+    "a family's dinner plan",
+    "a private club's colors",
+    "a person's favorite song",
+    "a city law requiring helmets for bicycle riders"
+   ]
+  },
+  {
+   "skill": "Public policy",
+   "type": "mc",
+   "q": "Which is a peaceful way for citizens to influence public policy?",
+   "options": [
+    "ignoring the law",
+    "refusing to pay taxes",
+    "signing a petition",
+    "damaging property"
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[bar] Voter turnout by age group in an election (%)\n18–29: 42\n30–44: 55\n45–64: 66\n65+: 72\nunit: %",
+   "q": "Which age group voted the most?",
+   "options": [
+    "18–29",
+    "30–44",
+    "45–64",
+    "65+"
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "again": true,
+   "q": "Which conclusion does the chart support?",
+   "options": [
+    "Young people never vote.",
+    "Turnout was higher in older age groups.",
+    "Everyone over 65 voted.",
+    "Turnout was the same for all ages."
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "The difference between the highest and lowest turnout is {0} percentage points.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Executive",
+   "type": "mc",
+   "q": "Who carries out laws for the executive branch?",
+   "options": [
+    "the Cabinet departments and agencies",
+    "the Supreme Court",
+    "the House",
+    "the states only"
+   ]
+  },
+  {
+   "skill": "Rights",
+   "type": "mc",
+   "q": "Why does the Bill of Rights matter for limited government?",
+   "options": [
+    "It gives the President more power.",
+    "It removes the courts.",
+    "It sets tax rates.",
+    "It lists freedoms the government must respect."
+   ]
+  }
+ ],
+ "checklist": [
+  "explain what each branch does",
+  "describe the House and the Senate",
+  "follow the steps of how a bill becomes a law",
+  "use checks and balances to answer a scenario question",
+  "name the main rights in the Bill of Rights",
+  "explain due process and equal protection",
+  "match the Commerce, Necessary and Proper and Supremacy clauses to examples",
+  "tell civic duties from responsibilities and explain the Electoral College"
+ ]
+}

@@ -140,6 +140,26 @@
 
   /* ====================== QUESTION TYPES ======================
      mc · dropdown · fill · drag (tap an item, then tap a box) · hotspot (tap the right sentence) */
+  /* passages can hold tables ("| a | b |" lines; the first row is the header) and simple charts:
+     "[bar] Title\nlabel: value\n…" or "[line] Title\n…" with an optional "unit: %" line. Charts are drawn as SVG with every value written on them. */
+  function chartSVG(kind, title, rows, unit) {
+    const W = 460, H = 280, L = 58, R = 12, T = 52, B = 40, max = Math.max(...rows.map(r => r[1]), 0), mag = Math.pow(10, Math.floor(Math.log10(max || 1))), step = [1, 2, 4, 10, 20].map(f => f * mag / 4).find(st => max / st <= 5) || mag, top = Math.max(step, Math.ceil(max / step) * step), iw = W - L - R, ih = H - T - B;
+    const x = i => L + (kind === "bar" ? (i + 0.5) * iw / rows.length : rows.length < 2 ? iw / 2 : i * iw / (rows.length - 1)), y = v => T + ih - v / top * ih, grid = Array.from({ length: Math.round(top / step) + 1 }, (_, i) => i * step);
+    const fmtv = v => (Math.round(v * 10) / 10).toLocaleString("en-US") + (unit === "%" ? "%" : "");
+    let g = grid.map(v => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#d9dee5"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="15" fill="#5b6470">${fmtv(v)}</text>`).join("");
+    if (kind === "bar") { const bw = Math.min(60, iw / rows.length * 0.6); g += rows.map((r, i) => `<rect x="${x(i) - bw / 2}" y="${y(r[1])}" width="${bw}" height="${T + ih - y(r[1])}" fill="var(--brand)" rx="3"/><text x="${x(i)}" y="${y(r[1]) - 5}" text-anchor="middle" font-size="16" font-weight="700" fill="#1d2b4f">${fmtv(r[1])}</text>`).join(""); }
+    else g += `<polyline fill="none" stroke="var(--brand)" stroke-width="3" points="${rows.map((r, i) => x(i) + "," + y(r[1])).join(" ")}"/>` + rows.map((r, i) => `<circle cx="${x(i)}" cy="${y(r[1])}" r="4.5" fill="var(--brand)"/><text x="${x(i)}" y="${y(r[1]) - 10}" text-anchor="middle" font-size="16" font-weight="700" fill="#1d2b4f">${fmtv(r[1])}</text>`).join("");
+    g += rows.map((r, i) => `<text x="${x(i)}" y="${H - B + 24}" text-anchor="middle" font-size="15" fill="#1d2b4f">${esc(r[0])}</text>`).join("");
+    return `<figure class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}: ${rows.map(r => esc(r[0]) + " " + fmtv(r[1])).join(", ")}"><text x="${W / 2}" y="22" text-anchor="middle" font-size="17" font-weight="700" fill="#1d2b4f">${esc(title)}</text>${g}</svg></figure>`;
+  }
+  function paras(text) {
+    return String(text).split("\n\n").map(p => {
+      const lines = p.split("\n"), m = lines[0].match(/^\[(bar|line)\]\s*(.*)$/);
+      if (m) { let unit = ""; const rows = lines.slice(1).filter(l => { const u = l.match(/^unit:\s*(.*)$/); if (u) { unit = u[1].trim(); return false; } return l.trim(); }).map(l => { const i = l.lastIndexOf(":"); return [l.slice(0, i).trim(), parseFloat(l.slice(i + 1).replace(/[^0-9.\-]/g, ""))]; }); return chartSVG(m[1], m[2], rows, unit); }
+      if (lines.every(l => /^\|/.test(l.trim()))) { const rows = lines.map(l => l.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim())); return `<div class="scroll"><table class="tbl dtab"><thead><tr>${rows[0].map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; }
+      return `<p>${fmt(p)}</p>`;
+    }).join("");
+  }
   function qHTML(it, i, total, pre) {
     const id = pre + i;
     let body = "";
@@ -160,8 +180,8 @@
     }
     return `<div class="q" id="${id}" data-i="${i}" data-type="${it.type}">
       <p class="meta"><span>Question ${i + 1} of ${total}</span><span>·</span><span>${TYPE[it.type]}</span></p>
-      ${it.again && it._prev ? `<details class="again"><summary>Show the passage again</summary><div class="pass en">${it._prev.split("\n\n").map(p => `<p>${fmt(p)}</p>`).join("")}</div></details>` : ""}
-      ${it.passage ? `<div class="pass en">${it.ptitle ? `<b class="ti">${esc(it.ptitle)}</b>` : ""}${it.passage.split("\n\n").map(p => `<p>${fmt(p)}</p>`).join("")}</div>` : ""}
+      ${it.again && it._prev ? `<details class="again"><summary>Show the passage again</summary><div class="pass en">${paras(it._prev)}</div></details>` : ""}
+      ${it.passage ? `<div class="pass en">${it.ptitle ? `<b class="ti">${esc(it.ptitle)}</b>` : ""}${paras(it.passage)}</div>` : ""}
       ${it.q ? `<p class="stem en">${fmt(it.q)}</p>` : ""}${body}<div data-fb></div></div>`;
   }
   /* make the tap-based items work */
@@ -359,7 +379,7 @@
     if (b.list) return `<ul>${b.list.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>`;
     if (b.steps) return `<ol>${b.steps.map(x => `<li>${fmt(x)}</li>`).join("")}</ol>`;
     if (b.flow) return `<div class="flow en">${b.flow.map(x => `<span>${esc(x)}</span>`).join('<i aria-hidden="true">→</i>')}</div>`;
-    if (b.passage) return `<div class="pass en">${b.title ? `<b class="ti">${esc(b.title)}</b>` : ""}${b.passage.split("\n\n").map(p => `<p>${fmt(p)}</p>`).join("")}</div>`;
+    if (b.passage) return `<div class="pass en">${b.title ? `<b class="ti">${esc(b.title)}</b>` : ""}${paras(b.passage)}</div>`;
     if (b.question) return `<p class="en"><b>Question:</b> ${fmt(b.question)}</p>`;
     if (b.weak) return `<div class="box weak"><span class="lab">✗ Weak ${esc(b.label || "answer")}</span><span class="en">${fmt(b.weak)}</span>${b.note ? `<span class="note">${fmt(b.note)}</span>` : ""}</div>`;
     if (b.strong) return `<div class="box strong"><span class="lab">✓ Strong ${esc(b.label || "answer")}</span><span class="en">${fmt(b.strong)}</span>${b.note ? `<span class="note">${fmt(b.note)}</span>` : ""}</div>`;

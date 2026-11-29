@@ -1,0 +1,1520 @@
+{
+ "n": 2,
+ "title": "Civics & Government I: Foundations & Constitution",
+ "minutes": 120,
+ "intro": "You learn why governments exist, the main types of government, and the big ideas behind the U.S. government: popular sovereignty, rule of law, limited government and natural rights. Then you see why the Constitution replaced the Articles of Confederation, what the Preamble says, and how power is divided: separation of powers, checks and balances, and federalism.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Strong enough to keep order. Limited enough to protect freedom.",
+   "sub": "Civics & Government I: Foundations & Constitution"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Explain** why government exists.",
+      "**Compare** types of government.",
+      "**Use** the founding ideas: popular sovereignty, rule of law, natural rights.",
+      "**Divide** power: separation, checks and balances, federalism."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why civics matters",
+   "blocks": [
+    {
+     "p": "Civics & Government is about **half** of the Social Studies test."
+    },
+    {
+     "remember": "Every civics question asks: **Why was the U.S. government designed this way?**"
+    }
+   ]
+  },
+  {
+   "h": "The central idea",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Goal",
+       "How"
+      ],
+      "rows": [
+       [
+        "Maintain order",
+        "laws, defense, courts"
+       ],
+       [
+        "Prevent tyranny",
+        "divide power"
+       ],
+       [
+        "Protect rights",
+        "speech, religion, fair trials"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Types of government",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Who rules"
+      ],
+      "rows": [
+       [
+        "Absolute monarchy",
+        "a king or queen with total power"
+       ],
+       [
+        "Dictatorship",
+        "one leader, no free elections"
+       ],
+       [
+        "Direct democracy",
+        "citizens vote on every law"
+       ],
+       [
+        "Representative democracy",
+        "citizens elect leaders to make laws"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Is the U.S. a direct democracy?",
+   "blocks": [
+    {
+     "weak": "Every citizen votes on every law.",
+     "label": "direct democracy"
+    },
+    {
+     "strong": "Citizens elect representatives who make the laws.",
+     "label": "the United States"
+    },
+    {
+     "tip": "Also called a republic or a constitutional republic."
+    }
+   ]
+  },
+  {
+   "h": "Founding ideas",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Idea",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "Natural rights",
+        "life, liberty, property belong to everyone"
+       ],
+       [
+        "Consent of the governed",
+        "power comes from the people"
+       ],
+       [
+        "Social contract",
+        "people accept laws; government protects rights"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "John Locke's ideas shaped the Declaration of Independence."
+    }
+   ]
+  },
+  {
+   "h": "Four principles",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Principle",
+       "Think"
+      ],
+      "rows": [
+       [
+        "Popular sovereignty",
+        "power to the people"
+       ],
+       [
+        "Rule of law",
+        "no one is above the law"
+       ],
+       [
+        "Limited government",
+        "only the powers the Constitution gives"
+       ],
+       [
+        "Individual rights",
+        "freedoms the government must respect"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The first attempt",
+   "blocks": [
+    {
+     "p": "**Articles of Confederation (1781):** a very weak central government."
+    },
+    {
+     "list": [
+      "No power to collect taxes",
+      "No president to enforce laws",
+      "No national courts"
+     ]
+    },
+    {
+     "p": "**Shays' Rebellion (1786–87)** showed the weakness → the Constitution was written in **1787**."
+    }
+   ]
+  },
+  {
+   "h": "The Preamble",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Phrase",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "We the People",
+        "power comes from citizens"
+       ],
+       [
+        "establish Justice",
+        "fair courts"
+       ],
+       [
+        "insure domestic Tranquility",
+        "peace at home"
+       ],
+       [
+        "provide for the common defence",
+        "protect the nation"
+       ],
+       [
+        "secure the Blessings of Liberty",
+        "protect freedom"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Three ways to divide power",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Principle",
+       "Key word"
+      ],
+      "rows": [
+       [
+        "Separation of powers",
+        "DIVIDE into 3 branches"
+       ],
+       [
+        "Checks and balances",
+        "BLOCK each other"
+       ],
+       [
+        "Federalism",
+        "LEVELS: national and state"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The three branches",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Branch",
+       "Who",
+       "Job"
+      ],
+      "rows": [
+       [
+        "Legislative",
+        "Congress",
+        "makes laws"
+       ],
+       [
+        "Executive",
+        "President",
+        "enforces laws"
+       ],
+       [
+        "Judicial",
+        "courts",
+        "interprets laws"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Federalism",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "National",
+       "Both",
+       "States"
+      ],
+      "rows": [
+       [
+        "print money",
+        "collect taxes",
+        "run schools"
+       ],
+       [
+        "declare war",
+        "build roads",
+        "driver's licenses"
+       ],
+       [
+        "make treaties",
+        "set up courts",
+        "local elections"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Supremacy Clause: the Constitution and federal laws made under it are the supreme law."
+    }
+   ]
+  },
+  {
+   "h": "Changing the Constitution",
+   "blocks": [
+    {
+     "flow": [
+      "Propose: 2/3 of Congress",
+      "Ratify: 3/4 of the states"
+     ]
+    },
+    {
+     "p": "The first ten amendments are the **Bill of Rights (1791)**."
+    }
+   ]
+  },
+  {
+   "h": "Timeline",
+   "blocks": [
+    {
+     "flow": [
+      "1776 Declaration",
+      "1781 Articles",
+      "1787 Constitution",
+      "1791 Bill of Rights"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Try one",
+   "blocks": [
+    {
+     "passage": "In 1998, the House of Representatives impeached President Clinton. In 1999, the Senate voted not to remove him.",
+     "title": "Scenario"
+    },
+    {
+     "question": "Which principle does this show?"
+    },
+    {
+     "p": "**Checks and balances:** Congress checks the President."
+    }
+   ]
+  },
+  {
+   "h": "Common traps",
+   "blocks": [
+    {
+     "mistake": "Mixing up **separation of powers** (dividing) and **checks and balances** (blocking)."
+    },
+    {
+     "mistake": "Thinking the U.S. is a **direct** democracy."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Separation = divide. Checks = block. Federalism = levels. Power comes from the people."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 3: Civics & Government II."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Why civics comes first",
+   "blocks": [
+    {
+     "p": "Civics & Government is about **half** of the GED® Social Studies test. You do not need to memorize every amendment. You need to understand **how the Constitution balances power and protects people**."
+    },
+    {
+     "remember": "The key question: **Why was the U.S. government designed this way?** To be strong enough to keep order, but limited enough to prevent tyranny and protect rights."
+    }
+   ]
+  },
+  {
+   "h": "1 · The purpose of government",
+   "blocks": [
+    {
+     "p": "A **government** is the group that makes and enforces laws for a society. Governments keep order, protect people, provide services and settle disputes."
+    },
+    {
+     "p": "**The social contract:** people agree to follow laws and give up some freedom. In return, the government protects their rights. The English thinker **John Locke** wrote that people have **natural rights** to life, liberty and property, and that government gets its power from the **consent of the governed**."
+    },
+    {
+     "strong": "“…that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed…”",
+     "label": "Declaration of Independence, 1776",
+     "note": "Natural rights and consent of the governed, the ideas of Locke."
+    }
+   ]
+  },
+  {
+   "h": "2 · Types of government",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Who has power",
+       "Example of a sign"
+      ],
+      "rows": [
+       [
+        "Absolute monarchy",
+        "a king or queen, by birth, with no limits",
+        "the ruler's word is law"
+       ],
+       [
+        "Constitutional monarchy",
+        "a monarch with limited power, plus an elected parliament",
+        "a king and an elected prime minister"
+       ],
+       [
+        "Dictatorship",
+        "one leader or group, often by force",
+        "no free elections, no free press"
+       ],
+       [
+        "Direct democracy",
+        "all citizens vote on each law",
+        "a town meeting"
+       ],
+       [
+        "Representative democracy (republic)",
+        "citizens elect leaders who make laws",
+        "elections for Congress and President"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "The U.S. is **not** a direct democracy. It is a **representative democracy** (a republic)."
+    }
+   ]
+  },
+  {
+   "h": "3 · Four founding principles",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Principle",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Popular sovereignty",
+        "the people are the source of government power",
+        "citizens vote; “We the People”"
+       ],
+       [
+        "Rule of law",
+        "everyone, including leaders, must obey the law",
+        "a president can be taken to court"
+       ],
+       [
+        "Limited government",
+        "government has only the powers the Constitution gives it",
+        "Congress cannot pass a law that breaks the Constitution"
+       ],
+       [
+        "Individual rights",
+        "freedoms the government must respect",
+        "speech, religion, a fair trial"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "“Sovereignty” means supreme power. Popular sovereignty = the people's power."
+    }
+   ]
+  },
+  {
+   "h": "4 · From the Articles to the Constitution",
+   "blocks": [
+    {
+     "p": "After independence, the first plan of government was the **Articles of Confederation** (in effect 1781). Americans feared a strong ruler like the British king, so the central government was **very weak**."
+    },
+    {
+     "table": {
+      "head": [
+       "Weakness of the Articles",
+       "Result"
+      ],
+      "rows": [
+       [
+        "no power to collect taxes",
+        "the government had no money"
+       ],
+       [
+        "no executive (president)",
+        "no one to enforce laws"
+       ],
+       [
+        "no national courts",
+        "no way to settle disputes between states"
+       ],
+       [
+        "changes needed all 13 states",
+        "the Articles were almost impossible to fix"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Shays' Rebellion** (1786–1787): armed farmers in Massachusetts closed courts, and the national government could do little. Leaders met in Philadelphia in **1787** and wrote the **Constitution**, with a stronger national government."
+    },
+    {
+     "remember": "Cause → effect: a weak government under the Articles → the Constitutional Convention of 1787."
+    }
+   ]
+  },
+  {
+   "h": "5 · The Preamble and the three principles",
+   "blocks": [
+    {
+     "p": "The **Preamble** lists the goals of the government: a more perfect union, justice, domestic tranquility (peace at home), the common defence, the general welfare and liberty. “We the People” shows **popular sovereignty**."
+    },
+    {
+     "table": {
+      "head": [
+       "Principle",
+       "What it does",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Separation of powers",
+        "divides power among three branches",
+        "Congress makes laws; the President enforces them; courts interpret them"
+       ],
+       [
+        "Checks and balances",
+        "each branch can limit the others",
+        "the President can veto a bill; Congress can override with a 2/3 vote; courts can declare a law unconstitutional"
+       ],
+       [
+        "Federalism",
+        "divides power between the national and state governments",
+        "the nation prints money; states run schools"
+       ]
+      ]
+     }
+    },
+    {
+     "strong": "“If men were angels, no government would be necessary… you must first enable the government to control the governed; and in the next place oblige it to control itself.”",
+     "label": "James Madison, Federalist No. 51, 1788",
+     "note": "Why power must be limited and divided."
+    }
+   ]
+  },
+  {
+   "h": "6 · Federalism and the Supremacy Clause",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Delegated (national)",
+       "Concurrent (both)",
+       "Reserved (states)"
+      ],
+      "rows": [
+       [
+        "print money",
+        "collect taxes",
+        "set up public schools"
+       ],
+       [
+        "declare war, make treaties",
+        "borrow money",
+        "issue driver's and marriage licenses"
+       ],
+       [
+        "regulate trade between states and with other countries",
+        "build roads, set up courts",
+        "run state and local elections"
+       ],
+       [
+        "keep an army and navy",
+        "make and enforce laws",
+        "regulate business inside the state"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**The Supremacy Clause (Article VI):** the Constitution, and federal laws made under it, are “the supreme Law of the Land.” If a state law conflicts with them, the federal law wins. The **10th Amendment** reserves other powers to the states or the people."
+    }
+   ]
+  },
+  {
+   "h": "7 · Amending the Constitution",
+   "blocks": [
+    {
+     "steps": [
+      "**Propose:** two-thirds of both houses of Congress (or a national convention called by two-thirds of the states).",
+      "**Ratify:** three-fourths of the states."
+     ]
+    },
+    {
+     "p": "The process is hard on purpose, so the Constitution changes only with wide agreement. The first ten amendments, the **Bill of Rights**, were added in **1791** because many people (the Anti-Federalists) wanted individual rights written down."
+    },
+    {
+     "mistake": "Mixing up the three principles. **Separation = divide · Checks = block · Federalism = levels.**"
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "government",
+   "the group that makes and enforces laws for a society"
+  ],
+  [
+   "natural rights",
+   "rights every person has from birth: life, liberty, property"
+  ],
+  [
+   "consent of the governed",
+   "the idea that government gets its power from the people"
+  ],
+  [
+   "popular sovereignty",
+   "the people are the source of government power"
+  ],
+  [
+   "rule of law",
+   "everyone, including leaders, must obey the law"
+  ],
+  [
+   "limited government",
+   "government has only the powers the Constitution gives"
+  ],
+  [
+   "republic",
+   "a government where citizens elect representatives"
+  ],
+  [
+   "Articles of Confederation",
+   "the first U.S. plan of government (1781), with a weak central government"
+  ],
+  [
+   "Preamble",
+   "the introduction to the Constitution that states its goals"
+  ],
+  [
+   "separation of powers",
+   "dividing power among three branches"
+  ],
+  [
+   "checks and balances",
+   "each branch can limit the power of the others"
+  ],
+  [
+   "federalism",
+   "power divided between the national and state governments"
+  ],
+  [
+   "Supremacy Clause",
+   "the Constitution and federal laws are the supreme law of the land"
+  ],
+  [
+   "amendment",
+   "a formal change to the Constitution"
+  ],
+  [
+   "ratify",
+   "to formally approve"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Types of government",
+   "type": "drag",
+   "q": "Match each type of government.",
+   "items": [
+    "Citizens vote on every law themselves.",
+    "Citizens elect leaders to make laws.",
+    "One leader rules with no free elections.",
+    "A king or queen rules by birth with no limits."
+   ],
+   "targets": [
+    "Direct democracy",
+    "Representative democracy",
+    "Dictatorship",
+    "Absolute monarchy"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Who rules, and how they got power, tells you the type."
+  },
+  {
+   "level": "easy",
+   "skill": "Principles",
+   "type": "drag",
+   "q": "Match each principle.",
+   "items": [
+    "Power comes from the people.",
+    "No one is above the law.",
+    "Government has only the powers the Constitution gives it."
+   ],
+   "targets": [
+    "Popular sovereignty",
+    "Rule of law",
+    "Limited government"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Popular sovereignty = people's power. Rule of law = the law applies to everyone. Limited government = only listed powers."
+  },
+  {
+   "level": "easy",
+   "skill": "Branches",
+   "type": "drag",
+   "q": "Which branch does each job?",
+   "items": [
+    "makes laws",
+    "enforces laws",
+    "interprets laws"
+   ],
+   "targets": [
+    "Legislative (Congress)",
+    "Executive (President)",
+    "Judicial (courts)"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Make, enforce, interpret: legislative, executive, judicial."
+  },
+  {
+   "level": "easy",
+   "skill": "Founding documents",
+   "type": "drag",
+   "q": "Put the events in order.",
+   "items": [
+    "Declaration of Independence",
+    "Articles of Confederation take effect",
+    "Constitution written",
+    "Bill of Rights added"
+   ],
+   "targets": [
+    "1776",
+    "1781",
+    "1787",
+    "1791"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Declaration 1776, Articles 1781, Constitution 1787, Bill of Rights 1791."
+  },
+  {
+   "level": "easy",
+   "skill": "Types of government",
+   "type": "mc",
+   "q": "What kind of government does the United States have?",
+   "options": [
+    "direct democracy",
+    "absolute monarchy",
+    "dictatorship",
+    "representative democracy (republic)"
+   ],
+   "answer": 3,
+   "why": "Citizens elect representatives who make the laws."
+  },
+  {
+   "level": "guided",
+   "skill": "Founding ideas",
+   "type": "mc",
+   "ptitle": "Declaration of Independence, 1776",
+   "passage": "“That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed.”",
+   "q": "According to this passage, where does a government get its power?",
+   "options": [
+    "from a king",
+    "from the army",
+    "from the people it governs",
+    "from other nations"
+   ],
+   "answer": 2,
+   "why": "“Consent of the governed” means the people give the government its power."
+  },
+  {
+   "level": "guided",
+   "skill": "Founding ideas",
+   "type": "mc",
+   "again": true,
+   "q": "Whose ideas does this passage reflect most closely?",
+   "options": [
+    "King George III",
+    "John Locke",
+    "Adam Smith",
+    "Napoleon"
+   ],
+   "answer": 1,
+   "why": "Natural rights and consent of the governed are John Locke's ideas."
+  },
+  {
+   "level": "guided",
+   "skill": "Articles of Confederation",
+   "type": "mc",
+   "q": "What was the main weakness of the Articles of Confederation?",
+   "options": [
+    "The central government was too weak to tax or enforce laws.",
+    "The President had too much power.",
+    "The states had no power.",
+    "There were too many courts."
+   ],
+   "answer": 0,
+   "why": "Under the Articles, the national government could not collect taxes and had no executive to enforce laws."
+  },
+  {
+   "level": "guided",
+   "skill": "Federalism",
+   "type": "drag",
+   "q": "Which level of government has each power?",
+   "items": [
+    "print money",
+    "run public schools",
+    "collect taxes",
+    "declare war"
+   ],
+   "targets": [
+    "National",
+    "State",
+    "Both (concurrent)"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "why": "Money and war are national. Schools are reserved to the states. Both levels collect taxes."
+  },
+  {
+   "level": "guided",
+   "skill": "Checks and balances",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "Congress passes a bill. The President refuses to sign it and sends it back.",
+   "q": "Which check is shown?",
+   "options": [
+    "judicial review",
+    "impeachment",
+    "Senate confirmation",
+    "a presidential veto"
+   ],
+   "answer": 3,
+   "why": "Rejecting a bill passed by Congress is a veto: the executive checks the legislative branch."
+  },
+  {
+   "level": "application",
+   "skill": "Preamble",
+   "type": "drag",
+   "q": "Match each phrase of the Preamble to its meaning.",
+   "items": [
+    "We the People",
+    "insure domestic Tranquility",
+    "provide for the common defence",
+    "establish Justice"
+   ],
+   "targets": [
+    "power comes from citizens",
+    "peace at home",
+    "protect the nation",
+    "a fair legal system"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each phrase states a goal of the government."
+  },
+  {
+   "level": "application",
+   "skill": "Checks and balances",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "In 1998, the House of Representatives impeached President Clinton. In 1999, the Senate voted not to remove him from office.",
+   "q": "Which principle is best shown?",
+   "options": [
+    "federalism",
+    "popular sovereignty",
+    "checks and balances",
+    "judicial review"
+   ],
+   "answer": 2,
+   "why": "Impeachment is a way Congress checks the President."
+  },
+  {
+   "level": "application",
+   "skill": "Federalism",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A state passes a law that conflicts with a valid federal law about trade between states.",
+   "q": "Which law must be followed?",
+   "options": [
+    "the state law",
+    "the federal law, because of the Supremacy Clause",
+    "neither law",
+    "whichever law is newer"
+   ],
+   "answer": 1,
+   "why": "Under the Supremacy Clause, valid federal law wins over a conflicting state law."
+  },
+  {
+   "level": "application",
+   "skill": "Amendments",
+   "type": "dropdown",
+   "q": "Complete the steps to amend the Constitution.",
+   "text": "An amendment is proposed by {0} of both houses of Congress and ratified by {1} of the states.",
+   "blanks": [
+    {
+     "options": [
+      "one-half",
+      "two-thirds",
+      "all"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "one-half",
+      "two-thirds",
+      "three-fourths"
+     ],
+     "answer": 2
+    }
+   ],
+   "why": "Proposal needs two-thirds of Congress; ratification needs three-fourths of the states."
+  },
+  {
+   "level": "application",
+   "skill": "Principles",
+   "type": "hotspot",
+   "ptitle": "News report",
+   "q": "Tap the sentence that shows the rule of law.",
+   "sentences": [
+    "The governor gave a speech on Monday.",
+    "A court ordered the governor to pay a fine for breaking a campaign law, like any other citizen.",
+    "The governor's party won two seats.",
+    "Many people watched the speech."
+   ],
+   "answer": 1,
+   "why": "The governor must obey the law like everyone else: no one is above the law."
+  },
+  {
+   "level": "challenge",
+   "skill": "Founding ideas",
+   "type": "mc",
+   "ptitle": "Federalist No. 51, James Madison, 1788",
+   "passage": "“If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to control the governed; and in the next place oblige it to control itself.”",
+   "q": "What is Madison's main point?",
+   "options": [
+    "Government needs enough power to keep order, but also limits on its own power.",
+    "Government is not needed.",
+    "Angels should run the government.",
+    "The people should have no rights."
+   ],
+   "answer": 0,
+   "why": "He says government must control the governed (keep order) and control itself (limits)."
+  },
+  {
+   "level": "challenge",
+   "skill": "Checks and balances",
+   "type": "mc",
+   "again": true,
+   "q": "Which feature of the Constitution best matches “oblige it to control itself”?",
+   "options": [
+    "the power to print money",
+    "the national anthem",
+    "state driver's licenses",
+    "checks and balances"
+   ],
+   "answer": 3,
+   "why": "Checks and balances force the government to limit its own power."
+  },
+  {
+   "level": "challenge",
+   "skill": "Principles",
+   "type": "drag",
+   "q": "Which principle does each example show?",
+   "items": [
+    "Power is divided among Congress, the President and the courts.",
+    "The Senate rejects a judge chosen by the President.",
+    "States set rules for driver's licenses."
+   ],
+   "targets": [
+    "Separation of powers",
+    "Checks and balances",
+    "Federalism"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Divide = separation. Block = checks. Levels = federalism."
+  },
+  {
+   "level": "challenge",
+   "skill": "Articles of Confederation",
+   "type": "mc",
+   "q": "Why did Shays' Rebellion lead to the Constitutional Convention?",
+   "options": [
+    "It showed that the President was too strong.",
+    "It ended the American Revolution.",
+    "It showed that the national government was too weak to keep order.",
+    "It created the Bill of Rights."
+   ],
+   "answer": 2,
+   "why": "The national government could not respond well, which convinced leaders to create a stronger government."
+  },
+  {
+   "level": "challenge",
+   "skill": "Amendments",
+   "type": "mc",
+   "q": "Why was the Bill of Rights added to the Constitution?",
+   "options": [
+    "To give the President more power.",
+    "Many people wanted individual rights written down to limit the new national government.",
+    "To end federalism.",
+    "To replace the Preamble."
+   ],
+   "answer": 1,
+   "why": "The Anti-Federalists feared a strong national government and wanted rights protected in writing."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Types of government",
+   "type": "mc",
+   "q": "In which type of government do citizens elect representatives to make laws?",
+   "options": [
+    "absolute monarchy",
+    "dictatorship",
+    "representative democracy",
+    "direct democracy"
+   ]
+  },
+  {
+   "skill": "Types of government",
+   "type": "mc",
+   "q": "A town's citizens meet and vote on every local law themselves. This is:",
+   "options": [
+    "representative democracy",
+    "direct democracy",
+    "monarchy",
+    "dictatorship"
+   ]
+  },
+  {
+   "skill": "Types of government",
+   "type": "hotspot",
+   "ptitle": "Description of a country",
+   "q": "Tap the sentence that shows a dictatorship.",
+   "sentences": [
+    "The country has a long coastline.",
+    "One leader has ruled for 30 years, and opposition parties are banned.",
+    "Most people work in farming.",
+    "The capital is in the north."
+   ]
+  },
+  {
+   "skill": "Founding ideas",
+   "type": "mc",
+   "ptitle": "Declaration of Independence, 1776",
+   "passage": "“We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.”",
+   "q": "Which idea does this passage express?",
+   "options": [
+    "natural rights",
+    "federalism",
+    "judicial review",
+    "taxation"
+   ]
+  },
+  {
+   "skill": "Founding ideas",
+   "type": "fill",
+   "again": true,
+   "q": "Type the missing word.",
+   "text": "The passage names three rights: Life, Liberty and the pursuit of {0}.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Founding ideas",
+   "type": "mc",
+   "again": true,
+   "q": "What kind of source is this passage?",
+   "options": [
+    "a secondary source",
+    "a political cartoon",
+    "a modern textbook",
+    "a primary source"
+   ]
+  },
+  {
+   "skill": "Principles",
+   "type": "drag",
+   "q": "Match each principle to its example.",
+   "items": [
+    "Citizens elect the President.",
+    "A mayor is arrested for breaking the law.",
+    "Congress cannot make a law that breaks the Constitution.",
+    "The government must respect freedom of religion."
+   ],
+   "targets": [
+    "Popular sovereignty",
+    "Rule of law",
+    "Limited government",
+    "Individual rights"
+   ]
+  },
+  {
+   "skill": "Principles",
+   "type": "mc",
+   "q": "“No one is above the law” describes:",
+   "options": [
+    "federalism",
+    "popular sovereignty",
+    "rule of law",
+    "separation of powers"
+   ]
+  },
+  {
+   "skill": "Principles",
+   "type": "mc",
+   "q": "The words “We the People” in the Preamble show:",
+   "options": [
+    "checks and balances",
+    "popular sovereignty",
+    "federalism",
+    "judicial review"
+   ]
+  },
+  {
+   "skill": "Articles of Confederation",
+   "type": "mc",
+   "q": "Under the Articles of Confederation, the national government could not:",
+   "options": [
+    "collect taxes",
+    "make treaties",
+    "exist",
+    "meet in Congress"
+   ]
+  },
+  {
+   "skill": "Articles of Confederation",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In 1786, armed farmers in western Massachusetts, angry about debts and taxes, closed courts. The national government had no army of its own and no money to raise one. The rebellion worried leaders across the country.",
+   "q": "What did this event show about the Articles of Confederation?",
+   "options": [
+    "The President was too strong.",
+    "The states had no power.",
+    "Farmers paid no taxes.",
+    "The national government was too weak."
+   ]
+  },
+  {
+   "skill": "Articles of Confederation",
+   "type": "mc",
+   "again": true,
+   "q": "What was an effect of the event in the passage?",
+   "options": [
+    "The Declaration of Independence was written.",
+    "The Bill of Rights was removed.",
+    "Leaders met in 1787 to write a new Constitution.",
+    "Massachusetts left the country."
+   ]
+  },
+  {
+   "skill": "Preamble",
+   "type": "mc",
+   "q": "“Provide for the common defence” means the government should:",
+   "options": [
+    "build schools",
+    "protect the nation",
+    "set prices",
+    "choose religions"
+   ]
+  },
+  {
+   "skill": "Preamble",
+   "type": "dropdown",
+   "q": "Complete the sentence.",
+   "text": "“Insure domestic Tranquility” means keeping {0}.",
+   "blanks": [
+    {
+     "options": [
+      "peace at home",
+      "trade with other nations",
+      "a strong army abroad"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Branches",
+   "type": "drag",
+   "q": "Which branch?",
+   "items": [
+    "Congress",
+    "the President",
+    "the Supreme Court"
+   ],
+   "targets": [
+    "Legislative",
+    "Executive",
+    "Judicial"
+   ]
+  },
+  {
+   "skill": "Branches",
+   "type": "fill",
+   "q": "Type the missing word.",
+   "text": "Congress is the {0} branch.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Separation of powers",
+   "type": "mc",
+   "q": "Dividing government power among three branches is called:",
+   "options": [
+    "separation of powers",
+    "federalism",
+    "popular sovereignty",
+    "the rule of law"
+   ]
+  },
+  {
+   "skill": "Checks and balances",
+   "type": "drag",
+   "q": "Which branch is checking which?",
+   "items": [
+    "The President vetoes a bill.",
+    "Congress overrides a veto.",
+    "The Supreme Court strikes down a law.",
+    "The Senate rejects a treaty."
+   ],
+   "targets": [
+    "Executive checks Legislative",
+    "Legislative checks Executive",
+    "Judicial checks Legislative",
+    "Legislative checks Executive (treaty)"
+   ]
+  },
+  {
+   "skill": "Checks and balances",
+   "type": "mc",
+   "q": "How many votes does Congress need to override a veto?",
+   "options": [
+    "a simple majority",
+    "two-thirds of both houses",
+    "three-fourths of the states",
+    "all members"
+   ]
+  },
+  {
+   "skill": "Checks and balances",
+   "type": "mc",
+   "ptitle": "Federalist No. 51, 1788",
+   "passage": "“Ambition must be made to counteract ambition.”",
+   "q": "Madison means that:",
+   "options": [
+    "leaders should have no ambition",
+    "one branch should control the others",
+    "states should leave the union",
+    "each branch should be able to limit the others' power"
+   ]
+  },
+  {
+   "skill": "Federalism",
+   "type": "drag",
+   "q": "Which level has each power?",
+   "items": [
+    "make treaties",
+    "issue marriage licenses",
+    "borrow money",
+    "run state elections"
+   ],
+   "targets": [
+    "National",
+    "State",
+    "Both"
+   ]
+  },
+  {
+   "skill": "Federalism",
+   "type": "mc",
+   "q": "Powers shared by the national and state governments are called:",
+   "options": [
+    "reserved powers",
+    "delegated powers",
+    "concurrent powers",
+    "implied powers"
+   ]
+  },
+  {
+   "skill": "Federalism",
+   "type": "mc",
+   "q": "Which amendment reserves powers not given to the national government to the states or the people?",
+   "options": [
+    "the 1st",
+    "the 5th",
+    "the 10th",
+    "the 14th"
+   ]
+  },
+  {
+   "skill": "Federalism",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A state law sets a rule that directly conflicts with a valid federal law.",
+   "q": "What happens?",
+   "options": [
+    "The state law wins.",
+    "The federal law wins because of the Supremacy Clause.",
+    "Both laws are cancelled.",
+    "The President decides."
+   ]
+  },
+  {
+   "skill": "Amendments",
+   "type": "dropdown",
+   "q": "Complete the sentence.",
+   "text": "To ratify an amendment, {0} of the states must approve it.",
+   "blanks": [
+    {
+     "options": [
+      "one-half",
+      "two-thirds",
+      "three-fourths"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Amendments",
+   "type": "mc",
+   "q": "Why is amending the Constitution difficult?",
+   "options": [
+    "Because the President must approve every amendment.",
+    "So that changes happen only with wide agreement.",
+    "Because amendments are illegal.",
+    "Because only one state decides."
+   ]
+  },
+  {
+   "skill": "Amendments",
+   "type": "fill",
+   "q": "Type the number.",
+   "text": "The Bill of Rights is the first {0} amendments.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Founding documents",
+   "type": "drag",
+   "q": "Put the documents in time order.",
+   "items": [
+    "Declaration of Independence",
+    "Articles of Confederation",
+    "Constitution",
+    "Bill of Rights"
+   ],
+   "targets": [
+    "1st",
+    "2nd",
+    "3rd",
+    "4th"
+   ]
+  },
+  {
+   "skill": "Founding documents",
+   "type": "mc",
+   "q": "Which document said the colonies were free from Britain?",
+   "options": [
+    "the Declaration of Independence",
+    "the Bill of Rights",
+    "the Articles of Confederation",
+    "Federalist No. 51"
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Plan | Executive | Power to tax | National courts |\n| Articles of Confederation | No | No | No |\n| Constitution | Yes (President) | Yes | Yes (Supreme Court) |",
+   "q": "What does the table show?",
+   "options": [
+    "The Constitution created a stronger national government than the Articles.",
+    "The Articles had a President.",
+    "Neither plan had courts.",
+    "The Articles could collect taxes."
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "hotspot",
+   "again": true,
+   "ptitle": "Table features",
+   "q": "Tap the feature that let the new government pay its bills.",
+   "sentences": [
+    "Executive",
+    "Power to tax",
+    "National courts"
+   ]
+  },
+  {
+   "skill": "Principles",
+   "type": "mc",
+   "q": "Which is an example of limited government?",
+   "options": [
+    "The President makes any law he wants.",
+    "Congress serves for life.",
+    "The army chooses the President.",
+    "A court rules that a new law breaks the Constitution, so the law cannot be used."
+   ]
+  },
+  {
+   "skill": "Separation of powers",
+   "type": "mc",
+   "q": "Why did the founders separate power into three branches?",
+   "options": [
+    "To make government faster.",
+    "To give the President all power.",
+    "To prevent any one group from gaining too much power.",
+    "To end elections."
+   ]
+  },
+  {
+   "skill": "Types of government",
+   "type": "mc",
+   "q": "Which is a sign of a democracy?",
+   "options": [
+    "one ruler for life",
+    "free and regular elections",
+    "no free press",
+    "power passed only by birth"
+   ]
+  },
+  {
+   "skill": "Founding ideas",
+   "type": "mc",
+   "q": "The “social contract” means:",
+   "options": [
+    "people accept laws, and the government protects their rights",
+    "people sign a job contract",
+    "the king owns all land",
+    "states trade with each other"
+   ]
+  }
+ ],
+ "checklist": [
+  "explain why government exists and what the social contract is",
+  "compare monarchy, dictatorship, direct democracy and representative democracy",
+  "explain natural rights and consent of the governed",
+  "define popular sovereignty, rule of law, limited government and individual rights",
+  "explain why the Articles of Confederation were replaced",
+  "explain the goals in the Preamble",
+  "tell separation of powers, checks and balances and federalism apart",
+  "explain how the Constitution is amended"
+ ]
+}

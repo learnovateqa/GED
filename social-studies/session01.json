@@ -1,0 +1,1438 @@
+{
+ "n": 1,
+ "title": "GED Social Studies Introduction & Fundamentals",
+ "minutes": 120,
+ "intro": "You meet the GED® Social Studies test: how long it is, what it covers and how questions look. You learn that the test checks reading and reasoning more than memory, and you practise one method for every question: READ → IDENTIFY → REASON → ANSWER. The workbook is your diagnostic: it shows your starting point.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Read. Identify. Reason. Answer.",
+   "sub": "GED Social Studies Introduction & Fundamentals"
+  },
+  {
+   "h": "Welcome",
+   "blocks": [
+    {
+     "p": "Tell us about yourself:"
+    },
+    {
+     "list": [
+      "Your name",
+      "Your job now",
+      "Why you want your GED®",
+      "Your dream career or goal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Meet** the Social Studies test.",
+      "**Learn** the four content areas.",
+      "**Use** one method for every question.",
+      "**Find** your starting point in the diagnostic."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The four GED subjects",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Subject",
+       "Focus"
+      ],
+      "rows": [
+       [
+        "Language Arts (RLA)",
+        "reading, grammar, an essay"
+       ],
+       [
+        "Mathematical Reasoning",
+        "numbers, algebra, geometry, data"
+       ],
+       [
+        "Science",
+        "life, physical, earth science"
+       ],
+       [
+        "Social Studies",
+        "civics, history, economics, geography"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The Social Studies test",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       ""
+      ],
+      "rows": [
+       [
+        "Time",
+        "70 minutes, no break"
+       ],
+       [
+        "Passing score",
+        "145 (scale up to 200)"
+       ],
+       [
+        "Tools",
+        "on-screen calculator"
+       ],
+       [
+        "Content",
+        "passages, charts, maps, cartoons"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Skills, not memory",
+   "blocks": [
+    {
+     "p": "Most questions give you a **passage, chart, map or cartoon**. The answer is in what you see. You read, think and choose."
+    },
+    {
+     "remember": "You do not need to memorize dates. You need to **read the evidence**."
+    }
+   ]
+  },
+  {
+   "h": "Four content areas",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Area",
+       "About"
+      ],
+      "rows": [
+       [
+        "Civics & Government",
+        "half of the test"
+       ],
+       [
+        "U.S. History",
+        "about one fifth"
+       ],
+       [
+        "Economics",
+        "about 15%"
+       ],
+       [
+        "Geography & the World",
+        "about 15%"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Civics is the biggest area. We start there in Sessions 2 and 3."
+    }
+   ]
+  },
+  {
+   "h": "Question types",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "You…"
+      ],
+      "rows": [
+       [
+        "Multiple choice",
+        "choose one of four"
+       ],
+       [
+        "Drop-down",
+        "choose a word in a sentence"
+       ],
+       [
+        "Fill in the blank",
+        "type a word or number"
+       ],
+       [
+        "Drag and drop",
+        "sort or put in order"
+       ],
+       [
+        "Hot spot",
+        "click a part of a map, chart or text"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "READ → IDENTIFY → REASON → ANSWER",
+   "blocks": [
+    {
+     "steps": [
+      "**READ** the question first, then the source.",
+      "**IDENTIFY** the topic and the key evidence.",
+      "**REASON:** what does the evidence show?",
+      "**ANSWER:** eliminate traps, then choose."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Primary or secondary?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Primary",
+       "Secondary"
+      ],
+      "rows": [
+       [
+        "made at the time by someone there",
+        "made later, about the event"
+       ],
+       [
+        "a letter, speech, photo, diary",
+        "a textbook, an article about history"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Signal words",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Skill",
+       "Look for"
+      ],
+      "rows": [
+       [
+        "Cause and effect",
+        "because, led to, as a result"
+       ],
+       [
+        "Fact or opinion",
+        "should, best, worst = opinion"
+       ],
+       [
+        "Bias",
+        "loaded, emotional words"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Reading a chart",
+   "blocks": [
+    {
+     "steps": [
+      "Read the **title**.",
+      "Read the **labels** and the **units**.",
+      "Compare: highest, lowest, change.",
+      "Answer only what the data shows."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Try one",
+   "blocks": [
+    {
+     "passage": "A severe freeze destroys most of a state's orange crop. People still want to buy oranges.",
+     "title": "Scenario"
+    },
+    {
+     "question": "What happens to the price of oranges?"
+    },
+    {
+     "p": "**Answer:** It rises. Less supply + the same demand = higher prices."
+    }
+   ]
+  },
+  {
+   "h": "Eliminate the traps",
+   "blocks": [
+    {
+     "mistake": "Extreme words: **always, never, completely, only**. Correct answers are usually moderate."
+    },
+    {
+     "mistake": "True, but not what the question asks."
+    }
+   ]
+  },
+  {
+   "h": "Pacing",
+   "blocks": [
+    {
+     "p": "About **2 minutes** per question. Stuck? Choose your best answer and move on."
+    },
+    {
+     "remember": "No answer is always wrong. A careful guess may be right."
+    }
+   ]
+  },
+  {
+   "h": "Your diagnostic",
+   "blocks": [
+    {
+     "p": "The workbook today is **not a pass or fail test**. It shows your starting point."
+    },
+    {
+     "list": [
+      "Read carefully.",
+      "Work on your own.",
+      "Never leave a blank.",
+      "Stay calm."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Study tips",
+   "blocks": [
+    {
+     "list": [
+      "Come to every class.",
+      "Practise every week.",
+      "Ask questions.",
+      "Learn from mistakes.",
+      "Believe in yourself."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Diagnostic workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Success begins with the decision to try.",
+   "sub": "See you in Session 2: Civics & Government I."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "What is the GED® Social Studies test?",
+   "blocks": [
+    {
+     "p": "The GED® is a high school equivalency credential with four tests: Reasoning Through Language Arts, Mathematical Reasoning, Science and Social Studies. Each test is taken on a computer."
+    },
+    {
+     "table": {
+      "head": [
+       "Social Studies test",
+       ""
+      ],
+      "rows": [
+       [
+        "Time",
+        "70 minutes, one section, no break"
+       ],
+       [
+        "Passing score",
+        "145 on a scale up to 200"
+       ],
+       [
+        "Tools",
+        "an on-screen calculator"
+       ],
+       [
+        "What you see",
+        "short passages, charts, tables, maps, political cartoons"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "The test checks **reading and reasoning** with Social Studies material. It is not a memory test of dates and names."
+    }
+   ]
+  },
+  {
+   "h": "1 · The four content areas",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Area",
+       "Share of the test (about)",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "Civics & Government",
+        "50%",
+        "the Constitution, the three branches, rights, voting"
+       ],
+       [
+        "U.S. History",
+        "20%",
+        "the founding, the Civil War, the 20th century"
+       ],
+       [
+        "Economics",
+        "15%",
+        "supply and demand, inflation, taxes, trade"
+       ],
+       [
+        "Geography & the World",
+        "15%",
+        "maps, population, migration, resources"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Civics is about half of the test, so it comes first in this course (Sessions 2 and 3)."
+    }
+   ]
+  },
+  {
+   "h": "2 · The question types",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "What you do",
+       "Often used for"
+      ],
+      "rows": [
+       [
+        "Multiple choice",
+        "choose one of four answers",
+        "most questions"
+       ],
+       [
+        "Drop-down",
+        "choose a word or number inside a sentence",
+        "completing a conclusion"
+       ],
+       [
+        "Fill in the blank",
+        "type a short word or number",
+        "a value from a chart, a term"
+       ],
+       [
+        "Drag and drop",
+        "sort items or put them in order",
+        "branches and powers, timelines, cause and effect"
+       ],
+       [
+        "Hot spot (select an area)",
+        "click a part of a map, chart or text",
+        "a region on a map, a point on a graph"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "3 · READ → IDENTIFY → REASON → ANSWER",
+   "blocks": [
+    {
+     "steps": [
+      "**READ** the question first. Know what you are looking for. Then read the source.",
+      "**IDENTIFY** the topic (civics? history? economics? geography?) and the key evidence: a sentence, a number, a label.",
+      "**REASON:** What does the evidence show? What can you conclude? Do not add your own facts.",
+      "**ANSWER:** Eliminate options that are extreme, off topic or opposite. Then choose."
+     ]
+    },
+    {
+     "weak": "I chose “The government can never limit speech” because I believe in free speech.",
+     "label": "my opinion + extreme word"
+    },
+    {
+     "strong": "I chose “The government's power is limited by the Constitution” because the passage says so in line 2.",
+     "label": "evidence from the source"
+    }
+   ]
+  },
+  {
+   "h": "4 · Sources and signal words",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Primary source",
+       "Secondary source"
+      ],
+      "rows": [
+       [
+        "made at the time of the event, by someone who was there",
+        "made later, by someone who studied the event"
+       ],
+       [
+        "a speech, a letter, a diary, a photograph, a law",
+        "a textbook, an encyclopedia, a history article"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Skill",
+       "Signal words"
+      ],
+      "rows": [
+       [
+        "Cause and effect",
+        "because, so, led to, as a result, therefore"
+       ],
+       [
+        "Fact or opinion",
+        "Opinion: should, best, worst, I believe. Facts can be checked."
+       ],
+       [
+        "Bias and point of view",
+        "emotional words: disaster, heroic, shameful"
+       ],
+       [
+        "Compare and contrast",
+        "however, while, unlike, similarly"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "5 · Reading charts and maps",
+   "blocks": [
+    {
+     "steps": [
+      "Read the **title**: what is it about?",
+      "Read the **labels**, the **key** and the **units** (%, millions, years).",
+      "Compare: the highest, the lowest, the change over time.",
+      "Choose the answer the data **supports**. Not more."
+     ]
+    },
+    {
+     "mistake": "Choosing an answer that goes beyond the data, like a cause the chart does not show."
+    }
+   ]
+  },
+  {
+   "h": "6 · Test strategies",
+   "blocks": [
+    {
+     "list": [
+      "**Question first.** Read the question before the long passage.",
+      "**Visual questions** (charts, maps) are often faster. Read them carefully.",
+      "**Eliminate extreme answers**: always, never, completely, only.",
+      "**About 2 minutes per question.** If you are stuck, choose your best answer and move on.",
+      "**Never leave a blank.** A blank is always wrong."
+     ]
+    },
+    {
+     "remember": "Use the scratch pad and calculator for numbers and timelines."
+    }
+   ]
+  },
+  {
+   "h": "7 · Your diagnostic",
+   "blocks": [
+    {
+     "p": "Today's workbook is a **diagnostic**. It is not a pass or fail test. It shows your strong skills and the skills to practise. Ms. Maria uses it to plan the lessons."
+    },
+    {
+     "steps": [
+      "Read every question and source carefully.",
+      "Work on your own, so the result is true.",
+      "If you are unsure, eliminate and make your best choice.",
+      "After you submit, read the WHY for each question."
+     ]
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "civics",
+   "the study of government and of citizens' rights and duties"
+  ],
+  [
+   "government",
+   "the group that makes and enforces laws for a society"
+  ],
+  [
+   "economics",
+   "the study of how people use money and resources to meet needs"
+  ],
+  [
+   "geography",
+   "the study of places, people and the environment"
+  ],
+  [
+   "primary source",
+   "a source made at the time of an event by someone who was there"
+  ],
+  [
+   "secondary source",
+   "a source made later by someone who studied the event"
+  ],
+  [
+   "political cartoon",
+   "a drawing that gives an opinion about politics, often with symbols"
+  ],
+  [
+   "evidence",
+   "information in the source that supports an answer"
+  ],
+  [
+   "inference",
+   "a conclusion based on evidence"
+  ],
+  [
+   "bias",
+   "a one-sided view that favours one side"
+  ],
+  [
+   "diagnostic",
+   "a first test that shows strengths and weaknesses"
+  ],
+  [
+   "scale",
+   "the numbers on a chart, or the distance key on a map"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Test facts",
+   "type": "mc",
+   "q": "How long is the GED® Social Studies test?",
+   "options": [
+    "45 minutes",
+    "70 minutes",
+    "90 minutes",
+    "150 minutes"
+   ],
+   "answer": 1,
+   "why": "The Social Studies test is 70 minutes, in one section with no break."
+  },
+  {
+   "level": "easy",
+   "skill": "Test facts",
+   "type": "drag",
+   "q": "Which content area is each topic from?",
+   "items": [
+    "the three branches of government",
+    "the Civil War",
+    "supply and demand",
+    "a population map"
+   ],
+   "targets": [
+    "Civics & Government",
+    "U.S. History",
+    "Economics",
+    "Geography"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Branches = civics. Civil War = history. Supply and demand = economics. Population maps = geography."
+  },
+  {
+   "level": "easy",
+   "skill": "Sources",
+   "type": "drag",
+   "q": "Primary or secondary source?",
+   "items": [
+    "a soldier's letter written during a war",
+    "a textbook chapter about the war",
+    "a photograph taken at a protest",
+    "an encyclopedia article"
+   ],
+   "targets": [
+    "Primary",
+    "Secondary"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Primary sources come from the time and from people who were there. Secondary sources are written later."
+  },
+  {
+   "level": "easy",
+   "skill": "Fact and opinion",
+   "type": "drag",
+   "q": "Fact or opinion?",
+   "items": [
+    "The Constitution was signed in 1787.",
+    "The Constitution is the best document ever written.",
+    "Congress has two houses.",
+    "Taxes are too high."
+   ],
+   "targets": [
+    "Fact",
+    "Opinion"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Facts can be checked. “Best” and “too high” are judgments."
+  },
+  {
+   "level": "easy",
+   "skill": "Strategy",
+   "type": "drag",
+   "q": "Put the method in order.",
+   "items": [
+    "READ",
+    "IDENTIFY",
+    "REASON",
+    "ANSWER"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Read the question and source, identify the evidence, reason about it, then answer."
+  },
+  {
+   "level": "guided",
+   "skill": "Civics",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "The U.S. Constitution creates three separate branches of government. Each branch has its own job, so that no single group holds all the power.",
+   "q": "Which principle does this passage describe?",
+   "options": [
+    "federalism",
+    "separation of powers",
+    "popular sovereignty",
+    "judicial review"
+   ],
+   "answer": 1,
+   "why": "Dividing power among three branches is separation of powers."
+  },
+  {
+   "level": "guided",
+   "skill": "Economics",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A storm destroys more than half of the country's banana crop. The number of people who want to buy bananas stays the same.",
+   "q": "What will most likely happen to the price of bananas?",
+   "options": [
+    "It will rise.",
+    "It will fall.",
+    "It will stay the same.",
+    "Bananas will be free."
+   ],
+   "answer": 0,
+   "why": "Supply falls while demand stays the same, so the price rises."
+  },
+  {
+   "level": "guided",
+   "skill": "Charts",
+   "type": "fill",
+   "ptitle": "Chart",
+   "passage": "[bar] Voter turnout in a city election (%)\n2012: 48\n2016: 52\n2020: 61\n2024: 57\nunit: %",
+   "q": "In which year was voter turnout highest? Type the year.",
+   "blanks": [
+    {
+     "accept": [
+      "2020"
+     ]
+    }
+   ],
+   "text": "The highest turnout was in {0}.",
+   "why": "The tallest bar is 2020, at 61%."
+  },
+  {
+   "level": "guided",
+   "skill": "Charts",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement does the chart support?",
+   "options": [
+    "Turnout rose every year.",
+    "Turnout fell from 2020 to 2024.",
+    "Most people never vote.",
+    "Turnout was 70% in 2024."
+   ],
+   "answer": 1,
+   "why": "Turnout went from 61% in 2020 to 57% in 2024. A is wrong (2024 fell), C and D are not shown."
+  },
+  {
+   "level": "guided",
+   "skill": "Cause and effect",
+   "type": "drag",
+   "q": "Cause or effect?",
+   "items": [
+    "A factory closes in a small town.",
+    "Many workers in the town lose their jobs.",
+    "Heavy rain falls for a week.",
+    "The river floods nearby farms."
+   ],
+   "targets": [
+    "Cause",
+    "Effect"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "The closing causes job losses. The rain causes the flood."
+  },
+  {
+   "level": "application",
+   "skill": "Geography",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| City | Population 2000 | Population 2020 |\n| Northport | 120,000 | 180,000 |\n| Lakeview | 95,000 | 90,000 |\n| Ridgeton | 60,000 | 61,000 |",
+   "q": "Which city grew the most from 2000 to 2020?",
+   "options": [
+    "Lakeview",
+    "Ridgeton",
+    "They grew the same.",
+    "Northport"
+   ],
+   "answer": 3,
+   "why": "Northport grew by 60,000. Ridgeton grew by 1,000. Lakeview got smaller."
+  },
+  {
+   "level": "application",
+   "skill": "Geography",
+   "type": "mc",
+   "again": true,
+   "q": "What can you conclude about Lakeview?",
+   "options": [
+    "It is the largest city.",
+    "Its population doubled.",
+    "Its population fell slightly.",
+    "It has no people."
+   ],
+   "answer": 2,
+   "why": "Lakeview went from 95,000 to 90,000: a small fall."
+  },
+  {
+   "level": "application",
+   "skill": "History",
+   "type": "mc",
+   "ptitle": "Timeline",
+   "passage": "1776 · Declaration of Independence\n1781 · Articles of Confederation take effect\n1787 · Constitution written in Philadelphia\n1791 · Bill of Rights added",
+   "q": "Which came first?",
+   "options": [
+    "the Bill of Rights",
+    "the Declaration of Independence",
+    "the Constitution",
+    "the Articles of Confederation"
+   ],
+   "answer": 1,
+   "why": "1776 is the earliest date on the timeline."
+  },
+  {
+   "level": "application",
+   "skill": "Bias",
+   "type": "hotspot",
+   "ptitle": "Newspaper, 1890s",
+   "q": "Tap the sentence that shows the writer's bias most clearly.",
+   "sentences": [
+    "The new railroad opened on Monday.",
+    "It runs from the port to the capital.",
+    "Only a fool would oppose this magnificent achievement.",
+    "The trip now takes six hours."
+   ],
+   "answer": 2,
+   "why": "“Only a fool” and “magnificent” are loaded words. They show the writer's strong one-sided view."
+  },
+  {
+   "level": "application",
+   "skill": "Strategy",
+   "type": "mc",
+   "q": "Which answer choice is most likely a trap?",
+   "options": [
+    "The law always helped every worker in every state.",
+    "The law was meant to protect workers.",
+    "The law was passed by Congress.",
+    "The law changed working hours."
+   ],
+   "answer": 0,
+   "why": "“Always” and “every” are extreme words. Correct answers are usually moderate."
+  },
+  {
+   "level": "challenge",
+   "skill": "Civics",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "“We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.” — Preamble to the U.S. Constitution",
+   "q": "The words “We the People” show that the government's power comes from:",
+   "options": [
+    "a king",
+    "the army",
+    "other countries",
+    "the citizens"
+   ],
+   "answer": 3,
+   "why": "“We the People” shows popular sovereignty: power comes from the people."
+  },
+  {
+   "level": "challenge",
+   "skill": "Sources",
+   "type": "mc",
+   "again": true,
+   "q": "What kind of source is the Preamble?",
+   "options": [
+    "a secondary source written by a historian",
+    "a political cartoon",
+    "a primary source: part of the founding document itself",
+    "a newspaper opinion"
+   ],
+   "answer": 2,
+   "why": "It is the original document from 1787, so it is a primary source."
+  },
+  {
+   "level": "challenge",
+   "skill": "Economics",
+   "type": "dropdown",
+   "q": "Complete the sentence.",
+   "text": "When the price of a product goes up, people usually buy {0} of it. When a product becomes scarce, its price usually {1}.",
+   "blanks": [
+    {
+     "options": [
+      "more",
+      "less"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "rises",
+      "falls"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "Higher prices reduce how much people buy. Scarcity (less supply) pushes prices up."
+  },
+  {
+   "level": "challenge",
+   "skill": "Charts",
+   "type": "fill",
+   "ptitle": "Chart",
+   "passage": "[line] Unemployment rate in Region A (%)\n2019: 4\n2020: 9\n2021: 7\n2022: 5\nunit: %",
+   "q": "By how many percentage points did unemployment rise from 2019 to 2020?",
+   "text": "It rose by {0} percentage points.",
+   "blanks": [
+    {
+     "accept": [
+      "5",
+      "five"
+     ]
+    }
+   ],
+   "why": "9 − 4 = 5 percentage points."
+  },
+  {
+   "level": "challenge",
+   "skill": "Cause and effect",
+   "type": "mc",
+   "again": true,
+   "q": "Which conclusion does the chart support?",
+   "options": [
+    "Unemployment went up sharply in 2020 and then fell over the next two years.",
+    "Unemployment never changed.",
+    "The chart shows why unemployment rose.",
+    "Unemployment was highest in 2022."
+   ],
+   "answer": 0,
+   "why": "The line jumps in 2020 and falls in 2021 and 2022. The chart shows what changed, not why (C)."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Test facts",
+   "type": "mc",
+   "q": "How long is the GED® Social Studies test?",
+   "options": [
+    "35 minutes",
+    "70 minutes",
+    "115 minutes",
+    "150 minutes"
+   ]
+  },
+  {
+   "skill": "Test facts",
+   "type": "mc",
+   "q": "What score do you need to pass?",
+   "options": [
+    "100",
+    "120",
+    "145",
+    "200"
+   ]
+  },
+  {
+   "skill": "Test facts",
+   "type": "mc",
+   "q": "Which content area is about half of the test?",
+   "options": [
+    "U.S. History",
+    "Civics & Government",
+    "Economics",
+    "Geography"
+   ]
+  },
+  {
+   "skill": "Test facts",
+   "type": "drag",
+   "q": "Match each question type to what you do.",
+   "items": [
+    "Drop-down",
+    "Fill in the blank",
+    "Drag and drop",
+    "Hot spot"
+   ],
+   "targets": [
+    "choose a word inside a sentence",
+    "type a short answer",
+    "sort or order items",
+    "click part of a map or chart"
+   ]
+  },
+  {
+   "skill": "Test facts",
+   "type": "mc",
+   "q": "What does the Social Studies test mostly check?",
+   "options": [
+    "reading and reasoning with sources, charts and maps",
+    "memorized dates",
+    "spelling",
+    "drawing maps"
+   ]
+  },
+  {
+   "skill": "Strategy",
+   "type": "mc",
+   "q": "What should you read first?",
+   "options": [
+    "the longest passage",
+    "the last answer choice",
+    "the chart title only",
+    "the question"
+   ]
+  },
+  {
+   "skill": "Strategy",
+   "type": "mc",
+   "q": "Which answer choice is most likely wrong?",
+   "options": [
+    "The policy helped some farmers.",
+    "The policy began in 1933.",
+    "The policy completely ended poverty forever.",
+    "The policy was passed by Congress."
+   ]
+  },
+  {
+   "skill": "Strategy",
+   "type": "mc",
+   "q": "You are stuck on a question. What is best?",
+   "options": [
+    "Leave it blank.",
+    "Eliminate, choose your best answer, and move on.",
+    "Spend ten minutes on it.",
+    "Skip the rest of the test."
+   ]
+  },
+  {
+   "skill": "Strategy",
+   "type": "drag",
+   "q": "Put the method in order.",
+   "items": [
+    "READ",
+    "IDENTIFY",
+    "REASON",
+    "ANSWER"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "skill": "Sources",
+   "type": "drag",
+   "q": "Primary or secondary source?",
+   "items": [
+    "a president's speech",
+    "a history website article written in 2020 about the speech",
+    "a diary from 1865",
+    "a biography written 100 years later"
+   ],
+   "targets": [
+    "Primary",
+    "Secondary"
+   ]
+  },
+  {
+   "skill": "Sources",
+   "type": "mc",
+   "q": "Which is a primary source about the Great Depression (the 1930s)?",
+   "options": [
+    "a 1934 photograph of people waiting for food",
+    "a 2015 textbook chapter",
+    "a film made in 2010",
+    "an online quiz"
+   ]
+  },
+  {
+   "skill": "Fact and opinion",
+   "type": "mc",
+   "q": "Which is an opinion?",
+   "options": [
+    "The Senate has 100 members.",
+    "The Bill of Rights has ten amendments.",
+    "Senators serve six-year terms.",
+    "The Senate is the most important part of government."
+   ]
+  },
+  {
+   "skill": "Fact and opinion",
+   "type": "hotspot",
+   "ptitle": "Article",
+   "q": "Tap the opinion.",
+   "sentences": [
+    "The city council voted 7 to 2 for the new park.",
+    "The park will cost 3 million dollars.",
+    "This is the smartest decision the council has ever made.",
+    "Work begins in March."
+   ]
+  },
+  {
+   "skill": "Civics",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In the United States, citizens elect members of Congress and the President. These leaders make and carry out laws on the citizens' behalf.",
+   "q": "What kind of government does the passage describe?",
+   "options": [
+    "a monarchy",
+    "a direct democracy",
+    "a representative democracy",
+    "a dictatorship"
+   ]
+  },
+  {
+   "skill": "Civics",
+   "type": "mc",
+   "again": true,
+   "q": "Which idea is shown when citizens elect their leaders?",
+   "options": [
+    "a king's divine right",
+    "popular sovereignty: power comes from the people",
+    "military rule",
+    "federal supremacy"
+   ]
+  },
+  {
+   "skill": "Civics",
+   "type": "fill",
+   "q": "Type the missing number.",
+   "text": "The U.S. government has {0} branches.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Economics",
+   "type": "mc",
+   "ptitle": "Scenario",
+   "passage": "A popular new phone goes on sale. Far more people want to buy it than the company can make.",
+   "q": "What will most likely happen?",
+   "options": [
+    "The price will rise or the phone will sell out.",
+    "The price will fall to zero.",
+    "Nobody will buy it.",
+    "The company will stop selling it."
+   ]
+  },
+  {
+   "skill": "Economics",
+   "type": "dropdown",
+   "q": "Complete the sentence.",
+   "text": "When supply goes down and demand stays the same, prices usually {0}.",
+   "blanks": [
+    {
+     "options": [
+      "rise",
+      "fall",
+      "stay the same"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "fill",
+   "ptitle": "Chart",
+   "passage": "[bar] Number of new businesses in Town B\n2021: 120\n2022: 150\n2023: 210\n2024: 180",
+   "q": "Look at the chart.",
+   "text": "The most new businesses opened in {0}.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "again": true,
+   "q": "What happened from 2023 to 2024?",
+   "options": [
+    "The number rose by 30.",
+    "The number stayed the same.",
+    "The number doubled.",
+    "The number fell by 30."
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement goes beyond what the chart shows?",
+   "options": [
+    "2021 had the fewest new businesses.",
+    "New businesses rose from 2021 to 2023.",
+    "The new businesses closed because taxes rose.",
+    "2024 had fewer new businesses than 2023."
+   ]
+  },
+  {
+   "skill": "Charts",
+   "type": "hotspot",
+   "again": true,
+   "ptitle": "Chart labels",
+   "q": "Tap the year with the smallest number of new businesses.",
+   "sentences": [
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "skill": "Geography",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Country | Share of people living in cities |\n| Country A | 92% |\n| Country B | 35% |\n| Country C | 68% |",
+   "q": "Which country has the largest share of people living in rural areas (outside cities)?",
+   "options": [
+    "Country A",
+    "Country B",
+    "Country C",
+    "All the same"
+   ]
+  },
+  {
+   "skill": "Geography",
+   "type": "fill",
+   "again": true,
+   "q": "Use the table.",
+   "text": "In Country C, {0}% of people live outside cities.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "History",
+   "type": "drag",
+   "q": "Put the events in time order.",
+   "items": [
+    "Declaration of Independence (1776)",
+    "Constitution written (1787)",
+    "Bill of Rights added (1791)"
+   ],
+   "targets": [
+    "First",
+    "Second",
+    "Third"
+   ]
+  },
+  {
+   "skill": "Geography",
+   "type": "mc",
+   "ptitle": "Map description",
+   "passage": "A map key shows: a blue line = river · a black square = city · a dotted line = border. Three black squares sit along one blue line, and none are far from it.",
+   "q": "What can you infer from the map?",
+   "options": [
+    "Cities in this area grew up along the river.",
+    "The river is a border.",
+    "There are no cities.",
+    "The cities are in the mountains."
+   ]
+  },
+  {
+   "skill": "History",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In the 1800s, many factories opened in American cities. Millions of people moved from farms to cities to work in them. Cities grew quickly, and many workers lived in crowded housing.",
+   "q": "What was one effect of new factories?",
+   "options": [
+    "Cities became smaller.",
+    "People moved from farms to cities.",
+    "Farms grew larger.",
+    "Housing became less crowded."
+   ]
+  },
+  {
+   "skill": "Cause and effect",
+   "type": "mc",
+   "again": true,
+   "q": "Which signal word would best join these ideas? “Factories needed workers. ___, people moved to cities.”",
+   "options": [
+    "As a result",
+    "However",
+    "For example",
+    "Unlike"
+   ]
+  },
+  {
+   "skill": "Cause and effect",
+   "type": "drag",
+   "q": "Cause or effect?",
+   "items": [
+    "A drought dries up crops.",
+    "Food prices rise.",
+    "A new highway is built.",
+    "Travel time between two cities falls."
+   ],
+   "targets": [
+    "Cause",
+    "Effect"
+   ]
+  },
+  {
+   "skill": "Bias",
+   "type": "mc",
+   "q": "Which sentence shows bias?",
+   "options": [
+    "The senator voted for the bill.",
+    "The bill passed 60 to 40.",
+    "The bill concerns roads.",
+    "The heroic senator bravely defended the people's bill."
+   ]
+  },
+  {
+   "skill": "Bias",
+   "type": "mc",
+   "q": "Why should you notice loaded words like “disaster” or “heroic”?",
+   "options": [
+    "They are always facts.",
+    "They are dates.",
+    "They show the writer's point of view.",
+    "They are never used in sources."
+   ]
+  },
+  {
+   "skill": "Inference",
+   "type": "mc",
+   "ptitle": "Political cartoon (described)",
+   "passage": "A cartoon shows a tiny man labeled “Citizen” trying to climb a huge stack of papers labeled “Tax Forms.”",
+   "q": "What is the cartoonist's message?",
+   "options": [
+    "Citizens enjoy paying taxes.",
+    "Tax forms are too complicated for ordinary people.",
+    "Taxes are low.",
+    "Paper is expensive."
+   ]
+  },
+  {
+   "skill": "Inference",
+   "type": "mc",
+   "again": true,
+   "q": "What do the sizes in the cartoon show?",
+   "options": [
+    "The forms seem far too big compared with one person.",
+    "The citizen is very tall.",
+    "The citizen is a child.",
+    "Nothing; sizes do not matter."
+   ]
+  },
+  {
+   "skill": "Strategy",
+   "type": "mc",
+   "q": "About how much time do you have for each question?",
+   "options": [
+    "30 seconds",
+    "5 minutes",
+    "10 minutes",
+    "about 2 minutes"
+   ]
+  },
+  {
+   "skill": "Strategy",
+   "type": "mc",
+   "q": "What does the diagnostic in Session 1 show?",
+   "options": [
+    "whether you passed the GED",
+    "your final score",
+    "your strong skills and the skills to practise",
+    "nothing"
+   ]
+  }
+ ],
+ "checklist": [
+  "say how long the Social Studies test is and what the passing score is",
+  "name the four content areas and which one is the largest",
+  "name the five question types",
+  "use READ → IDENTIFY → REASON → ANSWER",
+  "tell a primary source from a secondary source",
+  "tell a fact from an opinion and notice bias",
+  "read the title, labels and units of a chart",
+  "name my strong skills and the skills I need to practise"
+ ]
+}

@@ -285,3 +285,7 @@ main.gatev .glog{margin-top:3vh;margin-bottom:3vh}
 .selfr{border:1.5px solid var(--line2);border-radius:12px;padding:6px 12px;margin:0 0 8px;background:#fff}
 .selfr legend{font-weight:600;font-size:.9rem;padding:0 4px}
 .selfr label{display:inline-flex;align-items:center;gap:4px;min-height:40px;margin-inline-end:16px;cursor:pointer}
+/* data in passages */
+.pass .dtab{background:#fff;margin:6px 0 10px;font-size:.92rem}
+.pass .chart{margin:6px 0 10px;background:#fff;border:1.5px solid var(--line2);border-radius:12px;padding:6px}
+.pass .chart svg{width:100%;height:auto;display:block}
