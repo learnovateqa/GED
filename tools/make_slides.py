@@ -28,9 +28,9 @@ def passage(t):
                 elif l.strip(): x = l.split(":"); regs.append((x[0].strip(), x[1].strip() if len(x) > 1 else "", int(x[2]) if len(x) > 2 else 3))
             shade = {1: "background:#1f5c38;color:#fff", 2: "background:#7fbf95", 3: "background:#e3f3e8"}
             out.append(f'<div style="text-align:center;font-weight:700">{html.escape(lines[0][5:].strip())}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0">' + "".join(f'<div style="{shade[r[2]]};border-radius:10px;padding:14px;text-align:center"><b>{html.escape(r[0])}</b><br>{html.escape(r[1])}</div>' for r in regs) + '</div><div style="font-size:24px">' + " · ".join(f"{i+1 and ['■ dark','■ medium','□ light'][i]}: {html.escape(k)}" for i, k in enumerate(key)) + f" · N ▲ · {html.escape(scale)}</div>")
-        elif re.match(r"^\[(bar|line)\]", lines[0]):
+        elif re.match(r"^\[(bar|line|pie)\]", lines[0]):
             rows = [l.rsplit(":", 1) for l in lines[1:] if l.strip() and not l.startswith("unit:")]
-            out.append(f'<b>{html.escape(re.sub(r"^\[(bar|line)\]\s*", "", lines[0]))}</b><table>' + "".join(f"<tr><td>{html.escape(a)}</td><td>{html.escape(v.strip())}</td></tr>" for a, v in rows) + "</table>")
+            out.append(f'<b>{html.escape(re.sub(r"^\[(bar|line|pie)\]\s*", "", lines[0]))}</b><table>' + "".join(f"<tr><td>{html.escape(a)}</td><td>{html.escape(v.strip())}</td></tr>" for a, v in rows) + "</table>")
         elif all(l.strip().startswith("|") for l in lines):
             rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines]
             out.append("<table><tr>" + "".join(f"<th>{fmt(c)}</th>" for c in rows[0]) + "</tr>" + "".join("<tr>" + "".join(f"<td>{fmt(c)}</td>" for c in r) + "</tr>" for r in rows[1:]) + "</table>")

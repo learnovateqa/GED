@@ -142,6 +142,13 @@
      mc · dropdown · fill · drag (tap an item, then tap a box) · hotspot (tap the right sentence) */
   /* passages can hold tables ("| a | b |" lines; the first row is the header) and simple charts:
      "[bar] Title\nlabel: value\n…" or "[line] Title\n…" with an optional "unit: %" line. Charts are drawn as SVG with every value written on them. */
+  function pieSVG(title, rows) {
+    const tot = rows.reduce((a, r) => a + r[1], 0) || 1, C = ["var(--brand)", "#E0A458", "#7B6CC2", "#4FA3C7", "#C45B7A", "#8BB174", "#9A8F7A"];
+    let a0 = -Math.PI / 2; const cx = 112, cy = 150, R = 100;
+    const sl = rows.map((r, i) => { const a1 = a0 + r[1] / tot * 2 * Math.PI, big = a1 - a0 > Math.PI ? 1 : 0, x0 = cx + R * Math.cos(a0), y0 = cy + R * Math.sin(a0), x1 = cx + R * Math.cos(a1), y1 = cy + R * Math.sin(a1); const d = rows.length === 1 ? `M${cx - R},${cy}a${R},${R} 0 1,0 ${2 * R},0a${R},${R} 0 1,0 ${-2 * R},0` : `M${cx},${cy}L${x0},${y0}A${R},${R} 0 ${big},1 ${x1},${y1}Z`; a0 = a1; return `<path d="${d}" fill="${C[i % C.length]}" stroke="#fff" stroke-width="2"/>`; }).join("");
+    const lg = rows.map((r, i) => `<rect x="236" y="${50 + i * 36}" width="22" height="22" rx="4" fill="${C[i % C.length]}"/><text x="266" y="${67 + i * 36}" font-size="20" fill="#1d2b4f">${esc(r[0])}: <tspan font-weight="700">${Math.round(r[1] / tot * 1000) / 10}%</tspan></text>`).join("");
+    return `<figure class="chart"><svg viewBox="0 0 440 ${Math.max(270, 70 + rows.length * 36)}" role="img" aria-label="${esc(title)}: ${rows.map(r => esc(r[0]) + " " + r[1] + "%").join(", ")}"><text x="220" y="24" text-anchor="middle" font-size="19" font-weight="700" fill="#1d2b4f">${esc(title)}</text>${sl}${lg}</svg></figure>`;
+  }
   function chartSVG(kind, title, rows, unit) {
     const W = 460, H = 280, L = 58, R = 12, T = 52, B = 40, max = Math.max(...rows.map(r => r[1]), 0), mag = Math.pow(10, Math.floor(Math.log10(max || 1))), step = [1, 2, 4, 10, 20].map(f => f * mag / 4).find(st => max / st <= 5) || mag, top = Math.max(step, Math.ceil(max / step) * step), iw = W - L - R, ih = H - T - B;
     const x = i => L + (kind === "bar" ? (i + 0.5) * iw / rows.length : rows.length < 2 ? iw / 2 : i * iw / (rows.length - 1)), y = v => T + ih - v / top * ih, grid = Array.from({ length: Math.round(top / step) + 1 }, (_, i) => i * step);
@@ -154,8 +161,8 @@
   }
   function paras(text) {
     return String(text).split("\n\n").map(p => {
-      const lines = p.split("\n"), m = lines[0].match(/^\[(bar|line)\]\s*(.*)$/);
-      if (m) { let unit = ""; const rows = lines.slice(1).filter(l => { const u = l.match(/^unit:\s*(.*)$/); if (u) { unit = u[1].trim(); return false; } return l.trim(); }).map(l => { const i = l.lastIndexOf(":"); return [l.slice(0, i).trim(), parseFloat(l.slice(i + 1).replace(/[^0-9.\-]/g, ""))]; }); return chartSVG(m[1], m[2], rows, unit); }
+      const lines = p.split("\n"), m = lines[0].match(/^\[(bar|line|pie)\]\s*(.*)$/);
+      if (m) { let unit = ""; const rows = lines.slice(1).filter(l => { const u = l.match(/^unit:\s*(.*)$/); if (u) { unit = u[1].trim(); return false; } return l.trim(); }).map(l => { const i = l.lastIndexOf(":"); return [l.slice(0, i).trim(), parseFloat(l.slice(i + 1).replace(/[^0-9.\-]/g, ""))]; }); return m[1] === "pie" ? pieSVG(m[2], rows) : chartSVG(m[1], m[2], rows, unit); }
       if (/^\[map\]/.test(lines[0])) {   /* a schematic shaded map: "Name: label : shade" lines (shade 1 = darkest), "key: a | b | c", "scale: …" */
         let key = [], scale = ""; const regs = [];
         lines.slice(1).forEach(l => { const k = l.match(/^key:\s*(.*)$/), sc = l.match(/^scale:\s*(.*)$/); if (k) key = k[1].split("|").map(x => x.trim()); else if (sc) scale = sc[1].trim(); else if (l.trim()) { const parts = l.split(":"); regs.push([parts[0].trim(), (parts[1] || "").trim(), +(parts[2] || 3)]); } });

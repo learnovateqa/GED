@@ -1,0 +1,1517 @@
+{
+ "n": 8,
+ "title": "Reasoning: Claims, Evidence, Inference & Cause/Effect",
+ "minutes": 120,
+ "intro": "Finding the evidence is not the same as judging it. You learn to sort facts, opinions and claims, to test evidence (relevant, enough, reliable), to tell an inference from a guess, and to see that “after” is not “because”. You practise with Riverton after 1911 and with a new case, the Larkfield number 9 bus.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Does this evidence actually support this claim?",
+   "sub": "Reasoning: Claims, Evidence, Inference & Cause/Effect"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Sort** fact, opinion and claim.",
+      "**Test** evidence: relevant, enough, reliable.",
+      "**Tell** an inference from a guess.",
+      "**Remember:** after is not because."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Finding is not judging",
+   "blocks": [
+    {
+     "list": [
+      "Evidence can be true and still useless.",
+      "Two things can happen in order without one causing the other.",
+      "You can be right for the wrong reason."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fact, opinion, claim",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Test",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Fact",
+        "can be checked",
+        "“Three hundred people signed.”"
+       ],
+       [
+        "Opinion",
+        "a feeling or preference",
+        "“The river is the prettiest in the state.”"
+       ],
+       [
+        "Claim",
+        "asserted as true; needs evidence",
+        "“Testing the water will destroy the city.”"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Riverton after 1911",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "What happened"
+      ],
+      "rows": [
+       [
+        "July 1911",
+        "a test finds mill waste in the water"
+       ],
+       [
+        "1912",
+        "the mills install filters"
+       ],
+       [
+        "1913",
+        "a new clean-water pipe opens"
+       ],
+       [
+        "1914",
+        "a new sewer is built"
+       ],
+       [
+        "1915",
+        "fever cases: 60 a year (240 in 1911)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Supported or unsupported?",
+   "blocks": [
+    {
+     "weak": "“We spent more on filters than any company in the state. The river is now perfectly clean.” — the mills, 1912",
+     "label": "unsupported",
+     "note": "Spending money is not cleanliness."
+    },
+    {
+     "strong": "“The July test found mill waste. After the filters, a 1913 test found none.” — City Engineer",
+     "label": "supported",
+     "note": "The tests measure the thing claimed."
+    }
+   ]
+  },
+  {
+   "h": "Three tests for evidence",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Test",
+       "Ask",
+       "Fails when…"
+      ],
+      "rows": [
+       [
+        "Relevant",
+        "Is it about the claim?",
+        "“We spent a lot.”"
+       ],
+       [
+        "Enough",
+        "Is one example enough?",
+        "“My children are fine.”"
+       ],
+       [
+        "Reliable",
+        "Who says so? How do they know?",
+        "“The mills say it is clean.”"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Inference or guess?",
+   "blocks": [
+    {
+     "p": "“The council orders that the river water be tested at the East Bank, and at no other point.”"
+    },
+    {
+     "table": {
+      "head": [
+       "Says",
+       "Can infer",
+       "Cannot infer"
+      ],
+      "rows": [
+       [
+        "test at the East Bank only",
+        "the council was answering the East Bank petition",
+        "the council was protecting the mills"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The cause-and-effect chain",
+   "blocks": [
+    {
+     "flow": [
+      "Mill waste enters the river",
+      "Water is unsafe",
+      "People fall ill",
+      "Fever rises to 240"
+     ]
+    },
+    {
+     "tip": "Signal words: because, so, therefore, led to. **After** is not a cause word."
+    }
+   ]
+  },
+  {
+   "h": "After is not because",
+   "blocks": [
+    {
+     "p": "The rooster crows, then the sun rises. The rooster is not lifting the sun."
+    },
+    {
+     "weak": "Filters in 1912. Fever fell by 1915. So the filters saved the East Bank.",
+     "label": "after ≠ because"
+    },
+    {
+     "strong": "The filters may have helped, but the pipe (1913) and sewer (1914) also came before the fall.",
+     "label": "careful answer"
+    }
+   ]
+  },
+  {
+   "h": "Correlation is not causation",
+   "blocks": [
+    {
+     "p": "Ice cream sales and drownings both rise in July. Ice cream is not dangerous: hot weather causes both."
+    }
+   ]
+  },
+  {
+   "h": "What would help you decide?",
+   "blocks": [
+    {
+     "list": [
+      "**Timing:** did the effect follow this cause and not the others?",
+      "**Pattern:** where the cause was absent, was the effect absent too?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two historians, same facts",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Historian A (1998)",
+       "Historian B (2015)"
+      ],
+      "rows": [
+       [
+        "The petition forced the council to act.",
+        "The council had already planned a survey in May."
+       ],
+       [
+        "uses: the order came 9 days later",
+        "uses: the May survey"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Interpretation is a choice about which evidence matters most."
+    }
+   ]
+  },
+  {
+   "h": "A new case: Larkfield's number 9 bus",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "What happened"
+      ],
+      "rows": [
+       [
+        "15 March",
+        "service cut from every 20 minutes to hourly"
+       ],
+       [
+        "20 September",
+        "council votes to cancel the route"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Councillor: “Ridership fell by 40%. The route was not wanted.”"
+    }
+   ]
+  },
+  {
+   "h": "Check the data",
+   "blocks": [
+    {
+     "passage": "| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep |\n| Passengers per week | 4,200 | 4,100 | 4,150 | 2,900 | 2,600 | 2,500 | 2,480 | 2,450 | 2,510 |",
+     "title": "Table"
+    },
+    {
+     "strong": "The fall starts right after the March cut. The cut caused low ridership, not the other way round.",
+     "label": "the arrow points the wrong way"
+    }
+   ]
+  },
+  {
+   "h": "Common reasoning traps",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Trap",
+       "Sounds like"
+      ],
+      "rows": [
+       [
+        "After is not because",
+        "X, then Y, so X caused Y"
+       ],
+       [
+        "Arrow the wrong way",
+        "Ridership fell, so we cut it."
+       ],
+       [
+        "One case",
+        "It worked for me."
+       ],
+       [
+        "False choice",
+        "Either X or the city dies."
+       ],
+       [
+        "Everyone knows",
+        "Everybody knows it is fine."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Fact can be checked. Opinion cannot be wrong. Claim needs evidence. After is not because."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 9: Charts, Graphs & Data."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "From finding to judging",
+   "blocks": [
+    {
+     "p": "In Session 7 you found the claim and the evidence. Now you decide whether the evidence **actually supports** the claim. The GED gives marks for **reasoning**, not just for the conclusion."
+    },
+    {
+     "remember": "Key question: **Does this evidence actually support this claim, and how would I know if it did not?**"
+    },
+    {
+     "tip": "The examples continue the invented case of Riverton after June 1911, then a new invented case: the Larkfield number 9 bus."
+    }
+   ]
+  },
+  {
+   "h": "1 · Fact, opinion and claim",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Fact",
+       "Opinion",
+       "Claim"
+      ],
+      "rows": [
+       [
+        "What it is",
+        "something that can be checked",
+        "what someone feels or prefers",
+        "something stated as true that needs evidence"
+       ],
+       [
+        "Test",
+        "Can I verify it?",
+        "Could two reasonable people disagree, with neither wrong?",
+        "Is evidence offered, and does it fit?"
+       ],
+       [
+        "Example",
+        "“Three hundred people signed.”",
+        "“The river is the prettiest in the state.”",
+        "“Testing the water will destroy the city.”"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Sorting everything into only two boxes, fact or opinion. A **claim** is about the world and could be shown true or false, but has not been shown yet. Most GED reasoning items are about claims."
+    }
+   ]
+  },
+  {
+   "h": "2 · Supported claims and the three tests",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Riverton after the petition"
+      ],
+      "rows": [
+       [
+        "19 June 1911",
+        "the council orders the river water tested"
+       ],
+       [
+        "July 1911",
+        "the test finds mill waste in the water at the East Bank"
+       ],
+       [
+        "1912",
+        "the mills install filters"
+       ],
+       [
+        "1913",
+        "a new clean-water pipe from the hills opens"
+       ],
+       [
+        "1914",
+        "a new sewer is built on the East Bank"
+       ],
+       [
+        "1915",
+        "fever cases on the East Bank: 60 a year, down from 240 in 1911"
+       ]
+      ]
+     }
+    },
+    {
+     "weak": "“We have spent more on these filters than any company in the state. The river is now perfectly clean.” — Riverton Mills Company, 1912",
+     "label": "unsupported",
+     "note": "There is evidence (the spending), but it does not fit the claim."
+    },
+    {
+     "strong": "“The July test found mill waste in the water. After the filters were fitted, a second test in 1913 found none.” — City Engineer's report, 1913",
+     "label": "supported",
+     "note": "The tests measure exactly what is claimed."
+    },
+    {
+     "table": {
+      "head": [
+       "Test",
+       "Ask",
+       "Fails when…"
+      ],
+      "rows": [
+       [
+        "RELEVANT",
+        "Is it about the thing being claimed?",
+        "“We spent more than any company.” (about money, not water)"
+       ],
+       [
+        "ENOUGH",
+        "Is there enough to carry the conclusion?",
+        "“My children have not been sick. The filters saved them.” (one family)"
+       ],
+       [
+        "RELIABLE",
+        "Who says so, and how do they know?",
+        "“The mills say the water is clean.” (they are judging themselves)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "3 · Inference",
+   "blocks": [
+    {
+     "strong": "“The council orders that the river water be tested at the East Bank, and at no other point.” — Order of the Riverton City Council, 19 June 1911",
+     "label": "primary source"
+    },
+    {
+     "table": {
+      "head": [
+       "What it SAYS",
+       "What you can INFER",
+       "What you CANNOT infer"
+      ],
+      "rows": [
+       [
+        "The water will be tested at the East Bank only.",
+        "The council was answering the East Bank petition, not investigating the whole river (“and at no other point”).",
+        "The council was protecting the mills: nothing here shows it."
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "An **inference** is a conclusion the evidence makes likely. A **guess** is a conclusion the evidence only allows. The test rewards the first."
+    }
+   ]
+  },
+  {
+   "h": "4 · Cause and effect: after is not because",
+   "blocks": [
+    {
+     "flow": [
+      "Mill waste enters the river",
+      "Water at the East Bank is unsafe",
+      "People drinking it fall ill",
+      "Fever rises to 240 a year"
+     ]
+    },
+    {
+     "p": "Most links are both an effect (of the link before) and a cause (of the link after). **Signal words:** because, since, so, therefore, as a result, led to. The word **after** is not a cause word. Test: put “because” between the two events and read it aloud."
+    },
+    {
+     "weak": "“The mills fitted filters in 1912. By 1915 fever had fallen by three quarters. The filters saved the East Bank.”",
+     "label": "after ≠ because"
+    },
+    {
+     "strong": "“The filters may have contributed, but the clean-water pipe (1913) and the sewer (1914) also came before the fall, so this evidence cannot show which one caused it.”",
+     "label": "the answer that earns the mark"
+    },
+    {
+     "table": {
+      "head": [
+       "What makes a cause more likely",
+       ""
+      ],
+      "rows": [
+       [
+        "TIMING",
+        "the effect follows this cause closely, and not the others"
+       ],
+       [
+        "PATTERN",
+        "where the cause is absent, the effect is absent too"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Correlation is not causation:** two things that change together are not proof that one causes the other. Another factor can cause both."
+    }
+   ]
+  },
+  {
+   "h": "5 · Same facts, different conclusions",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Historian A (1998)",
+       "Historian B (2015)"
+      ],
+      "rows": [
+       [
+        "Conclusion",
+        "“The petition forced the council's hand.”",
+        "“The council had already commissioned a survey in May 1911. The petition made public what was already under way.”"
+       ],
+       [
+        "Key fact used",
+        "the order came nine days after the petition",
+        "the May survey came before the petition"
+       ],
+       [
+        "Is the fact wrong?",
+        "No",
+        "No"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Interpretation is a choice about **which evidence matters most**. Two people can share all the facts and still disagree."
+    }
+   ]
+  },
+  {
+   "h": "6 · A new case and twelve traps",
+   "blocks": [
+    {
+     "passage": "Larkfield: on 15 March the number 9 bus was cut from every 20 minutes to hourly. On 20 September the council voted to cancel the route. A councillor said: “Ridership fell by 40 per cent. The route was not wanted.”\n\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep |\n| Passengers per week | 4,200 | 4,100 | 4,150 | 2,900 | 2,600 | 2,500 | 2,480 | 2,450 | 2,510 |",
+     "title": "Invented case"
+    },
+    {
+     "p": "The 40% fall is real (about 4,150 a week in January–March, about 2,485 in June–September). But the fall begins right **after** the March cut. The cut caused the low ridership: the councillor has the **arrow the wrong way round**. His evidence is true; his conclusion is backwards. A careful answer also says what is not proved: something else could have changed in March."
+    },
+    {
+     "table": {
+      "head": [
+       "Trap",
+       "It sounds like",
+       "Question that exposes it"
+      ],
+      "rows": [
+       [
+        "After is not because",
+        "X, then Y, so X caused Y.",
+        "What else happened in between?"
+       ],
+       [
+        "Only one cause",
+        "X is why it happened.",
+        "What else was going on?"
+       ],
+       [
+        "Arrow the wrong way",
+        "Ridership fell, so we cut it.",
+        "Which came first?"
+       ],
+       [
+        "One case is not a pattern",
+        "It worked for me.",
+        "How many? Are they typical?"
+       ],
+       [
+        "Only the helpful evidence",
+        "Everyone we asked agreed.",
+        "Who was not asked?"
+       ],
+       [
+        "False choice",
+        "Either X or the city dies.",
+        "Is there a third option?"
+       ],
+       [
+        "Attacking the person",
+        "She is just a complainer.",
+        "Does the argument still need answering?"
+       ],
+       [
+        "Everyone knows",
+        "Everybody knows it is fine.",
+        "How would they know?"
+       ],
+       [
+        "Because I say so",
+        "As mayor, I tell you…",
+        "What does their position let them know?"
+       ],
+       [
+        "Going in a circle",
+        "It is safe because it is not unsafe.",
+        "Does the reason repeat the claim?"
+       ],
+       [
+        "Saying more than is shown",
+        "One test, so it is perfect.",
+        "What exactly was measured?"
+       ],
+       [
+        "Opinion dressed as fact",
+        "It is a fact that it was good.",
+        "Could reasonable people disagree?"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "claim",
+   "a statement presented as true that needs evidence"
+  ],
+  [
+   "supported claim",
+   "a claim backed by evidence that fits it"
+  ],
+  [
+   "relevant",
+   "about the claim being made"
+  ],
+  [
+   "reliable",
+   "coming from a source that is trustworthy and in a position to know"
+  ],
+  [
+   "inference",
+   "a conclusion the evidence makes likely"
+  ],
+  [
+   "conclusion",
+   "a judgment reached by reasoning from evidence"
+  ],
+  [
+   "cause",
+   "what makes something happen"
+  ],
+  [
+   "effect",
+   "what happens as a result"
+  ],
+  [
+   "correlation",
+   "two things changing together"
+  ],
+  [
+   "causation",
+   "one thing making another happen"
+  ],
+  [
+   "sequence",
+   "the order in which things happen"
+  ],
+  [
+   "interpretation",
+   "an explanation of what evidence means"
+  ],
+  [
+   "false choice",
+   "presenting only two options when more exist"
+  ],
+  [
+   "generalization",
+   "a broad statement drawn from examples"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Fact, opinion, claim",
+   "type": "drag",
+   "q": "Fact, opinion or claim?",
+   "items": [
+    "The mills employ 1,400 people.",
+    "The river is the finest in the county.",
+    "Testing the water will destroy the city.",
+    "Fever cases fell from 240 to 60."
+   ],
+   "targets": [
+    "Fact",
+    "Opinion",
+    "Claim"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "why": "Facts can be checked. Opinions are preferences. A claim needs evidence before you accept it."
+  },
+  {
+   "level": "easy",
+   "skill": "Evidence tests",
+   "type": "drag",
+   "q": "Which test does each piece of evidence fail?",
+   "items": [
+    "“We spent more on filters than anyone.” (claim: the river is clean)",
+    "“My children have not been sick.” (claim: the filters saved the town)",
+    "“The mills say the water is clean.”"
+   ],
+   "targets": [
+    "Relevant",
+    "Enough",
+    "Reliable"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "About money not water; one family; the people judged are the people answering."
+  },
+  {
+   "level": "easy",
+   "skill": "Cause and effect",
+   "type": "drag",
+   "q": "Put the chain in order.",
+   "items": [
+    "Mill waste enters the river.",
+    "The water is unsafe.",
+    "People drinking it fall ill.",
+    "Fever cases rise."
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each link is caused by the one before it."
+  },
+  {
+   "level": "easy",
+   "skill": "Cause and effect",
+   "type": "mc",
+   "q": "Which word does NOT show cause?",
+   "options": [
+    "because",
+    "after",
+    "therefore",
+    "led to"
+   ],
+   "answer": 1,
+   "why": "“After” shows order in time, not cause."
+  },
+  {
+   "level": "easy",
+   "skill": "Correlation",
+   "type": "mc",
+   "q": "Ice cream sales and drownings both rise in July. What is the best explanation?",
+   "options": [
+    "Hot weather increases both.",
+    "Ice cream causes drowning.",
+    "Drowning causes ice cream sales.",
+    "It is a coincidence with no explanation possible."
+   ],
+   "answer": 0,
+   "why": "A third factor (hot weather) explains both. Correlation is not causation."
+  },
+  {
+   "level": "guided",
+   "skill": "Supported claims",
+   "type": "mc",
+   "ptitle": "Two claims",
+   "passage": "Claim A: “We have spent more on these filters than any company in the state. The river is now perfectly clean.” — Riverton Mills Company, 1912\n\nClaim B: “The July test found mill waste in the water. After the filters were fitted, a second test in 1913 found none.” — City Engineer's report, 1913",
+   "q": "Which claim is better supported?",
+   "options": [
+    "Claim B, because the tests measure the water itself",
+    "Claim A, because the company spent the most",
+    "Both equally",
+    "Neither"
+   ],
+   "answer": 0,
+   "why": "Claim A's evidence (spending) does not fit the claim. Claim B's tests measure exactly what is claimed."
+  },
+  {
+   "level": "guided",
+   "skill": "Overgeneralizing",
+   "type": "mc",
+   "again": true,
+   "q": "The engineer's 1913 test found no mill waste at the East Bank. Which conclusion goes too far?",
+   "options": [
+    "The whole river was perfectly clean forever.",
+    "Mill waste was not found at the East Bank in 1913.",
+    "The filters may have reduced mill waste.",
+    "A second test was done in 1913."
+   ],
+   "answer": 0,
+   "why": "The test measured one thing at one place and time. “Perfectly clean forever” says much more than that."
+  },
+  {
+   "level": "guided",
+   "skill": "Inference",
+   "type": "mc",
+   "ptitle": "Council order, 19 June 1911",
+   "passage": "“The council orders that the river water be tested at the East Bank, and at no other point.”",
+   "q": "Which is a valid inference?",
+   "options": [
+    "The council was responding to the East Bank petition.",
+    "The council wanted to protect the mills.",
+    "The river was clean everywhere.",
+    "The mayor wrote the order alone."
+   ],
+   "answer": 0,
+   "why": "Testing only at the East Bank, where the petition came from, strongly suggests a reply to the petition. B is a guess."
+  },
+  {
+   "level": "guided",
+   "skill": "After is not because",
+   "type": "mc",
+   "ptitle": "Timeline",
+   "passage": "1912: filters installed · 1913: clean-water pipe opens · 1914: new sewer built · 1915: fever cases fall from 240 (in 1911) to 60",
+   "q": "Which conclusion is best supported?",
+   "options": [
+    "The filters alone caused the fall.",
+    "The sewer alone caused the fall.",
+    "Nothing changed.",
+    "Fever fell after three changes, so this evidence cannot show which one caused the fall."
+   ],
+   "answer": 3,
+   "why": "Three changes came before the fall. The timeline alone cannot separate them."
+  },
+  {
+   "level": "guided",
+   "skill": "After is not because",
+   "type": "mc",
+   "again": true,
+   "q": "Which extra information would best show whether the pipe helped?",
+   "options": [
+    "the color of the pipe",
+    "the mayor's opinion",
+    "Fever rates in streets that got the pipe compared with streets that did not",
+    "the cost of the filters"
+   ],
+   "answer": 2,
+   "why": "Pattern: if fever fell where the pipe went and not elsewhere, the pipe is a likely cause."
+  },
+  {
+   "level": "application",
+   "skill": "Data and cause",
+   "type": "mc",
+   "ptitle": "Larkfield bus (invented case)",
+   "passage": "On 15 March, the number 9 bus was cut from every 20 minutes to hourly.\n\n| Month | Jan | Feb | Mar | Apr | May | Jun |\n| Passengers per week | 4,200 | 4,100 | 4,150 | 2,900 | 2,600 | 2,500 |",
+   "q": "When does the big fall in passengers begin?",
+   "options": [
+    "in January",
+    "right after the March cut",
+    "before the cut",
+    "there is no fall"
+   ],
+   "answer": 1,
+   "why": "March 4,150 → April 2,900: the fall starts just after the 15 March cut."
+  },
+  {
+   "level": "application",
+   "skill": "Data and cause",
+   "type": "mc",
+   "again": true,
+   "q": "A councillor says: “Ridership fell, so we cut the route.” What is wrong?",
+   "options": [
+    "The arrow points the wrong way: the cut came first, then ridership fell.",
+    "The numbers are false.",
+    "Buses do not carry passengers.",
+    "Nothing is wrong."
+   ],
+   "answer": 0,
+   "why": "The table shows the cut came before the fall, so the cut most likely caused the fall."
+  },
+  {
+   "level": "application",
+   "skill": "Fact, opinion, claim",
+   "type": "drag",
+   "q": "Fact, opinion or claim?",
+   "items": [
+    "“Since the bus was taken away, my takings are down by a third.” (a shop owner)",
+    "“The council has ruined this street.”",
+    "“The last number 9 ran on 1 October.”"
+   ],
+   "targets": [
+    "Claim (needs checking)",
+    "Opinion",
+    "Fact"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Her takings could be checked but she gives no records; “ruined” is a judgment; the date is a checkable fact."
+  },
+  {
+   "level": "application",
+   "skill": "Reasoning traps",
+   "type": "drag",
+   "q": "Which trap?",
+   "items": [
+    "“Either you support the new road or you are against jobs.”",
+    "“My uncle smoked for fifty years and was fine.”",
+    "“That study is wrong; the writer failed his exams.”",
+    "“This medicine works because it is effective.”"
+   ],
+   "targets": [
+    "False choice",
+    "One case is not a pattern",
+    "Attacking the person",
+    "Going in a circle"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each sentence uses a common reasoning trap."
+  },
+  {
+   "level": "application",
+   "skill": "Interpretation",
+   "type": "mc",
+   "q": "Two historians use the same true facts but reach different conclusions. Why?",
+   "options": [
+    "One of them must be lying.",
+    "Historians never use facts.",
+    "The facts must be wrong.",
+    "They choose different facts as the most important."
+   ],
+   "answer": 3,
+   "why": "Interpretation is a choice about which evidence matters most."
+  },
+  {
+   "level": "challenge",
+   "skill": "Evidence tests",
+   "type": "mc",
+   "q": "“Nine out of ten of our own customers recommend us.” Which test does this evidence most fail?",
+   "options": [
+    "Relevant: it is not about the company",
+    "It passes every test",
+    "Reliable: only the company's own customers were asked",
+    "Enough: ten is too many"
+   ],
+   "answer": 2,
+   "why": "Asking only your own satisfied customers leaves out everyone else: only the helpful evidence."
+  },
+  {
+   "level": "challenge",
+   "skill": "Inference",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In 1920, the town of Millbrook opened its first public library. The library's records show 300 cards issued in its first month. By 1925, the town's newspaper had doubled its pages.",
+   "q": "Which conclusion is a guess, not a valid inference?",
+   "options": [
+    "Many residents wanted to borrow books.",
+    "The library caused the newspaper to grow.",
+    "The library was popular in its first month.",
+    "The newspaper grew between 1920 and 1925."
+   ],
+   "answer": 1,
+   "why": "Nothing links the library to the newspaper except timing. After is not because."
+  },
+  {
+   "level": "challenge",
+   "skill": "Correlation",
+   "type": "mc",
+   "q": "Towns with more libraries also have higher voter turnout. Which is the most careful conclusion?",
+   "options": [
+    "The two are linked, but other factors such as education or income could explain both.",
+    "Libraries make people vote.",
+    "Voting builds libraries.",
+    "There is no link at all."
+   ],
+   "answer": 0,
+   "why": "A correlation shows a link, not a cause. Look for a third factor."
+  },
+  {
+   "level": "challenge",
+   "skill": "Reasoning traps",
+   "type": "mc",
+   "q": "“Everyone in this city knows the river is clean.” What is the best response?",
+   "options": [
+    "How would they know? What was measured?",
+    "Then it must be clean.",
+    "Everyone is always right.",
+    "Rivers are never clean."
+   ],
+   "answer": 0,
+   "why": "Popularity is not evidence. Ask what was measured."
+  },
+  {
+   "level": "challenge",
+   "skill": "Cause and effect",
+   "type": "dropdown",
+   "q": "Complete the careful answer.",
+   "text": "The filters {0} have helped, but the pipe and the sewer also came before the fall, so the evidence {1} show which change caused it.",
+   "blanks": [
+    {
+     "options": [
+      "may",
+      "definitely"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "cannot",
+      "clearly does"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "A careful answer admits what the evidence does not prove."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Fact, opinion, claim",
+   "type": "drag",
+   "q": "Fact, opinion or claim?",
+   "items": [
+    "The bridge is 800 meters long.",
+    "The bridge is ugly.",
+    "The new bridge will end traffic jams forever."
+   ],
+   "targets": [
+    "Fact",
+    "Opinion",
+    "Claim"
+   ]
+  },
+  {
+   "skill": "Fact, opinion, claim",
+   "type": "mc",
+   "q": "What is the difference between a claim and an opinion?",
+   "options": [
+    "A claim can be shown true or false with evidence; an opinion is a preference.",
+    "They are the same.",
+    "A claim is always true.",
+    "An opinion always has numbers."
+   ]
+  },
+  {
+   "skill": "Evidence tests",
+   "type": "mc",
+   "q": "Claim: “The new medicine cures headaches.” Which evidence is most reliable?",
+   "options": [
+    "the company's own advertisement",
+    "one customer's review",
+    "a famous singer's opinion",
+    "a study of 2,000 patients by independent doctors"
+   ]
+  },
+  {
+   "skill": "Evidence tests",
+   "type": "mc",
+   "q": "Claim: “The city's air is cleaner this year.” Which evidence is relevant?",
+   "options": [
+    "the number of new parks",
+    "the mayor's popularity",
+    "measurements from air monitoring stations",
+    "the price of cars"
+   ]
+  },
+  {
+   "skill": "Evidence tests",
+   "type": "mc",
+   "q": "“My neighbor's son got a job after this course, so the course gets everyone a job.” Which test does this fail?",
+   "options": [
+    "Relevant",
+    "Enough: one case cannot support “everyone”",
+    "It passes",
+    "Reliable: the neighbor is lying"
+   ]
+  },
+  {
+   "skill": "Supported claims",
+   "type": "mc",
+   "ptitle": "Two statements",
+   "passage": "Statement A: “Our school is the best in the state. Our principal says so.”\n\nStatement B: “Our graduation rate rose from 78% to 91% in three years, according to state records.”",
+   "q": "Which statement is better supported?",
+   "options": [
+    "B, because it gives checkable data from state records",
+    "A, because the principal knows the school",
+    "Both equally",
+    "Neither"
+   ]
+  },
+  {
+   "skill": "Supported claims",
+   "type": "mc",
+   "again": true,
+   "q": "What trap does Statement A use?",
+   "options": [
+    "Because I say so: authority instead of evidence",
+    "After is not because",
+    "A false choice",
+    "Correlation"
+   ]
+  },
+  {
+   "skill": "Inference",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In 1932, thousands of World War I veterans traveled to Washington, D.C., and camped near the Capitol. They asked Congress to pay their promised bonuses early, because many had lost their jobs in the Depression.",
+   "q": "What can you infer about the veterans?",
+   "options": [
+    "They were all wealthy.",
+    "They wanted to start a new war.",
+    "Congress had already paid them.",
+    "Many were facing serious money problems."
+   ]
+  },
+  {
+   "skill": "Inference",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement is a guess, not supported by the passage?",
+   "options": [
+    "The veterans wanted their bonuses early.",
+    "Many had lost jobs.",
+    "Every veteran in the country joined the camp.",
+    "The camp was near the Capitol."
+   ]
+  },
+  {
+   "skill": "Cause and effect",
+   "type": "drag",
+   "q": "Put the chain in order.",
+   "items": [
+    "A drought ruins crops.",
+    "Farmers earn less money.",
+    "Farmers cannot repay loans.",
+    "Rural banks fail."
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "skill": "Cause and effect",
+   "type": "mc",
+   "q": "Put “because” between two events. If the sentence sounds wrong, you probably have:",
+   "options": [
+    "a strong cause",
+    "a sequence, not a cause",
+    "a fact",
+    "an opinion"
+   ]
+  },
+  {
+   "skill": "After is not because",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "A town painted its bus stops bright yellow in May. In June, bus ridership rose by 10%. That month, schools also closed for summer and a new shopping center opened on the bus route.",
+   "q": "Which conclusion is best supported?",
+   "options": [
+    "Several changes happened together, so the paint alone cannot be shown to be the cause.",
+    "The yellow paint caused the rise.",
+    "Schools closing reduced ridership.",
+    "Ridership fell."
+   ]
+  },
+  {
+   "skill": "After is not because",
+   "type": "mc",
+   "again": true,
+   "q": "What information would best test whether the shopping center mattered?",
+   "options": [
+    "the color of the buses",
+    "the price of paint",
+    "the mayor's age",
+    "ridership at stops near the center compared with stops far from it"
+   ]
+  },
+  {
+   "skill": "Correlation",
+   "type": "mc",
+   "ptitle": "Data",
+   "passage": "In a set of cities, those with more fire stations also have more fires each year.",
+   "q": "What is the most careful conclusion?",
+   "options": [
+    "Fire stations cause fires.",
+    "Fires cause fire stations to close.",
+    "Larger cities likely have both more fire stations and more fires.",
+    "There is no possible explanation."
+   ]
+  },
+  {
+   "skill": "Data and cause",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "A factory cut its workers' break time from 30 to 10 minutes on 1 April.\n\n| Month | Feb | Mar | Apr | May | Jun |\n| Workplace injuries | 4 | 5 | 11 | 12 | 10 |",
+   "q": "What does the table suggest?",
+   "options": [
+    "Injuries fell after April.",
+    "Injuries rose sharply after the break time was cut.",
+    "Break time had no possible link.",
+    "Injuries were highest in February."
+   ]
+  },
+  {
+   "skill": "Data and cause",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement is the most careful?",
+   "options": [
+    "The timing suggests a link, but other changes in April could also explain it.",
+    "The shorter break definitely caused every injury.",
+    "The table proves nothing at all.",
+    "Injuries caused the break cut."
+   ]
+  },
+  {
+   "skill": "Data and cause",
+   "type": "fill",
+   "again": true,
+   "q": "Use the table.",
+   "text": "From March to April, injuries rose by {0}.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Reasoning traps",
+   "type": "drag",
+   "q": "Which trap?",
+   "items": [
+    "“Everybody knows this tax is unfair.”",
+    "“Either we build the dam or the town will starve.”",
+    "“The senator is rude, so his plan is wrong.”"
+   ],
+   "targets": [
+    "Everyone knows",
+    "False choice",
+    "Attacking the person"
+   ]
+  },
+  {
+   "skill": "Reasoning traps",
+   "type": "mc",
+   "q": "“This law is good because it is a good law.” This is an example of:",
+   "options": [
+    "strong evidence",
+    "a statistic",
+    "a primary source",
+    "going in a circle"
+   ]
+  },
+  {
+   "skill": "Reasoning traps",
+   "type": "mc",
+   "q": "“We asked 50 of our members, and all agreed.” What question exposes the weakness?",
+   "options": [
+    "How tall were they?",
+    "What day was it?",
+    "Who was not asked?",
+    "Which pen did they use?"
+   ]
+  },
+  {
+   "skill": "Interpretation",
+   "type": "mc",
+   "ptitle": "Two historians",
+   "passage": "Historian A: “The new highway made the town richer; shops along it doubled in ten years.”\n\nHistorian B: “The new highway hurt the old town center; half its shops closed in the same ten years.”",
+   "q": "What best explains their different conclusions?",
+   "options": [
+    "One of them invented facts.",
+    "They focus on different evidence: new shops on the highway vs. closed shops in the center.",
+    "They studied different highways.",
+    "Historians cannot study towns."
+   ]
+  },
+  {
+   "skill": "Interpretation",
+   "type": "mc",
+   "again": true,
+   "q": "Can both historians' facts be true?",
+   "options": [
+    "Yes: shops can grow in one place and close in another.",
+    "No, one must be false.",
+    "Only Historian A is right.",
+    "Only Historian B is right."
+   ]
+  },
+  {
+   "skill": "Overgeneralizing",
+   "type": "mc",
+   "q": "A survey of 20 people in one café found that most liked a new law. Which conclusion goes too far?",
+   "options": [
+    "Most of these 20 people liked the law.",
+    "Some people in the café liked the law.",
+    "The survey was small.",
+    "The whole country supports the law."
+   ]
+  },
+  {
+   "skill": "Supported claims",
+   "type": "hotspot",
+   "ptitle": "Advertisement",
+   "q": "Tap the sentence that gives evidence someone could check.",
+   "sentences": [
+    "Sunny Juice is the tastiest drink ever made!",
+    "Everyone loves it.",
+    "Each bottle contains 120 milligrams of vitamin C, according to the label tested by the state food lab.",
+    "You will feel amazing."
+   ]
+  },
+  {
+   "skill": "Inference",
+   "type": "mc",
+   "q": "An inference is:",
+   "options": [
+    "a wild guess",
+    "a quotation",
+    "a conclusion the evidence makes likely",
+    "a date"
+   ]
+  },
+  {
+   "skill": "Cause and effect",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "When the cotton gin was invented in 1793, cleaning cotton became much faster. Growing cotton became far more profitable, and planters expanded their fields across the South.",
+   "q": "What was an effect of the cotton gin?",
+   "options": [
+    "Cotton became less profitable.",
+    "Cotton growing expanded across the South.",
+    "Fewer fields were planted.",
+    "Cleaning cotton became slower."
+   ]
+  },
+  {
+   "skill": "Cause and effect",
+   "type": "mc",
+   "again": true,
+   "q": "Which signal word in the passage shows a result?",
+   "options": [
+    "and planters expanded (result of higher profits)",
+    "invented",
+    "1793",
+    "South"
+   ]
+  },
+  {
+   "skill": "Fact, opinion, claim",
+   "type": "hotspot",
+   "ptitle": "Letter to the editor",
+   "q": "Tap the opinion.",
+   "sentences": [
+    "The council approved the budget on Tuesday.",
+    "It includes 2 million dollars for parks.",
+    "This is the most wasteful budget in our history.",
+    "The vote was 5 to 4."
+   ]
+  },
+  {
+   "skill": "Evidence tests",
+   "type": "drag",
+   "q": "Which test does each fail?",
+   "items": [
+    "A car company says its own car is the safest.",
+    "One driver had no accidents, so the car is safe for all.",
+    "The car is safe because it is red."
+   ],
+   "targets": [
+    "Reliable",
+    "Enough",
+    "Relevant"
+   ]
+  },
+  {
+   "skill": "Correlation",
+   "type": "mc",
+   "q": "Which word in an answer should warn you that it may claim too much from a chart?",
+   "options": [
+    "shows",
+    "rose",
+    "between",
+    "caused"
+   ]
+  },
+  {
+   "skill": "After is not because",
+   "type": "mc",
+   "q": "The rooster crows every morning before sunrise. What does this show?",
+   "options": [
+    "The rooster makes the sun rise.",
+    "Roosters are clocks.",
+    "Two events in order are not proof that one causes the other.",
+    "The sun causes roosters."
+   ]
+  },
+  {
+   "skill": "Reasoning",
+   "type": "mc",
+   "q": "On the GED, which answer earns marks in a reasoning question?",
+   "options": [
+    "the one you believe",
+    "the one supported by the evidence given",
+    "the longest one",
+    "the one with a famous name"
+   ]
+  },
+  {
+   "skill": "Interpretation",
+   "type": "mc",
+   "q": "Why do historians sometimes disagree even with the same facts?",
+   "options": [
+    "They give different weight to different pieces of evidence.",
+    "They never read sources.",
+    "Facts change every year.",
+    "They are always biased."
+   ]
+  },
+  {
+   "skill": "Data and cause",
+   "type": "mc",
+   "q": "To show that a cause is likely, which two things help most?",
+   "options": [
+    "length and color",
+    "famous names",
+    "loud words",
+    "timing and pattern"
+   ]
+  },
+  {
+   "skill": "Supported claims",
+   "type": "mc",
+   "q": "An unsupported claim is most often:",
+   "options": [
+    "a claim with too much evidence",
+    "a fact",
+    "a claim with evidence that does not fit it",
+    "a question"
+   ]
+  }
+ ],
+ "checklist": [
+  "sort statements into fact, opinion and claim",
+  "decide if a claim is supported by evidence that fits it",
+  "test evidence: relevant, enough, reliable",
+  "tell a valid inference from a guess",
+  "follow a cause-and-effect chain and use signal words",
+  "explain why after is not because, and correlation is not causation",
+  "say what extra information would help decide a cause",
+  "name common reasoning traps"
+ ]
+}

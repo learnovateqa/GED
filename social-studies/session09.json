@@ -1,0 +1,1384 @@
+{
+ "n": 9,
+ "title": "Charts, Graphs & Data",
+ "minutes": 120,
+ "intro": "A chart is evidence. You learn the six-step Data Strategy, what tables, bar graphs, line graphs, pie charts and maps each show, and four data traps. You calculate the mean, median, mode and range, and you combine a chart with a passage, the way the GED does.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "What does the data show, and what does it not show?",
+   "sub": "Charts, Graphs & Data"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Read** any chart with the 6-step Data Strategy.",
+      "**Know** what each type of chart shows.",
+      "**Avoid** four data traps.",
+      "**Find** the mean, median, mode and range."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The reasoning phase",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Session",
+       "Question"
+      ],
+      "rows": [
+       [
+        "7 · Sources",
+        "Who made it? Why?"
+       ],
+       [
+        "8 · Claims and evidence",
+        "What does the evidence allow me to conclude?"
+       ],
+       [
+        "9 · Data",
+        "What does the data show, and not show?"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The Data Strategy",
+   "blocks": [
+    {
+     "steps": [
+      "**Read the title.**",
+      "**Identify the variables.**",
+      "**Check the scale** and units.",
+      "**Compare.**",
+      "**Interpret.**",
+      "**Conclude:** only what the data shows."
+     ]
+    },
+    {
+     "tip": "Steps 1–3 happen before you read the answer options."
+    }
+   ]
+  },
+  {
+   "h": "Check the scale",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Label",
+       "45 means"
+      ],
+      "rows": [
+       [
+        "in thousands",
+        "45,000"
+       ],
+       [
+        "in millions",
+        "45,000,000"
+       ],
+       [
+        "percent",
+        "45 out of every 100"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "If the axis starts at 40, not 0, a small change looks big."
+    }
+   ]
+  },
+  {
+   "h": "Five ways to show data",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Format",
+       "Main job"
+      ],
+      "rows": [
+       [
+        "Table",
+        "exact numbers"
+       ],
+       [
+        "Bar graph",
+        "compare categories"
+       ],
+       [
+        "Line graph",
+        "change over time"
+       ],
+       [
+        "Pie chart",
+        "parts of one whole (100%)"
+       ],
+       [
+        "Map",
+        "where things are"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "A line graph",
+   "blocks": [
+    {
+     "passage": "[line] Percent of Americans living in urban areas\n1880: 28.2\n1900: 39.6\n1920: 51.2\n1930: 56.1\nunit: %",
+     "title": "U.S. Census Bureau"
+    }
+   ]
+  },
+  {
+   "h": "Sentence frame",
+   "blocks": [
+    {
+     "p": "The graph shows that ____ rose / fell from ____ in ____ to ____ in ____."
+    },
+    {
+     "strong": "The urban share rose from 28.2% in 1880 to 56.1% in 1930.",
+     "label": "example"
+    }
+   ]
+  },
+  {
+   "h": "A pie chart",
+   "blocks": [
+    {
+     "passage": "[pie] Brookfield town budget, $20 million (practice data)\nSchools: 40\nPublic safety: 25\nRoads: 15\nParks: 10\nOther: 10",
+     "title": "Practice data"
+    }
+   ]
+  },
+  {
+   "h": "Trap 1: percent vs. number",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Change",
+       "Percent",
+       "People added"
+      ],
+      "rows": [
+       [
+        "Town A",
+        "2,000 → 3,000",
+        "+50%",
+        "+1,000"
+       ],
+       [
+        "Town B",
+        "100,000 → 110,000",
+        "+10%",
+        "+10,000"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Trap 2: together ≠ cause",
+   "blocks": [
+    {
+     "p": "Towns with more libraries also have higher voter turnout."
+    },
+    {
+     "remember": "A chart can show that things change together. It cannot prove one causes the other."
+    }
+   ]
+  },
+  {
+   "h": "Trap 3: predicting too far",
+   "blocks": [
+    {
+     "strong": "In 1940 the urban share will probably stay above 50%.",
+     "label": "reasonable"
+    },
+    {
+     "weak": "By 1980 every American will live in a city.",
+     "label": "too far"
+    }
+   ]
+  },
+  {
+   "h": "Trap 4: the scale",
+   "blocks": [
+    {
+     "p": "48% → 52% is a rise of only 4 points, even if the bar looks twice as tall."
+    }
+   ]
+  },
+  {
+   "h": "Mean, median, mode, range",
+   "blocks": [
+    {
+     "p": "Turnout in five towns: 40, 44, 46, 46, 89"
+    },
+    {
+     "table": {
+      "head": [
+       "Measure",
+       "How",
+       "Answer"
+      ],
+      "rows": [
+       [
+        "Mean",
+        "265 ÷ 5",
+        "53"
+       ],
+       [
+        "Median",
+        "the middle value",
+        "46"
+       ],
+       [
+        "Mode",
+        "most often",
+        "46"
+       ],
+       [
+        "Range",
+        "89 − 40",
+        "49"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Which is typical?",
+   "blocks": [
+    {
+     "p": "One very high town (89) pulls the **mean** up to 53. The **median** (46) shows a typical town better."
+    }
+   ]
+  },
+  {
+   "h": "Chart + passage",
+   "blocks": [
+    {
+     "p": "Choose the answer that **both** the passage and the chart support. Watch for: all, only, caused."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Title → variables → scale → compare → interpret → conclude. Say only what the data shows."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 10: Mixed GED Social Studies Practice Test I."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "A chart is evidence",
+   "blocks": [
+    {
+     "p": "Many Social Studies questions use a table, graph or map. Read a chart as carefully as a source: who made the data, what it measures, and what it does and does not show. The GED asks you to read and interpret data, to predict within a reasonable limit, to calculate the mean, median, mode and range, and to combine a chart with a passage."
+    },
+    {
+     "remember": "Key question: **What does the data show, and what does it not show?**"
+    }
+   ]
+  },
+  {
+   "h": "1 · The Data Strategy",
+   "blocks": [
+    {
+     "steps": [
+      "**Read the title.** What is the chart about?",
+      "**Identify the variables.** What two things are compared (for example, year and percent)? Read the axis labels and the key.",
+      "**Check the scale.** Percent? Thousands? Millions? Where does the axis start?",
+      "**Compare.** Higher or lower? How much did it change?",
+      "**Interpret.** What does the pattern mean in real life?",
+      "**Conclude.** What does the data allow me to say, and nothing more?"
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Label says",
+       "45 means"
+      ],
+      "rows": [
+       [
+        "in thousands",
+        "45,000"
+       ],
+       [
+        "in millions",
+        "45,000,000"
+       ],
+       [
+        "percent (%)",
+        "45 out of every 100"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Sentence frame: “The graph shows that ____ rose / fell from ____ in ____ to ____ in ____.”"
+    }
+   ]
+  },
+  {
+   "h": "2 · Five formats",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Format",
+       "Main job",
+       "Ask yourself"
+      ],
+      "rows": [
+       [
+        "Table",
+        "give exact numbers",
+        "Which row? Which column?"
+       ],
+       [
+        "Bar graph",
+        "compare categories",
+        "Which is bigger or smaller?"
+       ],
+       [
+        "Line graph",
+        "show change over time",
+        "Up, down or flat? Where does it turn?"
+       ],
+       [
+        "Pie chart",
+        "show parts of one whole",
+        "What share of 100%? (percent × total = amount)"
+       ],
+       [
+        "Map",
+        "show location",
+        "What does the key say?"
+       ]
+      ]
+     }
+    },
+    {
+     "passage": "| Census year | Urban population | Rural population |\n| 1910 | 42,064,001 | 50,164,495 |\n| 1920 | 54,253,282 | 51,768,255 |\n| 1930 | 69,160,599 | 54,042,025 |\n| 1940 | 74,705,338 | 57,459,231 |",
+     "title": "U.S. Census Bureau, 1910–1940"
+    },
+    {
+     "p": "**Worked example:** Which census first showed more people in urban areas than in rural areas? 1910: 42.1 million < 50.2 million. 1920: 54.3 million > 51.8 million. “First” means stop at the first row where urban is larger: **1920**."
+    }
+   ]
+  },
+  {
+   "h": "3 · Reading a line graph: the Great Depression",
+   "blocks": [
+    {
+     "passage": "[line] U.S. unemployment rate, 1929–1939 (%)\n1929: 3.2\n1931: 15.9\n1933: 24.9\n1935: 20.1\n1937: 14.3\n1938: 19\n1939: 17.2\nunit: %",
+     "title": "Historical Statistics of the United States (Lebergott estimates)"
+    },
+    {
+     "table": {
+      "head": [
+       "Answer choice",
+       "Verdict"
+      ],
+      "rows": [
+       [
+        "Unemployment rose every year, 1929–1939.",
+        "False: it falls after 1933."
+       ],
+       [
+        "Unemployment was highest in 1933.",
+        "Correct: 24.9% is the top point."
+       ],
+       [
+        "The New Deal caused unemployment to fall.",
+        "Not shown: a graph cannot prove a cause."
+       ],
+       [
+        "By 1939 unemployment was back to the 1929 level.",
+        "False: 17.2% is far above 3.2%."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "4 · Four data traps",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Trap",
+       "Example",
+       "Rule"
+      ],
+      "rows": [
+       [
+        "Percent is not a number of people",
+        "Town A: 2,000 → 3,000 (+50%, +1,000 people). Town B: 100,000 → 110,000 (+10%, +10,000 people).",
+        "Does the question ask for the rate (%) or the amount?"
+       ],
+       [
+        "Moving together is not cause",
+        "Towns with more libraries also have higher turnout.",
+        "Other factors (size, income, education) could explain both."
+       ],
+       [
+        "Predicting too far",
+        "Reasonable: the urban share stays above 50% in 1940. Too far: everyone lives in a city by 1980.",
+        "Predict a short step only. (In 1940 the census showed 56.5%.)"
+       ],
+       [
+        "The scale",
+        "48% → 52% can look like doubling if the axis starts at 46.",
+        "Read the numbers, not the bar height."
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Choosing an answer with **caused, led to, because of** when the chart only shows that two things changed at the same time."
+    }
+   ]
+  },
+  {
+   "h": "5 · Mean, median, mode, range",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Measure",
+       "How",
+       "Turnout in five towns: 40, 44, 46, 46, 89"
+      ],
+      "rows": [
+       [
+        "Mean",
+        "add all values, divide by how many",
+        "265 ÷ 5 = 53"
+       ],
+       [
+        "Median",
+        "put in order, take the middle (for an even count, average the two middle values)",
+        "46"
+       ],
+       [
+        "Mode",
+        "the value that appears most often",
+        "46"
+       ],
+       [
+        "Range",
+        "highest minus lowest",
+        "89 − 40 = 49"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "One very high value (89) pulls the **mean** up. The **median** often shows a typical value better. Use the on-screen calculator for the arithmetic."
+    }
+   ]
+  },
+  {
+   "h": "6 · Combining a chart and a passage",
+   "blocks": [
+    {
+     "p": "**Passage:** In the late 1800s and early 1900s, factories in cities offered new jobs. Many families moved from farms to cities, and millions of immigrants settled in urban areas. **Chart:** the urban share rose from 28.2% (1880) to 56.1% (1930)."
+    },
+    {
+     "table": {
+      "head": [
+       "Answer choice",
+       "Verdict"
+      ],
+      "rows": [
+       [
+        "All immigrants lived in cities by 1930.",
+        "Too big: “all” is not shown."
+       ],
+       [
+        "New factory jobs help explain why the urban share passed 50% by 1920.",
+        "Supported by both."
+       ],
+       [
+        "Farms had disappeared by 1930.",
+        "Not shown; rural population was still large."
+       ],
+       [
+        "Cities grew only because of immigrants.",
+        "“Only” is wrong; the passage also names families from farms."
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "variable",
+   "something that is measured or compared in a chart"
+  ],
+  [
+   "axis",
+   "the line along the side or bottom of a graph, with a scale"
+  ],
+  [
+   "scale",
+   "the numbers on an axis and the units they use"
+  ],
+  [
+   "key (legend)",
+   "the box that explains colors or symbols"
+  ],
+  [
+   "trend",
+   "the general direction of change over time"
+  ],
+  [
+   "table",
+   "data in rows and columns"
+  ],
+  [
+   "bar graph",
+   "a graph that compares amounts with bars"
+  ],
+  [
+   "line graph",
+   "a graph that shows change over time"
+  ],
+  [
+   "pie chart",
+   "a circle that shows parts of a whole"
+  ],
+  [
+   "mean",
+   "the average: add all values and divide by how many"
+  ],
+  [
+   "median",
+   "the middle value when values are in order"
+  ],
+  [
+   "mode",
+   "the value that appears most often"
+  ],
+  [
+   "range",
+   "the highest value minus the lowest"
+  ],
+  [
+   "percent change",
+   "(new − old) ÷ old × 100"
+  ],
+  [
+   "correlation",
+   "two variables changing together"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Data Strategy",
+   "type": "drag",
+   "q": "Put the six steps in order.",
+   "items": [
+    "Read title",
+    "Identify variables",
+    "Check scale",
+    "Compare",
+    "Interpret",
+    "Conclude"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "why": "The first three steps come before you look at the answers."
+  },
+  {
+   "level": "easy",
+   "skill": "Formats",
+   "type": "drag",
+   "q": "Which format fits each job?",
+   "items": [
+    "compare the populations of five cities",
+    "show how one value changes over many years",
+    "show how a budget is divided",
+    "show where people live in a country"
+   ],
+   "targets": [
+    "Bar graph",
+    "Line graph",
+    "Pie chart",
+    "Map"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Compare = bars. Over time = line. Parts of a whole = pie. Location = map."
+  },
+  {
+   "level": "easy",
+   "skill": "Scale",
+   "type": "fill",
+   "q": "The axis label says “in thousands”.",
+   "text": "A value of 45 means {0} people.",
+   "blanks": [
+    {
+     "accept": [
+      "45,000",
+      "45000"
+     ]
+    }
+   ],
+   "why": "45 × 1,000 = 45,000."
+  },
+  {
+   "level": "easy",
+   "skill": "Statistics",
+   "type": "drag",
+   "q": "Data: 10, 20, 20, 30, 70. Match each measure to its value.",
+   "items": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Range"
+   ],
+   "targets": [
+    "30",
+    "20 (the middle value)",
+    "20 (appears most often)",
+    "60"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Mean 150 ÷ 5 = 30. Median: the middle value is 20. Mode: 20 appears twice. Range: 70 − 10 = 60."
+  },
+  {
+   "level": "easy",
+   "skill": "Line graphs",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] Percent of Americans living in urban areas\n1880: 28.2\n1900: 39.6\n1920: 51.2\n1930: 56.1\nunit: %",
+   "q": "In which census did the urban share first pass 50%?",
+   "options": [
+    "1920",
+    "1880",
+    "1900",
+    "1930"
+   ],
+   "answer": 0,
+   "why": "51.2% in 1920 is the first value above 50%."
+  },
+  {
+   "level": "guided",
+   "skill": "Line graphs",
+   "type": "mc",
+   "again": true,
+   "q": "Which sentence describes the trend?",
+   "options": [
+    "The urban share rose from 28.2% in 1880 to 56.1% in 1930.",
+    "The urban share fell after 1900.",
+    "The urban share stayed the same.",
+    "Most Americans lived in cities in 1880."
+   ],
+   "answer": 0,
+   "why": "The line rises at every point."
+  },
+  {
+   "level": "guided",
+   "skill": "Tables",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Census year | Urban population | Rural population |\n| 1910 | 42,064,001 | 50,164,495 |\n| 1920 | 54,253,282 | 51,768,255 |\n| 1930 | 69,160,599 | 54,042,025 |\n| 1940 | 74,705,338 | 57,459,231 |",
+   "q": "Which census was the first to show more people in urban areas than in rural areas?",
+   "options": [
+    "1920",
+    "1910",
+    "1930",
+    "1940"
+   ],
+   "answer": 0,
+   "why": "In 1910 rural was larger. In 1920 urban (54.3 million) passed rural (51.8 million)."
+  },
+  {
+   "level": "guided",
+   "skill": "Tables",
+   "type": "mc",
+   "again": true,
+   "q": "Between 1920 and 1930, about how much did the urban population grow?",
+   "options": [
+    "about 2 million",
+    "about 50 million",
+    "it fell",
+    "about 15 million"
+   ],
+   "answer": 3,
+   "why": "69.2 million − 54.3 million ≈ 14.9 million."
+  },
+  {
+   "level": "guided",
+   "skill": "Pie charts",
+   "type": "fill",
+   "ptitle": "Chart",
+   "passage": "[pie] Brookfield town budget, $20 million (practice data)\nSchools: 40\nPublic safety: 25\nRoads: 15\nParks: 10\nOther: 10",
+   "q": "Use the pie chart.",
+   "text": "The town spends ${0} million on public safety and roads together.",
+   "blanks": [
+    {
+     "accept": [
+      "8"
+     ]
+    }
+   ],
+   "why": "25% + 15% = 40%. 40% of $20 million = $8 million."
+  },
+  {
+   "level": "guided",
+   "skill": "Pie charts",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement does the chart support?",
+   "options": [
+    "Parks get more than roads.",
+    "Public safety gets half the budget.",
+    "Schools get the largest share of the budget.",
+    "Roads get $15 million."
+   ],
+   "answer": 2,
+   "why": "Schools are 40%, the largest slice. Roads get 15% of $20 million = $3 million, not $15 million."
+  },
+  {
+   "level": "application",
+   "skill": "Traps",
+   "type": "mc",
+   "ptitle": "Practice data",
+   "passage": "| Town | 2010 | 2020 | Change |\n| Town A | 2,000 | 3,000 | +50% |\n| Town B | 100,000 | 110,000 | +10% |",
+   "q": "Which town added more people?",
+   "options": [
+    "Town B",
+    "Town A",
+    "They added the same number",
+    "Neither grew"
+   ],
+   "answer": 0,
+   "why": "Town B added 10,000; Town A added 1,000. Town A grew faster in percent, but Town B added more people."
+  },
+  {
+   "level": "application",
+   "skill": "Line graphs",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] U.S. unemployment rate (%)\n1929: 3.2\n1931: 15.9\n1933: 24.9\n1935: 20.1\n1937: 14.3\n1938: 19\n1939: 17.2\nunit: %",
+   "q": "Which statement does the graph support?",
+   "options": [
+    "Unemployment was highest in 1933.",
+    "Unemployment rose every year.",
+    "The New Deal caused unemployment to fall.",
+    "By 1939 unemployment was back to the 1929 level."
+   ],
+   "answer": 0,
+   "why": "24.9% in 1933 is the highest point. C claims a cause the graph cannot show."
+  },
+  {
+   "level": "application",
+   "skill": "Line graphs",
+   "type": "hotspot",
+   "again": true,
+   "ptitle": "Years on the graph",
+   "q": "Tap the year when unemployment rose again after falling.",
+   "sentences": [
+    "1933",
+    "1935",
+    "1937",
+    "1938"
+   ],
+   "answer": 3,
+   "why": "It fell to 14.3% in 1937, then rose to 19% in 1938."
+  },
+  {
+   "level": "application",
+   "skill": "Statistics",
+   "type": "mc",
+   "q": "Voter turnout in five towns: 40, 44, 46, 46, 89. Which value best shows a typical town?",
+   "options": [
+    "the mean, 53",
+    "the median, 46",
+    "the range, 49",
+    "the highest, 89"
+   ],
+   "answer": 1,
+   "why": "One very high value (89) pulls the mean up. The median is not affected by it."
+  },
+  {
+   "level": "application",
+   "skill": "Maps",
+   "type": "mc",
+   "ptitle": "Map",
+   "passage": "[map] Population density, Norland (practice data)\nkey: over 200 per km² | 50–200 | under 50\nNorth Hills: inland : 3\nLake District: inland : 2\nEast Coast: on the sea : 2\nCentral Plains: inland : 3\nCapital Region: inland : 1\nSouth Bay: on the sea : 1\nscale: 0 — 50 — 100 km",
+   "q": "Which region touches the sea AND has the highest density?",
+   "options": [
+    "South Bay",
+    "Capital Region",
+    "East Coast",
+    "North Hills"
+   ],
+   "answer": 0,
+   "why": "South Bay is on the sea and in the darkest shade. The Capital Region is dark too, but inland."
+  },
+  {
+   "level": "challenge",
+   "skill": "Correlation",
+   "type": "mc",
+   "q": "A chart shows that towns with more libraries have higher voter turnout. Which conclusion is best?",
+   "options": [
+    "The two are related, but the chart cannot show that libraries cause voting.",
+    "Libraries cause people to vote.",
+    "Voting causes libraries to be built.",
+    "There is no relationship."
+   ],
+   "answer": 0,
+   "why": "A chart shows correlation, not causation."
+  },
+  {
+   "level": "challenge",
+   "skill": "Prediction",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] Percent of Americans living in urban areas\n1910: 45.6\n1920: 51.2\n1930: 56.1\nunit: %",
+   "q": "Which prediction for 1940 is most reasonable?",
+   "options": [
+    "Every American will live in a city.",
+    "The urban share will fall to 20%.",
+    "Cities will disappear.",
+    "The urban share will probably stay above 50%."
+   ],
+   "answer": 3,
+   "why": "Predict a short step that follows the trend. (In fact, 1940: 56.5%.)"
+  },
+  {
+   "level": "challenge",
+   "skill": "Chart + passage",
+   "type": "mc",
+   "ptitle": "Passage",
+   "passage": "In the late 1800s and early 1900s, factories in cities offered new jobs. Many families moved from farms to cities, and millions of immigrants settled in urban areas.",
+   "q": "Which conclusion do both this passage and the urban-share graph support?",
+   "options": [
+    "New factory jobs help explain why the urban share passed 50% by 1920.",
+    "All immigrants lived in cities by 1930.",
+    "Farms had disappeared by 1930.",
+    "Cities grew only because of immigrants."
+   ],
+   "answer": 0,
+   "why": "B, C and D use words like all, disappeared and only that the sources do not support."
+  },
+  {
+   "level": "challenge",
+   "skill": "Scale",
+   "type": "mc",
+   "q": "A bar graph's axis starts at 46%. One bar is 48% and the other is 52%, and the second looks three times as tall. What is the real difference?",
+   "options": [
+    "4 percentage points",
+    "three times as large",
+    "52 points",
+    "100%"
+   ],
+   "answer": 0,
+   "why": "Read the numbers: 52 − 48 = 4. The cut axis makes it look bigger."
+  },
+  {
+   "level": "challenge",
+   "skill": "Statistics",
+   "type": "fill",
+   "q": "Data: 12, 15, 15, 18, 20, 22.",
+   "text": "The median is {0}.",
+   "blanks": [
+    {
+     "accept": [
+      "16.5"
+     ]
+    }
+   ],
+   "why": "Six values: average the two middle ones, (15 + 18) ÷ 2 = 16.5."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Data Strategy",
+   "type": "mc",
+   "q": "What is the first step in the Data Strategy?",
+   "options": [
+    "Choose an answer",
+    "Read the title",
+    "Calculate the mean",
+    "Draw a conclusion"
+   ]
+  },
+  {
+   "skill": "Formats",
+   "type": "mc",
+   "q": "Which graph is best for showing change over many years?",
+   "options": [
+    "line graph",
+    "pie chart",
+    "map",
+    "a single number"
+   ]
+  },
+  {
+   "skill": "Formats",
+   "type": "mc",
+   "q": "In a pie chart, all the slices add up to:",
+   "options": [
+    "50%",
+    "the largest slice",
+    "1,000",
+    "100%"
+   ]
+  },
+  {
+   "skill": "Bar graphs",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[bar] Population of five U.S. cities, 1880 (thousands)\nNew York: 1206\nPhiladelphia: 847\nBrooklyn: 566\nChicago: 503\nBoston: 363",
+   "q": "Which city had the largest population in 1880?",
+   "options": [
+    "Philadelphia",
+    "Chicago",
+    "New York",
+    "Boston"
+   ]
+  },
+  {
+   "skill": "Bar graphs",
+   "type": "mc",
+   "again": true,
+   "q": "Which two cities were closest in size?",
+   "options": [
+    "New York and Boston",
+    "Brooklyn and Chicago",
+    "Philadelphia and Boston",
+    "New York and Philadelphia"
+   ]
+  },
+  {
+   "skill": "Scale",
+   "type": "fill",
+   "again": true,
+   "q": "The chart is in thousands.",
+   "text": "Chicago had about {0} people in 1880.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Line graphs",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] U.S. unemployment rate (%)\n1929: 3.2\n1931: 15.9\n1933: 24.9\n1935: 20.1\n1937: 14.3\n1938: 19\n1939: 17.2\nunit: %",
+   "q": "What was the unemployment rate in 1929?",
+   "options": [
+    "3.2%",
+    "15.9%",
+    "24.9%",
+    "17.2%"
+   ]
+  },
+  {
+   "skill": "Line graphs",
+   "type": "fill",
+   "again": true,
+   "q": "Use the graph.",
+   "text": "From 1929 to 1933, unemployment rose by {0} percentage points.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Correlation",
+   "type": "mc",
+   "again": true,
+   "q": "Which statement goes beyond what the graph shows?",
+   "options": [
+    "New Deal programs caused the fall after 1933.",
+    "Unemployment fell between 1933 and 1937.",
+    "Unemployment rose in 1938.",
+    "The highest rate was in 1933."
+   ]
+  },
+  {
+   "skill": "Tables",
+   "type": "mc",
+   "ptitle": "Table",
+   "passage": "| Year | Urban | Rural |\n| 1910 | 42.1 million | 50.2 million |\n| 1920 | 54.3 million | 51.8 million |\n| 1930 | 69.2 million | 54.0 million |",
+   "q": "In 1910, which was larger?",
+   "options": [
+    "urban population",
+    "they were equal",
+    "the table does not say",
+    "rural population"
+   ]
+  },
+  {
+   "skill": "Tables",
+   "type": "mc",
+   "again": true,
+   "q": "What happened to the rural population from 1910 to 1930?",
+   "options": [
+    "It fell sharply.",
+    "It doubled.",
+    "It grew a little.",
+    "It disappeared."
+   ]
+  },
+  {
+   "skill": "Pie charts",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[pie] How a family spends its $3,000 monthly income\nHousing: 35\nFood: 20\nTransport: 15\nSavings: 10\nOther: 20",
+   "q": "How much does the family spend on housing?",
+   "options": [
+    "$350",
+    "$1,050",
+    "$35",
+    "$3,000"
+   ]
+  },
+  {
+   "skill": "Pie charts",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "The family saves ${0} each month.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Pie charts",
+   "type": "mc",
+   "again": true,
+   "q": "Which two categories together equal housing?",
+   "options": [
+    "Transport and Food",
+    "Savings and Transport",
+    "Food and Savings",
+    "Other and Savings"
+   ]
+  },
+  {
+   "skill": "Statistics",
+   "type": "mc",
+   "q": "Data: 5, 8, 8, 9, 15. What is the mean?",
+   "options": [
+    "9",
+    "8",
+    "10",
+    "45"
+   ]
+  },
+  {
+   "skill": "Statistics",
+   "type": "fill",
+   "q": "Data: 5, 8, 8, 9, 15.",
+   "text": "The range is {0}.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Statistics",
+   "type": "mc",
+   "q": "Data: 3, 7, 7, 7, 10, 12. What is the mode?",
+   "options": [
+    "7",
+    "10",
+    "3",
+    "12"
+   ]
+  },
+  {
+   "skill": "Statistics",
+   "type": "mc",
+   "q": "Incomes in a small town: most families earn about $40,000, but one family earns $2 million. Which measure best shows a typical income?",
+   "options": [
+    "the mean",
+    "the range",
+    "the highest value",
+    "the median"
+   ]
+  },
+  {
+   "skill": "Traps",
+   "type": "mc",
+   "ptitle": "Practice data",
+   "passage": "| Country | Population 2000 | Population 2020 |\n| Country P | 5 million | 7.5 million |\n| Country Q | 100 million | 115 million |",
+   "q": "Which country grew faster in percent?",
+   "options": [
+    "Country P (+50%)",
+    "Country Q (+15%)",
+    "They grew at the same rate",
+    "Neither grew"
+   ]
+  },
+  {
+   "skill": "Traps",
+   "type": "mc",
+   "again": true,
+   "q": "Which country added more people?",
+   "options": [
+    "Country Q (+15 million)",
+    "Country P (+2.5 million)",
+    "They added the same",
+    "Neither"
+   ]
+  },
+  {
+   "skill": "Scale",
+   "type": "mc",
+   "q": "A graph's axis starts at 90 instead of 0. What should you do?",
+   "options": [
+    "Ignore the numbers and compare bar heights.",
+    "Assume the data is false.",
+    "Read the actual numbers, because small differences will look large.",
+    "Add 90 to every value."
+   ]
+  },
+  {
+   "skill": "Prediction",
+   "type": "mc",
+   "ptitle": "Chart",
+   "passage": "[line] Households with internet access in Country R (%)\n2000: 20\n2005: 38\n2010: 55\n2015: 70\nunit: %",
+   "q": "Which prediction for 2020 is most reasonable?",
+   "options": [
+    "It will be exactly 100%.",
+    "It will probably be higher than 70%.",
+    "It will fall to 20%.",
+    "Internet will no longer exist."
+   ]
+  },
+  {
+   "skill": "Prediction",
+   "type": "mc",
+   "again": true,
+   "q": "Between which two years did access rise the most?",
+   "options": [
+    "2000 and 2005",
+    "2010 and 2015",
+    "2005 and 2010",
+    "They rose the same"
+   ]
+  },
+  {
+   "skill": "Correlation",
+   "type": "mc",
+   "q": "A chart shows that cities with more parks have lower crime. Which conclusion is best supported?",
+   "options": [
+    "Parks stop all crime.",
+    "Crime destroys parks.",
+    "There is no link.",
+    "Parks and lower crime are linked, but other factors could explain both."
+   ]
+  },
+  {
+   "skill": "Maps",
+   "type": "mc",
+   "ptitle": "Map",
+   "passage": "[map] Share of land used for farming, Region V\nkey: over 60% | 30–60% | under 30%\nRiver Valley: flat, rivers : 1\nHigh Ridge: mountains : 3\nWest Plain: grassland : 2\nCoast: cities : 3\nscale: 0 — 25 — 50 miles",
+   "q": "Which area uses the most land for farming?",
+   "options": [
+    "High Ridge",
+    "Coast",
+    "River Valley",
+    "West Plain"
+   ]
+  },
+  {
+   "skill": "Maps",
+   "type": "mc",
+   "again": true,
+   "q": "Which explanation does the map best support?",
+   "options": [
+    "Mountains are best for farming.",
+    "Flat land with rivers is good for farming.",
+    "Cities need the most farmland.",
+    "Farming is not shown."
+   ]
+  },
+  {
+   "skill": "Chart + passage",
+   "type": "mc",
+   "ptitle": "Passage and chart",
+   "passage": "After a city added bike lanes in 2018, the city's transport office reported more cycling.\n\n[bar] Bike trips per day (thousands)\n2016: 12\n2017: 13\n2018: 18\n2019: 22",
+   "q": "Which conclusion do the passage and chart best support?",
+   "options": [
+    "Bike trips rose after the lanes were added in 2018.",
+    "Bike lanes caused all the new trips.",
+    "Everyone in the city now cycles.",
+    "Bike trips fell after 2018."
+   ]
+  },
+  {
+   "skill": "Chart + passage",
+   "type": "fill",
+   "again": true,
+   "q": "Use the chart.",
+   "text": "From 2017 to 2019, daily bike trips rose by {0} thousand.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Percent change",
+   "type": "fill",
+   "q": "Calculate the percent change.",
+   "text": "A town grew from 40,000 to 50,000 people. That is a {0}% increase.",
+   "blanks": [
+    {}
+   ]
+  },
+  {
+   "skill": "Data Strategy",
+   "type": "mc",
+   "q": "Which step asks, “What does the data allow me to say, and nothing more?”",
+   "options": [
+    "Read the title",
+    "Check the scale",
+    "Identify variables",
+    "Conclude"
+   ]
+  },
+  {
+   "skill": "Variables",
+   "type": "mc",
+   "ptitle": "Chart title",
+   "passage": "“Average weekly wages of factory workers, 1900–1920”",
+   "q": "What are the two variables?",
+   "options": [
+    "factories and cities",
+    "workers and weekends",
+    "year and average weekly wage",
+    "1900 and 1920 only"
+   ]
+  },
+  {
+   "skill": "Formats",
+   "type": "drag",
+   "q": "Match the format to the question it answers best.",
+   "items": [
+    "Exactly how many people lived in Ohio in 1920?",
+    "How did wages change from 1900 to 1920?",
+    "What share of the budget goes to schools?"
+   ],
+   "targets": [
+    "Table",
+    "Line graph",
+    "Pie chart"
+   ]
+  },
+  {
+   "skill": "Traps",
+   "type": "mc",
+   "q": "Which answer word should make you check whether a chart really supports it?",
+   "options": [
+    "rose",
+    "caused",
+    "between",
+    "in"
+   ]
+  },
+  {
+   "skill": "Statistics",
+   "type": "mc",
+   "q": "Data: 2, 4, 6, 8. What is the median?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "20"
+   ]
+  },
+  {
+   "skill": "Bar graphs",
+   "type": "hotspot",
+   "ptitle": "Cities on the 1880 bar graph",
+   "q": "Tap the city with the smallest population on the 1880 graph.",
+   "sentences": [
+    "New York",
+    "Philadelphia",
+    "Brooklyn",
+    "Chicago",
+    "Boston"
+   ]
+  }
+ ],
+ "checklist": [
+  "use the six-step Data Strategy",
+  "check the scale and units before comparing",
+  "say what tables, bar graphs, line graphs, pie charts and maps each show",
+  "tell a percent change from a change in number",
+  "avoid claiming cause from a chart",
+  "make a reasonable short prediction from a trend",
+  "find the mean, median, mode and range",
+  "choose a conclusion that both a chart and a passage support"
+ ]
+}
