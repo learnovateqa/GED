@@ -24,47 +24,105 @@
    ]
   },
   {
-   "h": "Remember the four steps",
+   "h": "Warm-up: what is the message?",
    "blocks": [
     {
-     "flow": [
-      "Read the question",
-      "Read the passage",
-      "Find the evidence",
-      "Answer"
+     "passage": "Dear Sam, I left the key under the flowerpot. Please don't forget to feed Buster at 5:00 p.m. He gets very loud when he's hungry! See you tonight. — Maria",
+     "title": "Everyday note"
+    },
+    {
+     "steps": [
+      "What exact instructions did Maria leave?",
+      "Who or what is Buster? Which clues tell you?",
+      "Why did Maria write a note instead of calling?"
      ]
     },
     {
-     "p": "Use them for every question today."
+     "tip": "You already read between the lines every day. Today we use that skill on the GED."
     }
    ]
   },
   {
-   "h": "Main idea and details",
+   "h": "The umbrella and the raindrops",
    "blocks": [
     {
      "table": {
       "head": [
        "",
-       "What it is",
-       "Ask yourself"
+       "What it is"
       ],
       "rows": [
        [
-        "**Main idea**",
-        "the most important point",
-        "What is the whole text about?"
+        "☂️ **Main idea**",
+        "the big point. Like an umbrella, it covers every sentence."
        ],
        [
-        "**Detail**",
-        "a fact or example that supports it",
-        "How does the author show it?"
+        "💧 **Details**",
+        "small facts, examples and reasons that fit under the umbrella"
        ]
       ]
      }
     },
     {
-     "tip": "The main idea is often in the first or last sentence, but not always."
+     "tip": "Ask: what is this whole passage **mostly** about?"
+    }
+   ]
+  },
+  {
+   "h": "Topic or main idea?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Topic",
+       "Main idea"
+      ],
+      "rows": [
+       [
+        "1 or 2 words",
+        "a full sentence"
+       ],
+       [
+        "Healthcare",
+        "Preventive healthcare reduces emergency room visits and medical costs."
+       ],
+       [
+        "Dogs",
+        "Dogs make good therapy animals."
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Choosing the topic, or one detail, when the question asks for the main idea."
+    }
+   ]
+  },
+  {
+   "h": "Find the main idea fast",
+   "blocks": [
+    {
+     "steps": [
+      "Read the **first and last sentences**. Authors often put the main idea there.",
+      "Ask: what is the **one most important point** the author wants me to remember?",
+      "Check: does it cover the **whole** passage, or only one paragraph? If only one paragraph, it is a detail."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Details hold up the main idea",
+   "blocks": [
+    {
+     "p": "Think of the main idea as a **table top**. The details are the **legs**. Without legs, the table falls."
+    },
+    {
+     "list": [
+      "facts and numbers",
+      "examples",
+      "reasons",
+      "expert quotes"
+     ]
     }
    ]
   },
@@ -112,17 +170,17 @@
    "h": "Inference: read the clues",
    "blocks": [
     {
-     "p": "An **inference** is an idea the text does not say directly. You put the clues together."
-    },
-    {
      "flow": [
-      "Clue",
-      "+ Clue",
+      "Clues in the text",
+      "+ What you know",
       "= Inference"
      ]
     },
     {
-     "remember": "An inference must be supported by the text. It is not a guess."
+     "p": "Maria walks in wet, with an open umbrella. What can you infer? It is raining. The text did not say it, but the clues prove it."
+    },
+    {
+     "remember": "An inference must be supported by the text. If it needs a wild guess, it is wrong."
     }
    ]
   },
@@ -143,41 +201,36 @@
    ]
   },
   {
-   "h": "Author's purpose",
+   "h": "Author's purpose: P.I.E.",
    "blocks": [
     {
      "table": {
       "head": [
-       "Purpose",
+       "",
        "The author wants to…",
-       "Example"
+       "Clues"
       ],
       "rows": [
        [
-        "**Inform**",
-        "give facts",
-        "a news report"
+        "**P**ersuade",
+        "make you agree or act",
+        "should, must, best, urgent"
        ],
        [
-        "**Explain**",
-        "show how or why",
-        "instructions"
+        "**I**nform",
+        "give facts or explain",
+        "numbers, dates, steps"
        ],
        [
-        "**Persuade**",
-        "change your mind",
-        "a letter to the editor"
-       ],
-       [
-        "**Entertain**",
+        "**E**ntertain",
         "tell a story",
-        "a short story"
+        "characters, feelings, dialogue"
        ]
       ]
      }
     },
     {
-     "tip": "Read the first word of each answer choice."
+     "tip": "A neutral tone often means inform. Strong feelings often mean persuade."
     }
    ]
   },
@@ -203,18 +256,36 @@
    ]
   },
   {
-   "h": "Words in context",
+   "h": "Four kinds of context clues",
    "blocks": [
     {
-     "p": "You meet a new word. Do not stop. Look around it."
+     "table": {
+      "head": [
+       "Clue",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Definition",
+        "A **budget**, a plan for spending money, helps families save."
+       ],
+       [
+        "Synonym",
+        "The worker was **sluggish**, or slow, after the night shift."
+       ],
+       [
+        "Antonym",
+        "Ali is **frugal**, but his brother spends a lot."
+       ],
+       [
+        "Example",
+        "**Perishable** goods, such as milk and meat, must stay cold."
+       ]
+      ]
+     }
     },
     {
-     "list": [
-      "**Definition:** the sentence explains it.",
-      "**Example:** the sentence gives examples.",
-      "**Opposite:** a word like *but* shows the opposite.",
-      "**Test it:** put your meaning in the sentence. Does it make sense?"
-     ]
+     "tip": "Cover the word. Read the sentence. Put in your own simple word."
     }
    ]
   },
@@ -282,6 +353,25 @@
    ]
   },
   {
+   "h": "The 4-step GED reading method",
+   "blocks": [
+    {
+     "flow": [
+      "Read the question",
+      "Skim and read",
+      "Predict your answer",
+      "Eliminate the traps"
+     ]
+    },
+    {
+     "p": "Eliminate the four traps: answers that are **too broad**, **too narrow**, the **opposite** of the text, or **not in the text**."
+    },
+    {
+     "tip": "Pace: about 1.5 minutes per question. Read the question first. It saves time."
+    }
+   ]
+  },
+  {
    "h": "Cite the evidence",
    "blocks": [
     {
@@ -323,6 +413,34 @@
   {
    "h": "Main idea and supporting details",
    "blocks": [
+    {
+     "p": "Think of an **umbrella**: the main idea covers every sentence. The details are the **raindrops** under it: facts, examples and reasons."
+    },
+    {
+     "table": {
+      "head": [
+       "Topic",
+       "Main idea"
+      ],
+      "rows": [
+       [
+        "the general subject, 1 or 2 words",
+        "the author's point about the topic, a full sentence"
+       ],
+       [
+        "Healthcare",
+        "Preventive healthcare reduces emergency room visits and medical costs."
+       ]
+      ]
+     }
+    },
+    {
+     "steps": [
+      "Read the first and last sentences. Authors often put the main idea there.",
+      "Ask: what is the one most important point the author wants me to remember?",
+      "Check that it covers the whole passage, not only one paragraph."
+     ]
+    },
     {
      "p": "The **main idea** is the most important point of a text. **Supporting details** are the facts, examples and reasons that show the main idea is true."
     },
@@ -405,6 +523,9 @@
    "blocks": [
     {
      "p": "The **purpose** is why the author wrote the text. The **point of view** is what the author thinks about the topic."
+    },
+    {
+     "tip": "Remember **P.I.E.**: Persuade (should, must, best), Inform (numbers, dates, steps), Entertain (characters, feelings)."
     },
     {
      "table": {
@@ -496,12 +617,35 @@
      "p": "You will meet words you do not know. Look at the words around them for clues."
     },
     {
-     "list": [
-      "**Definition clue:** the sentence explains the word.",
-      "**Example clue:** examples show the meaning.",
-      "**Opposite clue:** words like *but* or *unlike* show the opposite meaning.",
-      "**Cause clue:** words like *so* or *because* link the word to a result."
-     ]
+     "table": {
+      "head": [
+       "Kind of clue",
+       "How it helps",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Definition",
+        "the sentence explains the word",
+        "A **budget**, a plan for spending money, helps families save."
+       ],
+       [
+        "Synonym",
+        "a word with the same meaning is near",
+        "The worker was **sluggish**, or slow, after the night shift."
+       ],
+       [
+        "Antonym",
+        "but, however or unlike shows the opposite",
+        "Ali is **frugal**, but his brother spends a lot."
+       ],
+       [
+        "Example",
+        "examples show the meaning",
+        "**Perishable** goods, such as milk and meat, must stay cold."
+       ]
+      ]
+     }
     },
     {
      "passage": "The old bridge was fragile, so the city closed it before it could break.",
@@ -584,6 +728,30 @@
    ]
   },
   {
+   "h": "The 4-step GED reading method",
+   "blocks": [
+    {
+     "flow": [
+      "Read the question",
+      "Skim and read",
+      "Predict your answer",
+      "Eliminate the traps"
+     ]
+    },
+    {
+     "steps": [
+      "**Read the question first.** Find the key words.",
+      "**Skim, then read actively.** Notice the main idea, paragraph topics and signal words.",
+      "**Predict your answer** from the passage before you look at A–D.",
+      "**Eliminate the traps:** too broad, too narrow, opposite, or not in the text."
+     ]
+    },
+    {
+     "tip": "Pace yourself: about 1.5 minutes per question. Do not stay too long on one question."
+    }
+   ]
+  },
+  {
    "h": "Citing evidence",
    "blocks": [
     {
@@ -661,6 +829,26 @@
   [
    "cite",
    "to point to the exact words in a text that prove your answer"
+  ],
+  [
+   "topic",
+   "the general subject of a text, in one or two words"
+  ],
+  [
+   "context clue",
+   "words near a new word that help you understand it"
+  ],
+  [
+   "synonym",
+   "a word with the same or a similar meaning"
+  ],
+  [
+   "antonym",
+   "a word with the opposite meaning"
+  ],
+  [
+   "trap",
+   "a wrong answer that looks right: too broad, too narrow, opposite or not in the text"
   ]
  ],
  "workbook": [
@@ -1486,12 +1674,14 @@
  ],
  "checklist": [
   "find the main idea of a passage",
+  "tell a topic from a main idea",
   "tell the difference between the main idea and a detail",
   "write a one-sentence summary with no opinion",
   "make an inference and point to the clues",
   "name the author's purpose: inform, explain, persuade or entertain",
   "describe the tone and the author's point of view",
   "work out a new word from the words around it",
-  "state the theme of a story as a full sentence"
+  "state the theme of a story as a full sentence",
+  "use the 4 steps and eliminate the traps"
  ]
 }

@@ -154,22 +154,22 @@
    "h": "The four-step method",
    "blocks": [
     {
-     "p": "Use these four steps for every reading question."
+     "p": "Use these four steps for every reading question. They are Ms. Maria's GED reading method."
     },
     {
      "flow": [
       "Read the question",
-      "Read the passage",
-      "Find the evidence",
-      "Answer"
+      "Skim and read",
+      "Predict your answer",
+      "Eliminate the traps"
      ]
     },
     {
      "steps": [
-      "**Read the question first.** Now you know what to look for.",
-      "**Read the passage.** Read all of it. Do not skip the last lines.",
-      "**Find the evidence.** Find the words in the passage that prove the answer.",
-      "**Answer.** Choose the answer that matches the evidence."
+      "**Read the question first.** Find the key words. Now you know what to look for.",
+      "**Skim, then read actively.** Read the passage. Notice the main idea, the topic of each paragraph and the signal words (however, because, as a result).",
+      "**Predict your answer.** Before you look at A, B, C and D, say your own answer from the evidence in the passage.",
+      "**Eliminate the traps.** Remove answers that are too broad, too narrow, the opposite of the text, or not in the text. Choose the answer that matches your prediction."
      ]
     },
     {
@@ -181,14 +181,14 @@
     },
     {
      "weak": "Because people like books.",
-     "note": "The passage does not say this. It is a guess from real life."
+     "note": "A trap: it is not in the text. It is a guess from real life."
     },
     {
      "strong": "Because the library now stays open later, so workers can visit.",
-     "note": "This uses two facts from the passage: workers could not visit before 5 p.m., and the library now closes at 9 p.m."
+     "note": "This matches the evidence: workers could not visit before 5 p.m., and the library now closes at 9 p.m."
     },
     {
-     "remember": "The answer is in the passage. Point to the line that proves it."
+     "remember": "Predict first, then eliminate. The answer is in the passage."
     },
     {
      "mistake": "Choosing an answer because it is true in real life. It must be true **in the passage**."
@@ -720,10 +720,10 @@
    "type": "drag",
    "q": "Put the four steps for a reading question in the correct order.",
    "items": [
-    "Find the evidence",
+    "Predict your answer",
     "Read the question",
-    "Answer",
-    "Read the passage"
+    "Eliminate the traps",
+    "Skim and read"
    ],
    "targets": [
     "Step 1",
@@ -800,9 +800,9 @@
    "q": "In the four-step method, what is step 3?",
    "options": [
     "Read the question",
-    "Read the passage",
-    "Find the evidence",
-    "Answer"
+    "Skim and read",
+    "Predict your answer",
+    "Eliminate the traps"
    ],
    "skill": "Test format"
   },
@@ -1138,7 +1138,7 @@
   "name the question types on the RLA test",
   "say what score I need to pass",
   "explain what the extended response asks me to do",
-  "use the four steps: question, passage, evidence, answer",
+  "use the four steps: read the question, skim and read, predict, eliminate the traps",
   "point to the words in a passage that prove my answer",
   "name my strong skills and the skills I need to practise"
  ],
@@ -1418,13 +1418,18 @@
     {
      "flow": [
       "Read the question",
-      "Read the passage",
-      "Find the evidence",
-      "Answer"
+      "Skim and read",
+      "Predict your answer",
+      "Eliminate the traps"
      ]
     },
     {
-     "p": "Use these four steps for **every** reading question."
+     "steps": [
+      "**Read the question first.** Now you know what to look for.",
+      "**Skim, then read actively.** Notice the main idea and the signal words.",
+      "**Predict your answer** from the evidence, before you look at A–D.",
+      "**Eliminate the traps:** too broad, too narrow, opposite, not in the text."
+     ]
     }
    ]
   },
