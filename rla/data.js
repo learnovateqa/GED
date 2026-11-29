@@ -2,7 +2,7 @@
    Based on Ms. Maria's student syllabus, with corrections and additions (see README: "Syllabus changes").
    A session opens on the site when its number is in "ready" and its sessionNN.json file exists. */
 window.COURSE = {
-  ready: [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  ready: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   tagline: "Twelve sessions. One step at a time.",
   facts: [
     ["Test length", "150 minutes", "3 sections · 10-minute break"],
@@ -57,7 +57,7 @@ window.COURSE = {
       topics: ["A full 45-minute Extended Response under test conditions", "A time plan: read and plan, write, check", "Reading both passages", "Planning the essay", "Selecting evidence", "Drafting the response", "Reviewing and revising", "Scoring your essay with the rubric", "Post-essay performance analysis: what to improve for a higher score"] },
     { n: 11, title: "RLA Master Review & Mixed Practice", sub: "Everything together.",
       topics: ["Reading comprehension", "Main idea and inferences", "Vocabulary in context", "Author's purpose", "Arguments, claims and evidence", "Logical reasoning", "Grammar and conventions", "Practice with every question type", "Timed mixed GED questions"] },
-    { n: 12, title: "RLA Mock Test & Error Analysis", sub: "Timed test and your readiness plan.",
+    { n: 12, mock: true, title: "RLA Mock Test & Error Analysis", sub: "Timed test and your readiness plan.",
       topics: ["A timed RLA practice test in sections, with a visible clock and a break", "What I got wrong", "Why I got it wrong", "What skill I need to improve", "What strategy to use next time", "What I need to practise before the official GED® test", "A personal readiness and improvement plan"] }
   ],
   cando: [

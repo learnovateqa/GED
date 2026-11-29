@@ -153,5 +153,67 @@
     ]
    }
   ]
+ },
+ {
+  "id": 6,
+  "topic": "Artificial turf in public parks",
+  "prompt": "The two articles present different positions on whether the city should replace the grass in public parks with artificial turf. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Brandt",
+    "title": "Turf Is the Smart Choice",
+    "author": "by Colin Brandt",
+    "paras": [
+     "Walk through any city park in August and you will see the same thing: brown patches, bare dust where children should be playing, and sprinklers running in the middle of the afternoon. Everybody knows that real grass and a hot summer do not mix. It is time to stop pretending otherwise and install artificial turf.",
+     "Turf is green all year. It does not need mowing, it does not need fertiliser, and it never turns into mud after the first rain of the season. My own children play football twice a week, and the club pitch with turf is the only one they never complain about.",
+     "There is one number that settles the question. The parks department's own water report shows that the city's twelve largest parks used 410 million litres of water last year, most of it on grass. Turf needs almost none. In a country where every litre of fresh water is expensive to produce, that saving should matter to every taxpayer.",
+     "Critics say turf gets hot. Of course it gets warm in the sun; so does everything else. Children have played on hot surfaces for generations and they will be fine. People who complain about this have probably never stood on a dusty, half-dead lawn at four in the afternoon.",
+     "If the council acts now, our parks will look better than they have in years. I am confident that within a decade, every city in the region will have followed our example, and nobody will miss the old grass at all."
+    ]
+   },
+   {
+    "tab": "Article 2 — Nasser",
+    "title": "Keep the Grass, Fix the Watering",
+    "author": "by Dr. Farida Nasser",
+    "paras": [
+     "The case for artificial turf rests on one strong point: grass uses a great deal of water. That point is real, and it deserves a real answer. But the answer is to water grass better, not to cover our parks in plastic.",
+     "Surface temperature is the first problem. In a study published by the university's environmental engineering department last year, researchers measured surfaces in three city parks at 3 p.m. in July. Natural grass averaged 41°C. Artificial turf next to it averaged 68°C, hot enough to burn skin within seconds. The same study found that turf stayed above 50°C until after 7 p.m.",
+     "The water problem can be solved in other ways. When the parks department switched four parks to night-time drip irrigation in a 2023 trial, water use in those parks fell by 38 percent in one year, and the grass stayed green, according to the department's trial summary. Applied to all twelve large parks, a similar saving would remove most of the difference between grass and turf.",
+     "Turf is also not as cheap as it looks. The supplier quotes in the council's own planning documents show that turf must be replaced every eight to ten years, at a cost of about 1.1 million riyals for a park of average size. The old turf cannot be recycled in our region and goes to landfill.",
+     "I accept that grass will never be as tidy as turf, and that some sports pitches may need it. Even so, the evidence shows that for the parks where families walk, sit and play, the better choice is grass that is watered intelligently."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "topic": "A congestion charge for the city centre",
+  "prompt": "The two articles present different positions on whether the city should charge drivers a daily fee to enter the city centre on weekdays. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Okonjo",
+    "title": "A Small Charge for a Faster City",
+    "author": "by Adaeze Okonjo",
+    "paras": [
+     "Every weekday, the roads into the city centre carry more cars than they were built for. The question is not whether we want less traffic. It is whether we are willing to try the one measure that has reduced it wherever it has been tested properly.",
+     "We do not have to guess, because the city has already run a trial. For three months last spring, drivers paid 15 riyals to enter the central zone between 7 a.m. and 7 p.m. According to the transport authority's published trial report, car journeys into the zone fell by 22 percent, and average bus journey times through the centre fell by nine minutes.",
+     "The money did not disappear. The same report shows that the charge raised 18 million riyals in three months, and the council has proposed placing all of it in a fund for buses and safer crossings. A charge that pays for better public transport gives drivers a real alternative to the car.",
+     "The air improved as well. Monitoring stations in the zone recorded nitrogen dioxide levels 14 percent lower during the trial than in the same months of the previous year, while stations outside the zone showed no change.",
+     "The charge will cost some drivers money, and people on low incomes who must drive deserve protection. The council's proposal already includes a discount for registered carers and night-shift workers. With that in place, the evidence points one way: the charge works."
+    ]
+   },
+   {
+    "tab": "Article 2 — Haldane",
+    "title": "Don't Tax the Drive to Work",
+    "author": "by Robert Haldane",
+    "paras": [
+     "I have driven into the city centre for work for twenty years. I do not do it for fun. I do it because the bus from my area takes over an hour and stops running before my shift ends. A daily charge would punish people like me for something we cannot avoid.",
+     "Supporters say the trial was a success, but three months proves nothing. Everyone knows that people change their habits for a short time and then go back. Give it a year and the roads will be just as full, only now drivers will be poorer.",
+     "The shops in the centre will suffer most. I spoke to several shop owners on my street, and every one of them told me that customers stopped coming during the trial. Business owners are the backbone of this city, and they cannot afford to lose customers.",
+     "It is true that the charge raised money. But the council has a long history of promising to spend money on buses and then spending it on something else. I see no reason to believe this time will be different.",
+     "This charge is a disaster waiting to happen. Before the council adds another cost to working families, it should fix the buses first. My prediction is that within two years the charge will be scrapped, and the council will have wasted everyone's time and money."
+    ]
+   }
+  ]
  }
 ]

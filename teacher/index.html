@@ -225,7 +225,7 @@ body.signin .tlog{margin-top:3vh;margin-bottom:3vh}
       $("#tList").innerHTML = C.sessions.map(s => {
         const ok = ready.includes(s.n), base = `../${tSubj}/#/session/${s.n}`;
         return `<div class="card tsess ${ok ? "" : "off"}"><div><b>Session ${s.n} · ${esc(s.title)}</b><br><span class="small muted">${esc(s.sub || "")}</span></div>
-          ${ok ? `<div class="row"><a class="btn sm primary" href="${base}/present">🖥️ Present slides</a><a class="btn sm" href="${base}/reviewer">📖 Reviewer</a><a class="btn sm" href="${base}/workbook">✏️ Workbook + answers</a><a class="btn sm" href="${base}/quiz">📝 Quiz + answers</a>${s.essay ? `<a class="btn sm" href="${base}/essay">✍️ Essay</a>` : ""}</div>` : `<span class="small muted">Not built yet</span>`}</div>`;
+          ${ok ? `<div class="row"><a class="btn sm primary" href="${base}/present">🖥️ Present slides</a><a class="btn sm" href="${base}/reviewer">📖 Reviewer</a><a class="btn sm" href="${base}/workbook">✏️ Workbook + answers</a>${s.mock ? `<a class="btn sm" href="${base}/mock">📋 Practice test + answers</a>` : `<a class="btn sm" href="${base}/quiz">📝 Quiz + answers</a>`}${s.essay ? `<a class="btn sm" href="${base}/essay">✍️ Essay</a>` : ""}</div>` : `<span class="small muted">Not built yet</span>`}</div>`;
       }).join("");
     } catch (e) { $("#tList").innerHTML = `<p class="err">The sessions did not load. Check your internet.</p>`; }
   }
@@ -243,7 +243,7 @@ body.signin .tlog{margin-top:3vh;margin-bottom:3vh}
   /* ---------- essays: read each response and mark the three traits (0, 1 or 2). The student sees the marks on the essay page. ---------- */
   let eShow = "todo";
   const TR = ["Evidence", "Organization", "English"];
-  const MODE = { plan: "Plan (4 boxes)", paragraph: "One paragraph", full: "Full essay", timed: "Timed 45 minutes" };
+  const MODE = { plan: "Plan (4 boxes)", paragraph: "One paragraph", full: "Full essay", timed: "Timed 45 minutes", mock: "Practice test essay" };
   function essays(tabs) {
     const all = (D.essays || []).slice().sort((a, b) => String(b.at).localeCompare(String(a.at))), list = all.filter(e => eShow === "all" || !e.marked);
     const nm = c => { const s = D.students.find(x => x.code === c); return s ? s.name : c; };

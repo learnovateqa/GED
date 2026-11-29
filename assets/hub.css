@@ -276,3 +276,12 @@ main.gatev .glog{margin-top:3vh;margin-bottom:3vh}
 .rubric summary{font-weight:600;cursor:pointer;min-height:40px;display:flex;align-items:center}
 @media (max-width:860px){.esgrid{grid-template-columns:1fr}.arts{position:static;max-height:60vh}}
 #esPick{width:100%;min-height:46px;border:1.5px solid var(--line2);border-radius:12px;padding:8px 12px;font:inherit;background:#fff;color:inherit}
+/* ---------- Practice test ---------- */
+.mkmap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+.mk{border:1.5px solid var(--line2);border-radius:14px;padding:10px 12px;background:#fff;display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.mk.break{background:var(--gold,#FFF4D6)}.mk.essay{background:var(--blue,#E3F0FB)}
+.mk span{color:var(--muted,#5b6470);font-size:.84rem}
+.mksec{margin:22px 0 6px}
+.selfr{border:1.5px solid var(--line2);border-radius:12px;padding:6px 12px;margin:0 0 8px;background:#fff}
+.selfr legend{font-weight:600;font-size:.9rem;padding:0 4px}
+.selfr label{display:inline-flex;align-items:center;gap:4px;min-height:40px;margin-inline-end:16px;cursor:pointer}

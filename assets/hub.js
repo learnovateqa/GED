@@ -29,7 +29,7 @@
   const K = k => CFG.ID + ":" + who() + ":" + k;
   let state = store.get(K("state"), { s: {} });
   const ss = n => (state.s[n] = state.s[n] || {});
-  const partsDone = n => { const x = state.s[n] || {}; return { slides: !!x.sl, reviewer: !!x.rev, workbook: !!x.wb, quiz: !!(x.quiz && x.quiz.length), essay: !!(x.essays && x.essays.length), extra: !!(x.xwb && Object.keys(x.xwb).length), checklist: !!x.badge }; };
+  const partsDone = n => { const x = state.s[n] || {}; return { slides: !!x.sl, reviewer: !!x.rev, workbook: !!x.wb, quiz: !!(x.quiz && x.quiz.length), essay: !!(x.essays && x.essays.length), mock: !!(x.mocks && x.mocks.length), extra: !!(x.xwb && Object.keys(x.xwb).length), checklist: !!x.badge }; };
   const doneCount = () => Object.keys(state.s).filter(n => state.s[n].badge).length;
 
   /* Everything a student does is sent to Ms. Maria's grade book without a button.
@@ -104,7 +104,7 @@
     const out = { s: {} };
     new Set([...Object.keys(a.s), ...Object.keys(b.s)]).forEach(n => {
       const x = a.s[n] || {}, y = b.s[n] || {};
-      out.s[n] = { sl: x.sl || y.sl, essays: (x.essays || []).length >= (y.essays || []).length ? x.essays : y.essays, xwb: Object.assign({}, y.xwb, x.xwb), rev: x.rev || y.rev, wb: (x.wb && y.wb ? (x.wb.at > y.wb.at ? x.wb : y.wb) : x.wb || y.wb), quiz: (x.quiz || []).length >= (y.quiz || []).length ? x.quiz : y.quiz, check: x.check || y.check, badge: x.badge || y.badge };
+      out.s[n] = Object.assign({}, y, x, { mocks: (x.mocks || []).length >= (y.mocks || []).length ? x.mocks : y.mocks, plan: x.plan || y.plan, sl: x.sl || y.sl, essays: (x.essays || []).length >= (y.essays || []).length ? x.essays : y.essays, xwb: Object.assign({}, y.xwb, x.xwb), rev: x.rev || y.rev, wb: (x.wb && y.wb ? (x.wb.at > y.wb.at ? x.wb : y.wb) : x.wb || y.wb), quiz: (x.quiz || []).length >= (y.quiz || []).length ? x.quiz : y.quiz, check: x.check || y.check, badge: x.badge || y.badge });
     });
     return out;
   }
@@ -123,7 +123,7 @@
   async function lesson(n) {
     if (LESSON[n]) return LESSON[n];
     const r = await fetch("session" + two(n) + ".json", { cache: "no-cache" }); if (!r.ok) throw new Error("missing");
-    const L = await r.json(); linkPassages(L.workbook); linkPassages(L.quiz);
+    const L = await r.json(); L.quiz = L.quiz || []; linkPassages(L.workbook); linkPassages(L.quiz); if (L.mock) linkPassages(L.mock.sections.flatMap(s => s.items || []));
     return (LESSON[n] = L);
   }
   /* WhatsApp: opens a chat with Ms. Maria, with a short message already typed */
@@ -295,7 +295,7 @@
   function pageSessions() { main.innerHTML = `${banner("🗂️", CFG.COURSE, t("sessions"), "Twelve sessions. Each one has slides, a reviewer, a workbook, a timed quiz and a checklist.", `<div class="row" style="margin-top:12px"><span class="chip">🏅 ${doneCount()} of ${CFG.SESSIONS} complete</span><span class="chip">📂 ${(COURSE.ready || []).length} open now</span></div>`)}${preview()}${sessionList()}`; }
 
   function stepsBar(n, cur) {
-    const d = partsDone(n), P = [...(LESSON[n] && (LESSON[n].slides || canvaFor(n)) ? [["slides", "🖥️", t("slides")]] : []), ["reviewer", "📖", t("reviewer")], ["workbook", "✏️", t("workbook")], ["quiz", "📝", t("quiz")], ...(LESSON[n] && LESSON[n].essay ? [["essay", "✍️", "Essay"]] : []), ...(LESSON[n] && LESSON[n].extra ? [["extra", "➕", "Extra practice"]] : []), ["checklist", "🏅", t("checklist")]];
+    const d = partsDone(n), P = [...(LESSON[n] && (LESSON[n].slides || canvaFor(n)) ? [["slides", "🖥️", t("slides")]] : []), ["reviewer", "📖", t("reviewer")], ["workbook", "✏️", t("workbook")], ...(LESSON[n] && LESSON[n].quiz && LESSON[n].quiz.length ? [["quiz", "📝", t("quiz")]] : []), ...(LESSON[n] && LESSON[n].mock ? [["mock", "📋", "Practice test"]] : []), ...(LESSON[n] && LESSON[n].essay ? [["essay", "✍️", "Essay"]] : []), ...(LESSON[n] && LESSON[n].extra ? [["extra", "➕", "Extra practice"]] : []), ["checklist", "🏅", t("checklist")]];
     return `<nav class="steps" aria-label="Parts of this session">${P.map(p => `<a href="#/session/${n}/${p[0]}" class="${d[p[0]] ? "done" : ""}" ${p[0] === cur ? 'aria-current="step"' : ""}><i aria-hidden="true">${d[p[0]] && p[0] !== cur ? "✓" : p[1]}</i>${esc(p[2])}${d[p[0]] ? '<span class="sr"> (done)</span>' : ""}</a>`).join("")}</nav>`;
   }
   function head(L, s) {
@@ -654,7 +654,13 @@
       const box = $("#esMine"); if (!box) return;
       const mine = (ss(n).essays || []);
       if (!mine.length) return;
-      box.innerHTML = `<div class="sh"><span class="no">✓</span><h2>Sent</h2></div><p class="small">${mine.length} response${mine.length > 1 ? "s" : ""} sent for this session. Ms. Maria's marks appear here.</p><div id="esMarks"></div>`;
+      const me = ss(n).self || {};
+      box.innerHTML = `<div class="sh"><span class="no">✓</span><h2>Sent</h2></div><p class="small">${mine.length} response${mine.length > 1 ? "s" : ""} sent for this session. Ms. Maria's marks appear here.</p><div id="esMarks"></div>
+        ${timed ? `<form id="esSelf" class="card t-lav" style="background:var(--c);margin-top:12px"><h3>Score your own essay first</h3><p class="small">Read your response again with the rubric. Give yourself 0, 1 or 2 for each trait. Then compare with Ms. Maria's marks.</p>
+          ${TRAITS.map((tr, i) => `<fieldset class="selfr"><legend>${esc(tr[0])}</legend>${[0, 1, 2].map(v => `<label><input type="radio" name="s${i}" value="${v}" ${me["s" + i] === v ? "checked" : ""}> ${v}</label>`).join("")}</fieldset>`).join("")}
+          <label class="esbox"><span><b>After the essay: what will I do better next time?</b><small>Time plan? More explanation? Fewer mistakes?</small></span><textarea name="next" rows="3">${esc(me.next || "")}</textarea></label>
+          <button class="btn primary sm" type="submit">Save</button></form>` : ""}`;
+      const sf = $("#esSelf"); if (sf) sf.onsubmit = e => { e.preventDefault(); const o = { next: sf.next.value.trim() }; [0, 1, 2].forEach(i => { const r = sf.querySelector(`[name=s${i}]:checked`); if (r) o["s" + i] = +r.value; }); ss(n).self = o; save(); toast("Saved."); };
       if (!API.on() || !auth || TEACH) return;
       try {
         const r = await API.post({ action: "myessays", code: auth.code, session: n });
@@ -664,11 +670,121 @@
     }
   }
 
+  /* ---------- Mock test (RLA Session 12): sections with their own clock, a break between sections, then an error analysis ----------
+     The answers are marked by the grade book (key "rla-mock-12"); the site never has them. The essay section goes to the Essays tab. */
+  const mockItems = L => (L.mock ? L.mock.sections.flatMap(s => s.items || []) : []);
+  async function pageMock(L) {
+    const n = L.n, M = L.mock, x = ss(n), top = `${head(L)}${stepsBar(n, "mock")}`, all = mockItems(L);
+    let base = 0; const secs = M.sections.map(s => { const o = Object.assign({}, s, { from: base }); base += (s.items || []).length; return o; });
+    const flow = []; secs.forEach((s, i) => { flow.push(Object.assign({ kind: s.essay ? "essay" : "q" }, s)); if (M.breakAfter === i + 1) flow.push({ kind: "break", title: "Break", minutes: M.breakMinutes || 10 }); });
+    const clock = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    await essaysReady().catch(() => {});
+    const shape = `<div class="mkmap">${flow.map((f, i) => `<div class="mk ${f.kind}"><b>${f.kind === "break" ? "☕ " : f.kind === "essay" ? "✍️ " : "📝 "}${esc(f.title)}</b><span>${f.minutes} min${f.items ? " · " + f.items.length + " questions" : ""}</span></div>`).join("")}</div>`;
+    if (TEACH) {
+      main.innerHTML = `${top}<div class="box t-gold">🎓 <b>Teacher view.</b> The whole practice test, section by section. Nothing is timed or saved here.</div>${shape}
+        <button class="btn primary" type="button" id="tKey">Show the answers</button><p class="err" id="tErr" role="alert"></p>
+        <form id="mk">${secs.map(s => `<h2 class="mksec">${esc(s.title)}</h2>${s.essay ? `<div class="box t-blue">The Extended Response uses the article pair “${esc(((ESSAYS || []).find(p => p.id === M.practice) || {}).topic || "practice " + M.practice)}”. Open Session 10's essay page to show students the articles.</div>` : s.items.map((it, j) => qHTML(it, s.from + j, all.length, "m")).join("")}`).join("")}</form>`;
+      wire($("#mk"));
+      $("#tKey").onclick = async () => {
+        const b = $("#tKey"); b.disabled = true; b.innerHTML = '<span class="wait">Getting the answers…</span>';
+        try { const r = await API.post({ action: "quizkey", password: TEACH, session: n, mock: true }); if (!r.ok) throw new Error(r.error); teacherShow("m", all, r.key); b.remove(); }
+        catch (e) { b.disabled = false; b.textContent = "Show the answers"; $("#tErr").textContent = e.message === "nokey" ? "The practice test key is not in the grade book yet. Import quiz-keys.json in the teacher portal." : "Could not get the answers. Sign in to the teacher portal again, then try."; }
+      };
+      return;
+    }
+    if (!API.on() || !auth) { main.innerHTML = `${top}<div class="box t-gold"><b>The practice test is not open yet.</b><br>It is marked by Ms. Maria's grade book. It opens when the grade book is connected and you are signed in.</div>${shape}`; return; }
+    const KR = K("mkRun" + n); let run = store.get(KR, null);
+    const P = await essaysReady().catch(() => []), pr = P.find(p => p.id === M.practice) || P[0];
+    const save2 = () => store.set(KR, run);
+    /* ---- start screen, or the result of the last attempt ---- */
+    if (!run) {
+      const last = (x.mocks || [])[(x.mocks || []).length - 1];
+      main.innerHTML = `${top}${last ? result(last) : ""}
+        <div class="box t-blue"><span class="lab">📋 ${esc(M.title || "Practice test")}</span>${fmt(M.intro || "")}</div>${shape}
+        <div class="box t-peach"><b>Before you start</b><ul style="margin:6px 0 0;padding-inline-start:1.2em"><li>Each section has its own clock. It does not stop if you leave the page.</li><li>When a section ends, you cannot go back to it.</li><li>The break is yours. Press Start when you are ready for the next section.</li><li>You see your score and the skills to practise at the end, not the answers.</li></ul></div>
+        <button class="btn primary" type="button" id="mkGo" style="width:100%">${last ? "Take the practice test again" : "Start Section 1"}</button>`;
+      if (last) wirePlan(last);
+      $("#mkGo").onclick = () => { run = { st: 0, t0: Date.now(), a: {}, essay: "", used: {} }; save2(); pageMock(L); window.scrollTo(0, 0); };
+      return;
+    }
+    const f = flow[run.st]; if (!f) return finish();
+    const left = () => Math.max(0, Math.round((run.t0 + f.minutes * 60000 - Date.now()) / 1000));
+    const next = () => { clearInterval(tm); run.used[run.st] = Math.round((Date.now() - run.t0) / 1000); run.st++; run.t0 = Date.now(); save2(); if (run.st >= flow.length) finish(); else { pageMock(L); window.scrollTo(0, 0); } };
+    const prog = `<p class="small muted" style="margin:0 0 6px">Part ${run.st + 1} of ${flow.length}</p>`;
+    let tm = null;
+    if (f.kind === "break") {
+      main.innerHTML = `${top}${prog}<div class="score" role="status"><p class="eyebrow">Break</p><span class="big" id="mkLeft">${clock(left())}</span><p>Stand up, drink some water, rest your eyes.<br>The next section starts only when you press the button.</p></div>
+        <button class="btn primary" type="button" id="mkNext" style="width:100%">Start ${esc(flow[run.st + 1].title)}</button>`;
+      tm = setInterval(() => { if (!$("#mkLeft")) return clearInterval(tm); const l = left(); $("#mkLeft").textContent = l ? clock(l) : "Break over"; if (!l) clearInterval(tm); }, 1000);
+      $("#mkNext").onclick = () => next(); return;
+    }
+    main.innerHTML = `${top}${prog}<h2 style="margin:4px 0 8px">${esc(f.title)}</h2>
+      <div class="qclock" id="mkClock" role="timer" aria-live="off"><span>⏱ <b id="mkLeft"></b> left in this section</span><span id="mkDone"></span></div>
+      ${f.kind === "essay" ? `<div class="box t-gold en"><span class="lab">The task</span>${esc(pr.prompt)}</div>
+        <div class="esgrid"><section class="arts"><div class="atabs" role="tablist">${pr.passages.map((a, i) => `<button type="button" role="tab" data-t="${i}" aria-selected="${!i}">${esc(a.tab)}</button>`).join("")}</div>${pr.passages.map((a, i) => `<article class="art" data-art="${i}" ${i ? "hidden" : ""}><h3 class="en">${esc(a.title)}</h3><p class="small muted en" style="margin:0 0 8px">${esc(a.author)}</p>${a.paras.map((t, j) => `<p class="en"><b class="pn">${j + 1}</b>${esc(t)}</p>`).join("")}</article>`).join("")}</section>
+        <section class="work"><label class="esbox"><span><b>Your response</b></span><textarea class="en" id="mkEssay" rows="22" spellcheck="false">${esc(run.essay)}</textarea></label>
+        <details class="rubric" open><summary>📋 How the essay is scored (0, 1 or 2 points each)</summary>${TRAITS.map(tr => `<p><b>${esc(tr[0])}</b><br>${esc(tr[1])}</p>`).join("")}</details></section></div>`
+      : `<form id="mk">${f.items.map((it, j) => qHTML(it, f.from + j, all.length, "m")).join("")}</form>`}
+      <p class="err" id="mkErr" role="alert"></p><button class="btn primary" type="button" id="mkNext" style="width:100%">Finish this section</button>`;
+    if (f.kind === "essay") {
+      main.classList.add("wide");
+      main.querySelectorAll(".atabs [data-t]").forEach(b => b.onclick = () => { main.querySelectorAll(".atabs [data-t]").forEach(o => o.setAttribute("aria-selected", o === b)); main.querySelectorAll(".art").forEach(a => a.hidden = a.dataset.art !== b.dataset.t); });
+      const ta = $("#mkEssay"), wc = () => { $("#mkDone").textContent = words(ta.value) + " words"; };
+      ta.oninput = () => { run.essay = ta.value; save2(); wc(); }; wc();
+    } else {
+      const form = $("#mk"), Q = g => $("#m" + g);
+      f.items.forEach((it, j) => write(Q(f.from + j), it, run.a[f.from + j]));
+      const count = () => { f.items.forEach((it, j) => { run.a[f.from + j] = read(Q(f.from + j), it); }); save2(); $("#mkDone").textContent = `${f.items.filter((it, j) => answered(it, run.a[f.from + j])).length} / ${f.items.length} answered`; };
+      wire(form, count); count();
+    }
+    const tick = () => { if (!$("#mkLeft")) return clearInterval(tm); const l = left(); $("#mkLeft").textContent = clock(l); $("#mkClock").classList.toggle("low", l <= 300); if (!l) { toast("Time is up for this section."); next(); } };
+    tm = setInterval(tick, 1000); tick();
+    $("#mkNext").onclick = () => {
+      const b = $("#mkNext");
+      if (f.kind === "q") { const miss = f.items.map((it, j) => f.from + j).filter(g => !answered(all[g], run.a[g])); if (miss.length && !b.dataset.sure) { $("#mkErr").textContent = `You have ${miss.length} question${miss.length > 1 ? "s" : ""} with no answer: ${miss.map(g => g + 1).join(", ")}. You cannot come back to this section. Answer them, or press the button again.`; b.dataset.sure = 1; return; } }
+      else if (!b.dataset.sure && words(run.essay) < 150) { $("#mkErr").textContent = "Your response is short. You still have time. Press the button again to finish anyway."; b.dataset.sure = 1; return; }
+      next();
+    };
+    async function finish() {
+      main.innerHTML = `${top}<div class="loader"><span class="ldots"><i></i><i></i><i></i><i></i></span><p>Marking your practice test…</p></div>`;
+      const answers = all.map((it, g) => run.a[g] == null ? null : run.a[g]), mins = Math.round(Object.values(run.used).reduce((s, v) => s + v, 0) / 60);
+      try {
+        if (run.essay.trim() && !run.essaySent) { const r = await API.post({ action: "essay", code: auth.code, name: auth.name, session: n, mode: "mock", practice: pr.topic, text: run.essay.trim(), words: words(run.essay), seconds: run.used[flow.findIndex(z => z.kind === "essay")] || 0 }); if (r.ok) { run.essaySent = true; save2(); (x.essays = x.essays || []).push({ at: new Date().toISOString(), mode: "mock", words: words(run.essay) }); } }
+        const r = await API.post({ action: "mock", code: auth.code, name: auth.name, session: n, answers, skills: all.map(it => it.skill || ""), minutes: mins });
+        if (!r.ok) throw new Error(r.error);
+        const rec = { score: r.score, total: r.total, bySkill: r.bySkill, wrong: r.wrong, at: new Date().toISOString(), mins, blank: answers.filter((a, g) => !answered(all[g], a)).length };
+        (x.mocks = x.mocks || []).push(rec); store.del(KR); save(); run = null;
+        pageMock(L); window.scrollTo(0, 0);
+      } catch (e) {
+        main.innerHTML = `${top}<div class="box t-peach">${e.message === "nokey" ? "The practice test is not ready yet. Please tell Ms. Maria." : "No internet, or the grade book did not answer. Your answers are saved on this phone."}</div><button class="btn primary" type="button" id="mkRetry" style="width:100%">Try again</button>`;
+        $("#mkRetry").onclick = finish;
+      }
+    }
+    function result(r) {
+      const sk = Object.entries(r.bySkill || {}).map(([k, v]) => [k, v[0], v[1]]).sort((a, b) => a[1] / a[2] - b[1] / b[2]);
+      const pct = Math.round(r.score / r.total * 100), skillOf = g => (all[g - 1] || {}).skill || "";
+      return `<div class="score" role="status"><p class="eyebrow">${esc(CFG.SHORT)} · Practice test</p><span class="big">${r.score} / ${r.total}</span>
+          <p style="margin:6px 0 0"><b class="en">${esc(auth.name)}</b> · ${pct}% of the reading and language questions${r.mins ? ` · ${r.mins} minutes` : ""}</p>
+          <p class="small" style="margin:6px 0 0">This is a class practice test, not a GED® score. Your essay is marked by Ms. Maria.</p></div>
+        <div class="sh"><span class="no">1</span><h2>Your skills</h2></div>
+        ${(() => { const row = s => `<tr><td>${esc(s[0])}</td><td>${s[1]} / ${s[2]}</td><td>${s[1] / s[2] >= 0.75 ? '<span class="mark ok" aria-hidden="true">✓</span> strong' : '<span class="mark bad" aria-hidden="true">!</span> practise'}</td></tr>`, tb = l => `<div class="scroll"><table class="tbl"><thead><tr><th>Skill</th><th>Right</th><th></th></tr></thead><tbody>${l.map(row).join("")}</tbody></table></div>`, weak = sk.filter(s => s[1] / s[2] < 0.75), strong = sk.filter(s => s[1] / s[2] >= 0.75);
+          return `${weak.length ? `<p><b>Skills to practise (${weak.length})</b></p>${tb(weak)}` : `<p>✓ Every skill is strong.</p>`}${strong.length ? `<details class="card" style="margin-top:10px"><summary style="cursor:pointer;min-height:40px;font-weight:600">✓ Strong skills (${strong.length})</summary>${tb(strong)}</details>` : ""}`; })()}
+        <div class="sh"><span class="no">2</span><h2>What I got wrong</h2></div>
+        <p>${(r.wrong || []).length ? `Questions ${(r.wrong || []).map(g => `<b>${g}</b> <span class="small muted">(${esc(skillOf(g))})</span>`).join(", ")}.` : "Nothing. Excellent work!"}</p>
+        <div class="sh"><span class="no">3</span><h2>My readiness plan</h2></div>
+        <form id="plan" class="card">${PLAN.map((q, i) => `<label class="esbox"><span><b>${esc(q[0])}</b><small>${esc(q[1])}</small></span><textarea name="p${i}" rows="2">${esc(((x.plan || {})["p" + i]) || "")}</textarea></label>`).join("")}
+          <button class="btn primary" type="submit">Save my plan</button> <span class="small muted">Ms. Maria can see your plan.</span></form>
+        ${CFG.WHATSAPP ? `<div class="row" style="margin:12px 0">${waBtn(`Hello Ms. Maria, I finished the ${CFG.SHORT} practice test: ${r.score} / ${r.total}. Skills to practise: ${sk.filter(s => s[1] / s[2] < 0.75).map(s => s[0]).join(", ") || "none"}.`, "Send my result on WhatsApp", "primary sm")}</div>` : ""}`;
+    }
+    function wirePlan() { const f = $("#plan"); if (!f) return; f.onsubmit = e => { e.preventDefault(); x.plan = {}; PLAN.forEach((_, i) => { x.plan["p" + i] = f["p" + i].value.trim(); }); save(); toast("Your plan is saved."); }; }
+  }
+  const PLAN = [["What I got wrong", "Which skills and question types?"], ["Why I got it wrong", "Did not know the rule? Read too fast? Ran out of time?"], ["What I will practise", "Which sessions and workbooks will I do again?"], ["My strategy next time", "One thing I will do differently in the test."], ["Before the GED® test", "What I will do each week until my test day."]];
+
   /* ---------- 4 · Checklist and badge ---------- */
   function pageChecklist(L) {
     const n = L.n, x = ss(n); x.check = x.check || L.checklist.map(() => false);
     const draw = () => {
-      const d = partsDone(n), all = x.check.every(Boolean), need = [!d.reviewer && "read the reviewer", !d.workbook && "submit the workbook", API.on() && !d.quiz && "take the short quiz", L.essay && !d.essay && "send your essay practice"].filter(Boolean);
+      const d = partsDone(n), all = x.check.every(Boolean), need = [!d.reviewer && "read the reviewer", !d.workbook && "submit the workbook", API.on() && L.quiz && L.quiz.length && !d.quiz && "take the short quiz", API.on() && L.mock && !d.mock && "take the practice test", L.essay && !d.essay && "send your essay practice"].filter(Boolean);
       const earned = all && !need.length;
       if (earned && !x.badge) { x.badge = new Date().toISOString(); save(); toast("🏅 Session " + n + " badge earned!"); }
       main.innerHTML = `${head(L)}${stepsBar(n, "checklist")}<h3>Tick what you can do now</h3><p class="muted small">Be honest. If you cannot tick a box, read that part again or ask Ms. Maria.</p>
@@ -742,7 +858,7 @@
       if (!ready(n)) { main.innerHTML = `<p class="eyebrow">${esc(CFG.COURSE)}</p><h1>Session ${n}: ${esc(s.title)}</h1><div class="box t-gold">⏳ <b>This session opens soon.</b> Ms. Maria will tell you when it is ready.</div><ul>${s.topics.map(x => `<li>${esc(x)}</li>`).join("")}</ul><a class="btn soft" href="#/sessions">All sessions</a>`; GED.apply(main); return; }
       main.innerHTML = `<div class="loader"><span class="ldots"><i></i><i></i><i></i><i></i></span><p>Opening Session ${n}…</p></div>`;
       let L; try { L = await lesson(n); await canvaReady; } catch (e) { main.innerHTML = `<div class="box t-peach">This session did not load. Check your internet and try again.</div>`; return; }
-      ({ present: L.slides ? pageSlides : pageReviewer, slides: L.slides || canvaFor(n) ? pageSlides : pageReviewer, reviewer: pageReviewer, workbook: pageWorkbook, quiz: pageQuiz, essay: L.essay ? pageEssay : pageReviewer, extra: L.extra ? (h[3] ? () => { const X = L.extra.find(e => String(e.id) === h[3]); X ? pageWorkbook(L, X) : pageExtra(L); } : pageExtra) : pageReviewer, checklist: pageChecklist }[h[2]] || (L.slides || canvaFor(n) ? pageSlides : pageReviewer))(L);
+      ({ present: L.slides ? pageSlides : pageReviewer, slides: L.slides || canvaFor(n) ? pageSlides : pageReviewer, reviewer: pageReviewer, workbook: pageWorkbook, quiz: L.quiz && L.quiz.length ? pageQuiz : pageReviewer, mock: L.mock ? pageMock : pageReviewer, essay: L.essay ? pageEssay : pageReviewer, extra: L.extra ? (h[3] ? () => { const X = L.extra.find(e => String(e.id) === h[3]); X ? pageWorkbook(L, X) : pageExtra(L); } : pageExtra) : pageReviewer, checklist: pageChecklist }[h[2]] || (L.slides || canvaFor(n) ? pageSlides : pageReviewer))(L);
     } else ({ home: pageHome, sessions: pageSessions, me: pageMe, syllabus: pageSyllabus, help: pageHelp }[page] || pageHome)();
     GED.apply(main); main.focus({ preventScroll: true });
   }

@@ -1,0 +1,1396 @@
+{
+ "n": 10,
+ "title": "Timed Extended Response Practice",
+ "minutes": 120,
+ "intro": "You write a full Extended Response in 45 minutes, like the real test: one box, a clock, no sentence starters. Before that, you practise the time plan and learn to score an essay with the three traits. After it, you score your own essay and decide what to improve.",
+ "essay": {
+  "mode": "timed",
+  "minutes": 45,
+  "practice": [
+   6
+  ],
+  "title": "The 45-minute essay",
+  "intro": "This is test practice. Read the task and both articles, plan, write, and check, all in **45 minutes**. Use your time plan: **10 · 4 · 24 · 4 · 3**. There are no starters and no checks, like the real test. When the time ends, your response is sent as it is. Then score yourself with the rubric."
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "45 minutes. One essay. A plan.",
+   "sub": "Timed Extended Response Practice"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Use** the 45-minute plan under a real clock.",
+      "**Plan** in 4 boxes in less than 10 minutes.",
+      "**Write** the full essay in one box.",
+      "**Score** your essay with the rubric, then make a plan to improve."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Test conditions",
+   "blocks": [
+    {
+     "list": [
+      "One box. No sentence starters. No spelling help.",
+      "The clock does not stop.",
+      "Your response is scored on three traits, 0–2 points each.",
+      "You can see both articles while you write."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The 45-minute plan",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Minutes",
+       "Do",
+       "Clock"
+      ],
+      "rows": [
+       [
+        "10",
+        "Read, mark, 4-box plan",
+        "0:00–0:10"
+       ],
+       [
+        "4",
+        "Introduction",
+        "0:10–0:14"
+       ],
+       [
+        "24",
+        "Two body paragraphs",
+        "0:14–0:38"
+       ],
+       [
+        "4",
+        "Conclusion",
+        "0:38–0:42"
+       ],
+       [
+        "3",
+        "Revise and edit",
+        "0:42–0:45"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Fast reading: 10 minutes",
+   "blocks": [
+    {
+     "steps": [
+      "Prompt first: what is the topic? (1 minute)",
+      "Article 1: circle the claim, underline evidence, box vague words. (3 minutes)",
+      "Article 2: the same. (3 minutes)",
+      "4-box plan: decision, proof A, proof B, the weakness. (3 minutes)"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Decide fast",
+   "blocks": [
+    {
+     "p": "Ask one question: **whose evidence is measured and checkable?**"
+    },
+    {
+     "table": {
+      "head": [
+       "Stronger signs",
+       "Weaker signs"
+      ],
+      "rows": [
+       [
+        "a study or report, with numbers",
+        "“everyone knows”"
+       ],
+       [
+        "the writer admits a limit",
+        "one personal story"
+       ],
+       [
+        "results that happened",
+        "predictions and fears"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Write the frame first",
+   "blocks": [
+    {
+     "p": "Short on ideas? Write the frame. Then fill it."
+    },
+    {
+     "flow": [
+      "Intro: 3 sentences",
+      "Body 1: stronger",
+      "Body 2: weaker + concede",
+      "Conclusion: 3 sentences"
+     ]
+    },
+    {
+     "tip": "A finished short essay beats an unfinished long one."
+    }
+   ]
+  },
+  {
+   "h": "Watch the clock",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Time left",
+       "You should be"
+      ],
+      "rows": [
+       [
+        "35:00",
+        "starting the introduction"
+       ],
+       [
+        "31:00",
+        "starting body paragraph 1"
+       ],
+       [
+        "19:00",
+        "starting body paragraph 2"
+       ],
+       [
+        "7:00",
+        "starting the conclusion"
+       ],
+       [
+        "3:00",
+        "checking"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "How a reader scores",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Trait",
+       "2 points",
+       "0 points"
+      ],
+      "rows": [
+       [
+        "1 · Evidence",
+        "clear claim, evidence from both, explained",
+        "no claim, or only opinion"
+       ],
+       [
+        "2 · Organization",
+        "clear paragraphs, logical order",
+        "no clear order"
+       ],
+       [
+        "3 · English",
+        "few errors, formal",
+        "errors block meaning"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Score this introduction",
+   "blocks": [
+    {
+     "weak": "This essay is about parks. Parks are nice. Grass and turf both have good things.",
+     "label": "Trait 1: 0",
+     "note": "No writers. No claim."
+    },
+    {
+     "strong": "Nasser presents the better-supported argument, because she uses measured temperatures and a city trial, while Brandt relies on his own children's experience.",
+     "label": "Trait 1: on track for 2"
+    }
+   ]
+  },
+  {
+   "h": "Score this explanation",
+   "blocks": [
+    {
+     "weak": "Nasser says turf was 68°C. This shows turf was 68°C.",
+     "label": "repeats"
+    },
+    {
+     "strong": "This shows that turf can burn children in the afternoon, the exact time Brandt says the parks are used.",
+     "label": "explains and compares"
+    }
+   ]
+  },
+  {
+   "h": "The last 3 minutes",
+   "blocks": [
+    {
+     "steps": [
+      "Is my claim in paragraph 1?",
+      "Does every quotation have an explanation?",
+      "S: does the evidence **show**?",
+      "C: no “Because…” alone.",
+      "N: no comma splices."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After the essay",
+   "blocks": [
+    {
+     "steps": [
+      "Score yourself: 0, 1 or 2 for each trait.",
+      "Compare with Ms. Maria's marks.",
+      "Write one thing to do better next time."
+     ]
+    },
+    {
+     "remember": "Every timed essay is practice for the next one."
+    }
+   ]
+  },
+  {
+   "h": "Common timed mistakes",
+   "blocks": [
+    {
+     "mistake": "Reading too long and starting to write at minute 20."
+    },
+    {
+     "mistake": "A long introduction that summarizes both articles."
+    },
+    {
+     "mistake": "No conclusion because time ran out."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "10 · 4 · 24 · 4 · 3. Decide fast. Write the frame. Finish."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "45-minute essay",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 11: RLA Master Review & Mixed Practice."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Test conditions",
+   "blocks": [
+    {
+     "p": "On the RLA test, you have **45 minutes** for the Extended Response. You type in one box. The two articles stay on the screen. There are no sentence starters, and the computer does not correct your spelling. Today you practise exactly that."
+    },
+    {
+     "remember": "The skills are the same as Sessions 7 to 9. Only the clock is new."
+    }
+   ]
+  },
+  {
+   "h": "1 · The time plan",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Minutes",
+       "Step",
+       "Time left on the clock"
+      ],
+      "rows": [
+       [
+        "10",
+        "Read the prompt and both articles. Mark them. Make the 4-box plan.",
+        "45:00 → 35:00"
+       ],
+       [
+        "4",
+        "Write the introduction (3 sentences).",
+        "35:00 → 31:00"
+       ],
+       [
+        "24",
+        "Write body paragraph 1 (stronger writer) and body paragraph 2 (weaker writer + concession).",
+        "31:00 → 7:00"
+       ],
+       [
+        "4",
+        "Write the conclusion (3 sentences).",
+        "7:00 → 3:00"
+       ],
+       [
+        "3",
+        "Revise and edit.",
+        "3:00 → 0:00"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Look at the clock at each change. If you are late, make the next part shorter. Do not skip the conclusion."
+    }
+   ]
+  },
+  {
+   "h": "2 · Read and decide in 10 minutes",
+   "blocks": [
+    {
+     "steps": [
+      "Read the **prompt**: what is the topic? Who are the writers?",
+      "Read **Article 1**: circle the claim, underline evidence, box vague words, put **?** next to claims with no proof.",
+      "Read **Article 2** the same way.",
+      "Ask: **whose evidence is measured and checkable?** That writer is usually better supported.",
+      "Fill the **4-box plan**: decision · proof A · proof B · the weaker writer's weakness."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Stronger signs",
+       "Weaker signs"
+      ],
+      "rows": [
+       [
+        "studies, reports and official figures",
+        "“everyone knows”, “of course”"
+       ],
+       [
+        "results that were measured",
+        "predictions (“within a decade…”)"
+       ],
+       [
+        "the writer admits a limit, then answers it",
+        "one personal story"
+       ],
+       [
+        "the writer answers the other side with evidence",
+        "emotional words (disaster, ridiculous)"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Choosing the writer you agree with. The reader scores how well you judge the **evidence**."
+    }
+   ]
+  },
+  {
+   "h": "3 · Write the frame, then fill it",
+   "blocks": [
+    {
+     "p": "If you feel stuck, write the frame of the essay first. Then add quotations and explanations."
+    },
+    {
+     "table": {
+      "head": [
+       "Paragraph",
+       "Frame"
+      ],
+      "rows": [
+       [
+        "1",
+        "The two writers disagree about ___. ___ argues that ___, while ___ argues that ___. ___ presents the better-supported argument, because ___."
+       ],
+       [
+        "2",
+        "___ supports her/his claim with ___. She/He reports that “___” (paragraph _). This shows that ___."
+       ],
+       [
+        "3",
+        "In contrast, ___ relies on ___. He/She claims that “___” (paragraph _), but ___. It is true that ___. Even so, ___."
+       ],
+       [
+        "4",
+        "___ is right that ___. However, ___ uses ___, while ___ uses ___. For this reason, ___."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "4 · Scoring with the three traits",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Trait",
+       "2 points",
+       "1 point",
+       "0 points"
+      ],
+      "rows": [
+       [
+        "1 · Arguments and evidence",
+        "a clear decision; relevant evidence from both articles; explained",
+        "a decision, but little evidence or little explanation",
+        "no decision, only opinion or summary"
+       ],
+       [
+        "2 · Ideas and organization",
+        "developed ideas in a logical order, with transitions",
+        "some order, but ideas are thin or repeated",
+        "no clear order"
+       ],
+       [
+        "3 · Clear, correct English",
+        "few errors; varied sentences; formal",
+        "errors, but the meaning is clear",
+        "errors make the meaning hard to follow"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "This table is Ms. Maria's teaching summary of the three traits. Use it to score your practice essays."
+    }
+   ]
+  },
+  {
+   "h": "5 · Scored examples",
+   "blocks": [
+    {
+     "weak": "Brandt is right because turf is green and my park is always brown in summer. Grass wastes water and that is bad.",
+     "label": "Trait 1: 0",
+     "note": "The student's own opinion. No evidence is explained."
+    },
+    {
+     "weak": "Nasser says turf was 68°C. Brandt says turf saves water. Nasser is better.",
+     "label": "Trait 1: 1",
+     "note": "A decision and evidence, but no explanation."
+    },
+    {
+     "strong": "Nasser presents the better-supported argument. She reports that in July, turf “averaged 68°C, hot enough to burn skin within seconds” (paragraph 2). This shows that turf would be dangerous at the exact time families use the parks, while Brandt only answers that children “will be fine” (paragraph 4), with no evidence.",
+     "label": "Trait 1: on track for 2"
+    }
+   ]
+  },
+  {
+   "h": "6 · After the essay: analyse your performance",
+   "blocks": [
+    {
+     "steps": [
+      "Score yourself: 0, 1 or 2 for each trait.",
+      "Compare with Ms. Maria's marks. Where is the difference?",
+      "Check your time: which part took too long?",
+      "Write **one** thing you will do better in the next essay."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "If this happened",
+       "Next time"
+      ],
+      "rows": [
+       [
+        "I started writing late",
+        "Limit reading and planning to 10 minutes. Plan in short notes."
+       ],
+       [
+        "My quotations had no explanation",
+        "After every quotation, write “This shows that…”."
+       ],
+       [
+        "I had no conclusion",
+        "Watch the clock at 7:00 left. Write 2–3 sentences."
+       ],
+       [
+        "Many grammar mistakes",
+        "Keep 3 minutes for S.C.A.N."
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "timed writing",
+   "writing with a fixed time limit"
+  ],
+  [
+   "time plan",
+   "how you divide the 45 minutes: 10 · 4 · 24 · 4 · 3"
+  ],
+  [
+   "trait",
+   "one part of the scoring: evidence, organization or English"
+  ],
+  [
+   "score point",
+   "0, 1 or 2 points for each trait"
+  ],
+  [
+   "frame",
+   "the skeleton of the essay that you fill with evidence"
+  ],
+  [
+   "measured evidence",
+   "results that were counted or tested"
+  ],
+  [
+   "prediction",
+   "a statement about the future; not proof"
+  ],
+  [
+   "self-assessment",
+   "scoring your own work with the rubric"
+  ],
+  [
+   "performance analysis",
+   "looking at what went well and what to improve"
+  ],
+  [
+   "pacing",
+   "keeping to the time plan"
+  ],
+  [
+   "draft",
+   "the first version of your writing"
+  ],
+  [
+   "proofread",
+   "check the final text for small mistakes"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Time plan",
+   "type": "drag",
+   "q": "Match each step to its minutes.",
+   "items": [
+    "Read and plan",
+    "Introduction",
+    "Two body paragraphs",
+    "Revise and edit"
+   ],
+   "targets": [
+    "10 minutes",
+    "4 minutes",
+    "24 minutes",
+    "3 minutes"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "The plan is 10 · 4 · 24 · 4 · 3. The conclusion also gets 4 minutes."
+  },
+  {
+   "level": "easy",
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "The clock shows 31:00 left. What should you be starting?",
+   "options": [
+    "body paragraph 1",
+    "reading the articles",
+    "the conclusion",
+    "checking"
+   ],
+   "answer": 0,
+   "why": "10 minutes reading and 4 minutes introduction are done (45 − 14 = 31). Start body paragraph 1."
+  },
+  {
+   "level": "easy",
+   "skill": "Scoring",
+   "type": "drag",
+   "q": "Which trait is each comment about?",
+   "items": [
+    "Every quotation is explained.",
+    "The paragraphs are in a clear order.",
+    "There are three comma splices."
+   ],
+   "targets": [
+    "Trait 1 · Evidence",
+    "Trait 2 · Organization",
+    "Trait 3 · English"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Evidence and explanation = Trait 1. Order and paragraphs = Trait 2. Grammar and punctuation = Trait 3."
+  },
+  {
+   "level": "easy",
+   "skill": "Deciding fast",
+   "type": "drag",
+   "q": "Stronger sign or weaker sign?",
+   "items": [
+    "a university study with numbers",
+    "“Everybody knows that…”",
+    "a city trial with results",
+    "“Within a decade, every city will…”"
+   ],
+   "targets": [
+    "Stronger",
+    "Weaker"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Measured studies and trials are strong. “Everybody knows” and predictions are weak."
+  },
+  {
+   "level": "easy",
+   "skill": "Test conditions",
+   "type": "mc",
+   "q": "Which is true about the Extended Response on the test?",
+   "options": [
+    "You get sentence starters.",
+    "You choose your own topic.",
+    "You do not need the articles.",
+    "You have 45 minutes and type in one box."
+   ],
+   "answer": 3,
+   "why": "You have 45 minutes, one box and two articles to analyze."
+  },
+  {
+   "level": "guided",
+   "skill": "Deciding fast",
+   "ptitle": "Brandt, paragraph 4",
+   "type": "mc",
+   "passage": "Critics say turf gets hot. Of course it gets warm in the sun; so does everything else. Children have played on hot surfaces for generations and they will be fine.",
+   "q": "What is the weakness in this paragraph?",
+   "options": [
+    "It gives a measured temperature.",
+    "It quotes an expert.",
+    "It answers the heat problem with no evidence (“they will be fine”).",
+    "It agrees with Nasser."
+   ],
+   "answer": 2,
+   "why": "Brandt dismisses the heat problem without any measurement. “Of course” and “they will be fine” replace proof."
+  },
+  {
+   "level": "guided",
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "A student writes: “I think grass is better because I like green parks.” What will Trait 1 most likely be?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "It cannot be scored."
+   ],
+   "answer": 1,
+   "why": "It is only the student's opinion. There is no judgment of the articles and no evidence."
+  },
+  {
+   "level": "guided",
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "A student names the stronger writer and quotes both articles, but never explains the quotations. What will Trait 1 most likely be?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "why": "There is a decision and evidence, but no explanation. That is a typical 1."
+  },
+  {
+   "level": "guided",
+   "skill": "Frame",
+   "type": "drag",
+   "q": "Which paragraph does each frame sentence belong to?",
+   "items": [
+    "___ presents the better-supported argument, because ___.",
+    "She reports that “___” (paragraph _). This shows that ___.",
+    "It is true that ___. Even so, ___.",
+    "For this reason, ___ offers the stronger position."
+   ],
+   "targets": [
+    "1 · Introduction",
+    "2 · Stronger writer",
+    "3 · Weaker writer",
+    "4 · Conclusion"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Claim in the introduction, evidence in body 1, concession in body 2, claim in new words in the conclusion."
+  },
+  {
+   "level": "guided",
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "You have 7 minutes left and you are still in body paragraph 2. What is best?",
+   "options": [
+    "Keep writing body paragraph 2 until the end.",
+    "Finish the paragraph in one or two sentences, then write a short conclusion.",
+    "Delete the introduction.",
+    "Start again."
+   ],
+   "answer": 1,
+   "why": "A finished essay with a conclusion scores better. Close the paragraph quickly and write the conclusion."
+  },
+  {
+   "level": "application",
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Nasser reports that drip irrigation cut water use “by 38 percent in one year” (paragraph 3). Which explanation is strongest?",
+   "options": [
+    "This shows water use fell by 38 percent.",
+    "This answers Brandt's water argument directly: the parks can save water and keep real grass.",
+    "This is a good number.",
+    "This is in paragraph 3."
+   ],
+   "answer": 1,
+   "why": "B explains what the number proves and links it to the other writer. A only repeats the quotation."
+  },
+  {
+   "level": "application",
+   "skill": "Concession",
+   "type": "mc",
+   "q": "Which is the best concession for an essay that says Nasser is better supported?",
+   "options": [
+    "Brandt is wrong about everything.",
+    "It is true that Brandt gives one real figure: the parks used “410 million litres of water last year” (paragraph 3). Even so, Nasser shows how most of that water can be saved without turf.",
+    "Brandt is right, so turf is better.",
+    "Both writers are good."
+   ],
+   "answer": 1,
+   "why": "B agrees with one fair point, quotes it, and turns back with evidence."
+  },
+  {
+   "level": "application",
+   "skill": "Deciding fast",
+   "type": "dropdown",
+   "q": "Complete the 4-box plan for the turf articles.",
+   "text": "Decision: {0} is better supported. Proof A: turf “averaged 68°C” (paragraph 2). Weakness: Brandt relies on {1}.",
+   "blanks": [
+    {
+     "options": [
+      "Nasser",
+      "Brandt"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "his own children and predictions",
+      "a university study",
+      "the council's planning documents"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "Nasser uses a study, a city trial and council documents. Brandt has one real figure, but mostly uses his children's experience, “everybody knows” and a prediction."
+  },
+  {
+   "level": "application",
+   "skill": "Self-assessment",
+   "type": "mc",
+   "q": "You gave yourself 2 on Trait 1. Ms. Maria gave 1 and wrote: “Explain your quotations.” What should you do next time?",
+   "options": [
+    "After every quotation, write a sentence that explains what it proves.",
+    "Use more quotations.",
+    "Write a longer introduction.",
+    "Change the topic."
+   ],
+   "answer": 0,
+   "why": "The comment is about explanation. Add a PROVE sentence after each quotation."
+  },
+  {
+   "level": "application",
+   "skill": "Editing",
+   "type": "hotspot",
+   "ptitle": "Last 3 minutes",
+   "q": "Tap the sentence that needs a fix.",
+   "sentences": [
+    "Nasser presents the better-supported argument.",
+    "Her evidence come from a university study.",
+    "Brandt relies on his own children.",
+    "For this reason, Nasser's position is stronger."
+   ],
+   "answer": 1,
+   "why": "“Her evidence” is singular: her evidence **comes**."
+  },
+  {
+   "level": "challenge",
+   "skill": "Scoring",
+   "type": "drag",
+   "q": "Give each sample the most likely Trait 1 score.",
+   "items": [
+    "Turf is better because grass is brown and I hate brown parks.",
+    "Nasser is better. She says turf was 68°C. Brandt says it saves water.",
+    "Nasser is better supported: her measured 68°C shows turf is dangerous when families use parks, while Brandt only says children “will be fine”."
+   ],
+   "targets": [
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Opinion only = 0. Decision and evidence but no explanation = 1. Decision, evidence from both, and explanation = 2."
+  },
+  {
+   "level": "challenge",
+   "skill": "Deciding fast",
+   "type": "mc",
+   "q": "Brandt says that “within a decade, every city in the region will have followed our example” (paragraph 5). How do you use this in body paragraph 2?",
+   "options": [
+    "As strong evidence for Brandt.",
+    "As a weakness: it is a prediction, not a measured result.",
+    "As your claim.",
+    "In the conclusion as a new quotation."
+   ],
+   "answer": 1,
+   "why": "A prediction is not proof. Show it as a weakness in the paragraph about the weaker writer."
+  },
+  {
+   "level": "challenge",
+   "skill": "Self-assessment",
+   "type": "mc",
+   "q": "After your timed essay, you notice you started writing at minute 19. What is the best plan for next time?",
+   "options": [
+    "Read faster by skipping Article 2.",
+    "Skip the plan.",
+    "Write only the introduction.",
+    "Limit reading and planning to 10 minutes and plan in short notes, not full sentences."
+   ],
+   "answer": 3,
+   "why": "Keep reading both articles, but plan with short notes so you can start writing at minute 10."
+  },
+  {
+   "level": "challenge",
+   "skill": "Frame",
+   "type": "dropdown",
+   "q": "Complete the introduction.",
+   "text": "The two writers disagree about whether the city should replace park grass with artificial turf. Brandt argues that turf {0}, while Nasser argues that the city should {1}. Nasser presents the better-supported argument, because {2}.",
+   "blanks": [
+    {
+     "options": [
+      "saves water and stays green",
+      "is too hot"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "keep the grass and water it better",
+      "build more parks"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "she uses measured temperatures and a city trial",
+      "grass is nicer",
+      "I agree with her"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "Sentence 2 states each writer's position. Sentence 3 gives the claim and a reason about evidence."
+  },
+  {
+   "level": "challenge",
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "Why write the frame of the essay first when you feel stuck?",
+   "options": [
+    "It is required by the test.",
+    "It makes the essay longer.",
+    "It gives you a structure to fill, so you keep moving and finish on time.",
+    "It replaces the evidence."
+   ],
+   "answer": 2,
+   "why": "The frame keeps you moving. Then you add the quotations and explanations."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "How long is the Extended Response?",
+   "options": [
+    "25 minutes",
+    "35 minutes",
+    "45 minutes",
+    "60 minutes"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "drag",
+   "q": "Put the steps of the time plan in order.",
+   "items": [
+    "Read and plan",
+    "Introduction",
+    "Body paragraphs",
+    "Conclusion",
+    "Revise and edit"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "How many minutes does the plan give to reading and planning?",
+   "options": [
+    "3",
+    "4",
+    "10",
+    "24"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "The clock shows 7:00 left. What should you be starting?",
+   "options": [
+    "the introduction",
+    "body paragraph 1",
+    "the conclusion",
+    "reading Article 2"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "You have 4 minutes left and no conclusion. What is best?",
+   "options": [
+    "Keep adding quotations.",
+    "Write a short conclusion.",
+    "Rewrite the introduction.",
+    "Stop writing."
+   ]
+  },
+  {
+   "skill": "Test conditions",
+   "type": "mc",
+   "q": "During the real Extended Response, which is true?",
+   "options": [
+    "You can see both articles while you write.",
+    "The computer corrects your spelling.",
+    "You get sentence starters.",
+    "You write about a topic you choose."
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "How many traits are scored?",
+   "options": [
+    "two",
+    "four",
+    "five",
+    "three"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "drag",
+   "q": "Which trait is each comment about?",
+   "items": [
+    "You used only one article.",
+    "Your body paragraphs repeat the same idea.",
+    "Several sentences are fragments."
+   ],
+   "targets": [
+    "Trait 1 · Evidence",
+    "Trait 2 · Organization",
+    "Trait 3 · English"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "An essay gives the student's own opinion on the topic and does not judge the articles. Trait 1 is most likely:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "An essay makes a clear decision, uses evidence from both articles and explains it. Trait 1 is most likely:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "An essay has many errors, but the meaning is always clear. Trait 3 is most likely:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "skill": "Deciding fast",
+   "type": "drag",
+   "q": "Stronger sign or weaker sign?",
+   "items": [
+    "an official trial report",
+    "“Of course everyone agrees”",
+    "the writer admits a limit and answers it",
+    "“This will be a disaster.”"
+   ],
+   "targets": [
+    "Stronger",
+    "Weaker"
+   ]
+  },
+  {
+   "skill": "Deciding fast",
+   "type": "mc",
+   "q": "What is the fastest question to decide who is better supported?",
+   "options": [
+    "Which writer do I agree with?",
+    "Which article is longer?",
+    "Whose evidence is measured and checkable?",
+    "Which writer is more famous?"
+   ]
+  },
+  {
+   "skill": "Deciding fast",
+   "type": "mc",
+   "ptitle": "Two articles",
+   "passage": "Article 1 — by Leila Haddad: “The library should open on Fridays. In a survey of 1,400 members by the library board, 61% said Friday was the only day they could visit. When the branch in West Bay opened on Fridays as a trial, visits rose by 2,300 a month.”\n\nArticle 2 — by Tom Price: “Opening on Fridays is pointless. Nobody reads books anymore; everyone knows that. I visited the library last Friday afternoon and it was almost empty. Within five years, libraries will be gone.”",
+   "q": "Who is better supported?",
+   "options": [
+    "Haddad, because she uses a member survey and a measured trial.",
+    "Price, because he visited the library.",
+    "Price, because everyone knows people don't read.",
+    "Neither."
+   ]
+  },
+  {
+   "skill": "Deciding fast",
+   "type": "hotspot",
+   "again": true,
+   "ptitle": "Article 2 — Price",
+   "q": "Tap Price's prediction.",
+   "sentences": [
+    "Opening on Fridays is pointless.",
+    "Nobody reads books anymore; everyone knows that.",
+    "I visited the library last Friday afternoon and it was almost empty.",
+    "Within five years, libraries will be gone."
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "again": true,
+   "q": "Which explanation of Haddad's trial is strongest?",
+   "options": [
+    "This shows visits rose by 2,300.",
+    "This shows that Friday opening brought new visitors in real life, which answers Price's claim that nobody would come.",
+    "This is a trial.",
+    "This is a number."
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "mc",
+   "again": true,
+   "q": "Which is a fair concession for an essay that says Haddad is stronger?",
+   "options": [
+    "It is true that Price saw an empty library one afternoon. Even so, one visit cannot outweigh a survey of 1,400 members and a trial.",
+    "Price is totally wrong.",
+    "Price is right.",
+    "Libraries are important."
+   ]
+  },
+  {
+   "skill": "Frame",
+   "type": "drag",
+   "again": true,
+   "q": "Build the introduction.",
+   "items": [
+    "The two writers disagree about opening the library on Fridays.",
+    "Haddad argues that Friday opening would bring more visitors, while Price argues that it is pointless.",
+    "Haddad presents the better-supported argument, because she uses a survey and a trial."
+   ],
+   "targets": [
+    "Sentence 1",
+    "Sentence 2",
+    "Sentence 3"
+   ]
+  },
+  {
+   "skill": "Frame",
+   "type": "mc",
+   "q": "Which paragraph includes the concession?",
+   "options": [
+    "the introduction",
+    "body paragraph 1 (stronger writer)",
+    "nowhere",
+    "body paragraph 2 (weaker writer)"
+   ]
+  },
+  {
+   "skill": "Frame",
+   "type": "mc",
+   "q": "What does the conclusion NOT include?",
+   "options": [
+    "the fair point",
+    "the difference in method",
+    "a new quotation",
+    "the claim in new words"
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "What should come right after every quotation?",
+   "options": [
+    "another quotation",
+    "an explanation of what it proves",
+    "the conclusion",
+    "a question"
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Which explanation passes the delete test?",
+   "options": [
+    "This shows that turf could injure children at the busiest time of day.",
+    "This shows that it was 68°C.",
+    "This is from paragraph 2.",
+    "This is a temperature."
+   ]
+  },
+  {
+   "skill": "Editing",
+   "type": "hotspot",
+   "ptitle": "Last 3 minutes",
+   "q": "Tap the sentence with an error.",
+   "sentences": [
+    "Haddad uses a survey of library members.",
+    "The results is clear.",
+    "Price relies on one visit.",
+    "Haddad's position is stronger."
+   ]
+  },
+  {
+   "skill": "Editing",
+   "type": "hotspot",
+   "ptitle": "Last 3 minutes",
+   "q": "Tap the comma splice.",
+   "sentences": [
+    "Haddad uses a trial.",
+    "The trial worked, visits rose.",
+    "Price gives no numbers.",
+    "His claim is a prediction."
+   ]
+  },
+  {
+   "skill": "Editing",
+   "type": "dropdown",
+   "q": "Fix the sentence.",
+   "text": "Price {0} that nobody reads, but {1} gives no proof.",
+   "blanks": [
+    {
+     "options": [
+      "claimed",
+      "claims",
+      "claiming"
+     ]
+    },
+    {
+     "options": [
+      "they",
+      "he",
+      "it"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Editing",
+   "type": "mc",
+   "q": "Which sentence is formal enough for the essay?",
+   "options": [
+    "Price's argument is kinda weak.",
+    "Price is just wrong, lol.",
+    "I honestly think Price is silly.",
+    "Price's argument is weak because it relies on one visit."
+   ]
+  },
+  {
+   "skill": "Self-assessment",
+   "type": "mc",
+   "q": "What is the first step after a timed essay?",
+   "options": [
+    "Delete it.",
+    "Write a new essay at once.",
+    "Score yourself with the three traits.",
+    "Count the commas."
+   ]
+  },
+  {
+   "skill": "Self-assessment",
+   "type": "mc",
+   "q": "Your teacher writes: “No conclusion.” What should you change next time?",
+   "options": [
+    "Write a longer introduction.",
+    "Watch the clock and start the conclusion at about 7:00 left.",
+    "Use more quotations.",
+    "Skip the plan."
+   ]
+  },
+  {
+   "skill": "Self-assessment",
+   "type": "mc",
+   "q": "Your teacher writes: “Only one article used.” Which trait is lower?",
+   "options": [
+    "Trait 1 · Evidence",
+    "Trait 2 · Organization",
+    "Trait 3 · English",
+    "none"
+   ]
+  },
+  {
+   "skill": "Self-assessment",
+   "type": "drag",
+   "q": "Match the problem to the fix.",
+   "items": [
+    "I started writing late.",
+    "My quotations had no explanation.",
+    "Many grammar mistakes."
+   ],
+   "targets": [
+    "Plan in short notes; start by minute 10.",
+    "Write “This shows that…” after each quotation.",
+    "Keep 3 minutes for S.C.A.N."
+   ]
+  },
+  {
+   "skill": "Deciding fast",
+   "type": "mc",
+   "q": "A writer admits one weakness in their own plan and then answers it with evidence. This usually makes the writer:",
+   "options": [
+    "stronger",
+    "weaker",
+    "off topic",
+    "emotional"
+   ]
+  },
+  {
+   "skill": "Test conditions",
+   "type": "mc",
+   "q": "Why practise with no sentence starters today?",
+   "options": [
+    "Because starters are wrong.",
+    "To make it harder for no reason.",
+    "Because the essay is not scored.",
+    "Because the real test has none."
+   ]
+  },
+  {
+   "skill": "Frame",
+   "type": "mc",
+   "q": "You feel stuck at the start. What helps most?",
+   "options": [
+    "Wait for an idea.",
+    "Copy Article 1.",
+    "Write the frame of the four paragraphs, then fill it.",
+    "Write your opinion."
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "About how many minutes are planned for each body paragraph?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "24"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "Which essay most likely gets 2 on Trait 2?",
+   "options": [
+    "one long paragraph with all ideas mixed",
+    "four clear paragraphs in a logical order with transitions",
+    "a list of quotations",
+    "an introduction only"
+   ]
+  }
+ ],
+ "checklist": [
+  "use the 45-minute plan: 10 · 4 · 24 · 4 · 3",
+  "read, mark and plan both articles in about 10 minutes",
+  "decide quickly whose evidence is measured and checkable",
+  "write the frame of the essay when I feel stuck",
+  "write a full essay in 45 minutes in one box",
+  "score an essay with the three traits",
+  "score my own essay and compare it with Ms. Maria's marks",
+  "write one thing I will do better in my next essay"
+ ]
+}

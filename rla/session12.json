@@ -1,0 +1,1401 @@
+{
+ "n": 12,
+ "title": "RLA Practice Test & Error Analysis",
+ "minutes": 150,
+ "intro": "You take a full RLA practice test in three sections, with a clock for each section and a break, like test day. Then you study your results: what you got wrong, why, which skill it was, and what you will do next time. You finish with your personal readiness plan for the official GED® test.",
+ "mock": {
+  "title": "RLA practice test",
+  "intro": "Three sections and a 10-minute break, in the same shape as the real RLA test. **Section 1:** 20 reading and language questions (30 minutes). **Section 2:** the Extended Response (45 minutes). **Break:** 10 minutes. **Section 3:** 30 reading and language questions (45 minutes). The section times are Ms. Maria's class practice times, not official GED® times.",
+  "practice": 7,
+  "breakAfter": 2,
+  "breakMinutes": 10,
+  "sections": [
+   {
+    "title": "Section 1 · Reading and language",
+    "minutes": 30,
+    "items": [
+     {
+      "skill": "Main idea",
+      "type": "mc",
+      "ptitle": "Article",
+      "passage": "Learning a Trade at Any Age\n(1) When Joseph Mwangi lost his job at a printing company at the age of 47, he thought his working life was over. Two years later, he is a qualified electrician with his own small business.\n(2) Joseph is one of a growing number of adults returning to vocational training. At the city's technical college, students over 35 made up 31 percent of new enrolments last year, up from 18 percent five years earlier, according to the college's annual report.\n(3) The college has changed to meet them. Most courses now run in the evening, and students can pay in monthly instalments. A mentoring programme pairs each adult learner with a working tradesperson.\n(4) The path is not easy. Adult students often study after a full day of work, and many have families to support. “The first six months were the hardest of my life,” Joseph said. “But every week I could do something I could not do before.”",
+      "q": "What is the main idea of the article?",
+      "options": [
+       "More adults are returning to train for a trade, and colleges are changing to help them, though it is hard work.",
+       "Printing companies are closing.",
+       "Electricians earn high salaries.",
+       "Evening classes are better than day classes."
+      ]
+     },
+     {
+      "skill": "Details",
+      "type": "mc",
+      "again": true,
+      "q": "What percentage of new enrolments were students over 35 last year?",
+      "options": [
+       "18 percent",
+       "31 percent",
+       "35 percent",
+       "47 percent"
+      ]
+     },
+     {
+      "skill": "Structure",
+      "type": "mc",
+      "again": true,
+      "q": "How does paragraph 2 support paragraph 1?",
+      "options": [
+       "It describes Joseph's business.",
+       "It disagrees with paragraph 1.",
+       "It gives Joseph's opinion.",
+       "It shows that Joseph's story is part of a wider trend."
+      ]
+     },
+     {
+      "skill": "Inference",
+      "type": "mc",
+      "again": true,
+      "q": "Why does the college probably offer monthly instalments?",
+      "options": [
+       "Because the college is closing.",
+       "Because courses are free.",
+       "Because adult students may not be able to pay a large fee at once.",
+       "Because students are under 18."
+      ]
+     },
+     {
+      "skill": "Vocabulary in context",
+      "type": "mc",
+      "again": true,
+      "q": "In paragraph 2, “vocational” training is training for:",
+      "options": [
+       "a holiday",
+       "a specific job or trade",
+       "a university degree in history",
+       "a sport"
+      ]
+     },
+     {
+      "skill": "Tone",
+      "type": "hotspot",
+      "again": true,
+      "ptitle": "Article, paragraph 4",
+      "q": "Tap the sentence that shows Joseph's sense of progress.",
+      "sentences": [
+       "The path is not easy.",
+       "Adult students often study after a full day of work, and many have families to support.",
+       "“The first six months were the hardest of my life,” Joseph said.",
+       "“But every week I could do something I could not do before.”"
+      ]
+     },
+     {
+      "skill": "Run-ons",
+      "type": "dropdown",
+      "ptitle": "Letter",
+      "q": "Read the letter. Choose the option that correctly completes each sentence.",
+      "text": "Dear Ms. Rahman,\n\nI am writing to apply for the receptionist position at Green Valley Clinic{0} I saw the advertisement on your website.",
+      "blanks": [
+       {
+        "options": [
+         ", ",
+         ". ",
+         " "
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Subject–verb agreement",
+      "type": "dropdown",
+      "q": "Continue the letter.",
+      "text": "My experience in customer service and scheduling {0} me a strong candidate.",
+      "blanks": [
+       {
+        "options": [
+         "make",
+         "makes",
+         "making"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Commas",
+      "type": "dropdown",
+      "q": "Continue the letter.",
+      "text": "For three years{0} I worked at the front desk of a busy dental office.",
+      "blanks": [
+       {
+        "options": [
+         ",",
+         ";",
+         "(no mark)"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Verb tense",
+      "type": "dropdown",
+      "q": "Continue the letter.",
+      "text": "In that job, I answered calls, booked appointments, and {0} patient records.",
+      "blanks": [
+       {
+        "options": [
+         "update",
+         "updated",
+         "updating"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Apostrophes",
+      "type": "dropdown",
+      "q": "Continue the letter.",
+      "text": "I also trained new staff on the {0} booking system.",
+      "blanks": [
+       {
+        "options": [
+         "offices",
+         "office's",
+         "offices's"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Pronouns",
+      "type": "dropdown",
+      "q": "Continue the letter.",
+      "text": "My manager and {0} created a new filing system that saved time.",
+      "blanks": [
+       {
+        "options": [
+         "I",
+         "me",
+         "myself"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Formal language",
+      "type": "dropdown",
+      "q": "Finish the letter.",
+      "text": "{0}\n\nSincerely,\nAmina Yusuf",
+      "blanks": [
+       {
+        "options": [
+         "Hope to hear from u soon!",
+         "Thank you for considering my application.",
+         "Call me, it would be awesome."
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Character",
+      "type": "mc",
+      "ptitle": "Story",
+      "passage": "(1) The market was already loud when Lina arrived with her grandmother's recipe folded in her pocket. Today was the first day of her own stall.\n(2) She set out the jars of mango pickle in neat rows, then moved them, then moved them back. A man stopped, picked up a jar, and put it down again. Lina's smile stayed fixed on her face.\n(3) By noon she had sold three jars. By four o'clock, twenty. When the last customer, an old woman, tasted a sample and closed her eyes, Lina heard herself laugh out loud. “My grandmother made it this way,” she said. The woman nodded slowly. “I can tell.”",
+      "q": "How does Lina feel at the start of the day?",
+      "options": [
+       "nervous",
+       "relaxed",
+       "angry",
+       "bored"
+      ]
+     },
+     {
+      "skill": "Inference",
+      "type": "mc",
+      "again": true,
+      "q": "Why does Lina move the jars “then moved them back”?",
+      "options": [
+       "She is tidying the market.",
+       "A customer asked her to.",
+       "The jars are broken.",
+       "She is anxious and wants everything to be perfect."
+      ]
+     },
+     {
+      "skill": "Inference",
+      "type": "mc",
+      "again": true,
+      "q": "What does the old woman's answer “I can tell” suggest?",
+      "options": [
+       "She does not like the pickle.",
+       "She knows Lina's grandmother well.",
+       "The pickle tastes traditional and carefully made.",
+       "She wants a lower price."
+      ]
+     },
+     {
+      "skill": "Theme",
+      "type": "mc",
+      "again": true,
+      "q": "Which is the best theme?",
+      "options": [
+       "Markets are noisy.",
+       "Family traditions can give us confidence and connect us to others.",
+       "Pickles are popular.",
+       "Selling is easy."
+      ]
+     },
+     {
+      "skill": "Structure",
+      "type": "mc",
+      "again": true,
+      "q": "How does paragraph 3 show change?",
+      "options": [
+       "It moves through the day as Lina's sales and confidence grow.",
+       "It describes the market's history.",
+       "It compares two stalls.",
+       "It lists ingredients."
+      ]
+     },
+     {
+      "skill": "Capitals",
+      "type": "hotspot",
+      "q": "Tap the sentence with a capital letter mistake.",
+      "sentences": [
+       "The clinic opens on Sunday.",
+       "Dr. Okafor works in the Children's Ward.",
+       "Patients should bring their Health Card.",
+       "The clinic is on Al Sadd Street."
+      ]
+     },
+     {
+      "skill": "Semicolons and colons",
+      "type": "mc",
+      "q": "Which sentence is punctuated correctly?",
+      "options": [
+       "The office needs: three new chairs.",
+       "The office; needs chairs.",
+       "The office needs chairs, it needs desks.",
+       "The office needs three things: chairs, desks and lamps."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Section 2 · Extended Response",
+    "minutes": 45,
+    "essay": true
+   },
+   {
+    "title": "Section 3 · Reading and language",
+    "minutes": 45,
+    "items": [
+     {
+      "skill": "Claim",
+      "type": "mc",
+      "ptitle": "Two arguments",
+      "passage": "Writer A — Dr. Hana Kassem\n(1) Secondary schools should teach a required course in personal finance. (2) In a national survey of 2,500 young adults by a consumer research council, 58 percent could not correctly answer three basic questions about interest and loans. (3) In one region that introduced a required course in 2019, the number of graduates who fell behind on loan payments within two years dropped by 21 percent, according to the regional education board. (4) It is true that the school timetable is already full. Even so, a single term-long course can be fitted into existing citizenship lessons, as that region did.\n\nWriter B — Paul Turner\n(1) Schools should not add a finance course. (2) Money is a family matter, and parents are the best teachers. (3) I learned everything I know about money from my father, and I have never been in debt. (4) Teachers already have too much to do, and everyone knows that new courses are always dropped after a few years. (5) This idea will waste time and money.",
+      "q": "What is Kassem's claim?",
+      "options": [
+       "Young adults dislike loans.",
+       "The timetable is full.",
+       "Secondary schools should teach a required course in personal finance.",
+       "Parents are the best teachers."
+      ]
+     },
+     {
+      "skill": "Evidence",
+      "type": "drag",
+      "again": true,
+      "q": "What type of evidence is each one?",
+      "items": [
+       "Kassem, sentence 2",
+       "Kassem, sentence 3",
+       "Turner, sentence 3"
+      ],
+      "targets": [
+       "Survey",
+       "Result from a real program",
+       "Personal story"
+      ]
+     },
+     {
+      "skill": "Counterclaim",
+      "type": "hotspot",
+      "again": true,
+      "ptitle": "Writer A — Kassem",
+      "q": "Tap the sentence where Kassem answers an argument from the other side.",
+      "sentences": [
+       "Secondary schools should teach a required course in personal finance.",
+       "In a national survey of 2,500 young adults by a consumer research council, 58 percent could not correctly answer three basic questions about interest and loans.",
+       "It is true that the school timetable is already full.",
+       "Even so, a single term-long course can be fitted into existing citizenship lessons, as that region did."
+      ]
+     },
+     {
+      "skill": "Strong and weak evidence",
+      "type": "hotspot",
+      "again": true,
+      "ptitle": "Writer B — Turner",
+      "q": "Tap the sentence that uses a vague phrase instead of evidence.",
+      "sentences": [
+       "Schools should not add a finance course.",
+       "Money is a family matter, and parents are the best teachers.",
+       "Teachers already have too much to do, and everyone knows that new courses are always dropped after a few years.",
+       "This idea will waste time and money."
+      ]
+     },
+     {
+      "skill": "Assumption",
+      "type": "mc",
+      "again": true,
+      "q": "What does Turner assume?",
+      "options": [
+       "All parents know enough about money to teach it.",
+       "Surveys are always correct.",
+       "Schools have no teachers.",
+       "Loans are illegal."
+      ]
+     },
+     {
+      "skill": "Fact and opinion",
+      "type": "mc",
+      "again": true,
+      "q": "Which statement is an opinion?",
+      "options": [
+       "58 percent could not answer three basic questions.",
+       "Parents are the best teachers.",
+       "The region introduced the course in 2019.",
+       "Late loan payments dropped by 21 percent."
+      ]
+     },
+     {
+      "skill": "Comparing arguments",
+      "type": "mc",
+      "again": true,
+      "q": "Which writer is better supported?",
+      "options": [
+       "Turner, because he has never been in debt.",
+       "Kassem, because she uses a large survey and measured results from a real program.",
+       "Turner, because everyone knows courses are dropped.",
+       "Neither."
+      ]
+     },
+     {
+      "skill": "Position and purpose",
+      "type": "mc",
+      "again": true,
+      "q": "What is the purpose of both texts?",
+      "options": [
+       "to persuade readers about a school course",
+       "to entertain",
+       "to explain how loans work",
+       "to tell a story about a father"
+      ]
+     },
+     {
+      "skill": "Main idea",
+      "type": "mc",
+      "ptitle": "Article",
+      "passage": "Cooling the City\n(1) On summer afternoons, some neighbourhoods in hot cities can be several degrees warmer than others only a few kilometres away. Scientists call this the urban heat island effect.\n(2) The cause is mostly the materials we build with. Dark roads and roofs absorb sunlight during the day and release the heat slowly at night. Areas with few trees lose the cooling effect of shade and of water evaporating from leaves.\n(3) Cities are testing solutions. Some paint roofs white or light grey so that they reflect sunlight. Others plant trees along streets and in car parks. In one pilot project, a district that added 1,200 street trees recorded afternoon pavement temperatures up to 9°C lower in shaded areas.\n(4) The solutions have costs. Trees need water and years to grow, and light-coloured surfaces must be cleaned to stay effective. But for residents who cannot afford air conditioning, a cooler street can make the difference between a hard day and a dangerous one.",
+      "q": "What is the main idea?",
+      "options": [
+       "Trees need water.",
+       "White paint is cheap.",
+       "Air conditioning is expensive.",
+       "City materials make some areas hotter, and cities are testing ways to cool them."
+      ]
+     },
+     {
+      "skill": "Structure",
+      "type": "mc",
+      "again": true,
+      "q": "How is the article mainly organized?",
+      "options": [
+       "a story in time order",
+       "a list of cities",
+       "problem, cause, solutions, costs",
+       "two opinions compared"
+      ]
+     },
+     {
+      "skill": "Vocabulary in context",
+      "type": "mc",
+      "again": true,
+      "q": "In paragraph 2, “absorb” means:",
+      "options": [
+       "reflect",
+       "take in",
+       "destroy",
+       "paint"
+      ]
+     },
+     {
+      "skill": "Details",
+      "type": "hotspot",
+      "again": true,
+      "ptitle": "Article, paragraph 3",
+      "q": "Tap the sentence with measured evidence that a solution works.",
+      "sentences": [
+       "Cities are testing solutions.",
+       "Some paint roofs white or light grey so that they reflect sunlight.",
+       "Others plant trees along streets and in car parks.",
+       "In one pilot project, a district that added 1,200 street trees recorded afternoon pavement temperatures up to 9°C lower in shaded areas."
+      ]
+     },
+     {
+      "skill": "Inference",
+      "type": "mc",
+      "again": true,
+      "q": "Why does the writer mention residents who cannot afford air conditioning?",
+      "options": [
+       "to show that cooler streets matter most for people with fewer ways to stay cool",
+       "to sell air conditioners",
+       "to say trees are useless",
+       "to change the topic"
+      ]
+     },
+     {
+      "skill": "Author's purpose",
+      "type": "mc",
+      "again": true,
+      "q": "What is the writer's main purpose?",
+      "options": [
+       "to entertain with a story",
+       "to persuade people to move",
+       "to complain about scientists",
+       "to explain a problem and possible solutions"
+      ]
+     },
+     {
+      "skill": "Point of view",
+      "type": "mc",
+      "again": true,
+      "q": "What is the writer's view of the solutions?",
+      "options": [
+       "They are perfect and free.",
+       "They do not work at all.",
+       "They are useful but have real costs.",
+       "The writer gives no view."
+      ]
+     },
+     {
+      "skill": "Subject–verb agreement",
+      "type": "dropdown",
+      "ptitle": "Memo",
+      "q": "Read the memo. Choose the option that correctly completes each sentence.",
+      "text": "To all staff:\n\nThe new safety rules for the warehouse {0} next Sunday.",
+      "blanks": [
+       {
+        "options": [
+         "start",
+         "starts",
+         "starting"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Fragments",
+      "type": "dropdown",
+      "q": "Continue the memo.",
+      "text": "All workers must wear helmets in the loading area{0}",
+      "blanks": [
+       {
+        "options": [
+         ". Because accidents happen.",
+         ".",
+         ", because, accidents happen."
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Commas",
+      "type": "dropdown",
+      "q": "Continue the memo.",
+      "text": "Mr. Farouk{0} the safety officer{1} will hold a short training session on Monday.",
+      "blanks": [
+       {
+        "options": [
+         ",",
+         "(no mark)",
+         ";"
+        ]
+       },
+       {
+        "options": [
+         ",",
+         "(no mark)",
+         ";"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "its / it's",
+      "type": "dropdown",
+      "q": "Continue the memo.",
+      "text": "The company has updated {0} first-aid kits, and {1} important that everyone knows where they are.",
+      "blanks": [
+       {
+        "options": [
+         "its",
+         "it's"
+        ]
+       },
+       {
+        "options": [
+         "its",
+         "it's"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Transitions",
+      "type": "dropdown",
+      "q": "Continue the memo.",
+      "text": "Last year, there were four minor accidents in the loading area. {0}, the managers decided to change the rules.",
+      "blanks": [
+       {
+        "options": [
+         "As a result",
+         "However",
+         "For example",
+         "On the other hand"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Parallel structure",
+      "type": "dropdown",
+      "q": "Continue the memo.",
+      "text": "Workers should keep walkways clear, report spills at once, and {0}.",
+      "blanks": [
+       {
+        "options": [
+         "wearing gloves when lifting",
+         "wear gloves when lifting",
+         "to wear gloves when lifting"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Run-ons",
+      "type": "dropdown",
+      "q": "Continue the memo.",
+      "text": "The training is short{0} it is required for everyone.",
+      "blanks": [
+       {
+        "options": [
+         ", but",
+         ",",
+         " but,"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Homophones",
+      "type": "dropdown",
+      "q": "Finish the memo.",
+      "text": "Thank you for {0} help in keeping our workplace safe.",
+      "blanks": [
+       {
+        "options": [
+         "your",
+         "you're"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Character",
+      "type": "mc",
+      "ptitle": "Story",
+      "passage": "(1) Mr. Hasan had driven the number 7 bus for twenty-two years. He knew which passengers would run for it and which would wait for the next one. He knew the student who always sat at the back with a book, and the nurse who fell asleep before the second stop.\n(2) On his last day before retirement, he took the usual route. At the final stop, nobody got off. Instead, the passengers stood up, one by one, and the nurse handed him a card signed by everyone. The student, for once, had no book in his hands.\n(3) Mr. Hasan looked at the card for a long time. Then he cleared his throat and said, as he had said thousands of times, “Last stop. Mind the step.”",
+      "q": "What does paragraph 1 show about Mr. Hasan?",
+      "options": [
+       "He dislikes driving.",
+       "He notices and cares about his regular passengers.",
+       "He is a new driver.",
+       "He never talks to anyone."
+      ]
+     },
+     {
+      "skill": "Inference",
+      "type": "mc",
+      "again": true,
+      "q": "Why does the writer say the student “for once, had no book in his hands”?",
+      "options": [
+       "To show that this day was special for the passengers too.",
+       "He lost his book.",
+       "He finished school.",
+       "He was asleep."
+      ]
+     },
+     {
+      "skill": "Tone",
+      "type": "mc",
+      "again": true,
+      "q": "What is the mood of paragraph 2?",
+      "options": [
+       "frightening",
+       "funny and silly",
+       "angry",
+       "warm and touching"
+      ]
+     },
+     {
+      "skill": "Inference",
+      "type": "mc",
+      "again": true,
+      "q": "Why does Mr. Hasan clear his throat before speaking?",
+      "options": [
+       "He has a cold.",
+       "He is angry at the passengers.",
+       "He is trying to control his emotions.",
+       "He forgot what to say."
+      ]
+     },
+     {
+      "skill": "Theme",
+      "type": "mc",
+      "again": true,
+      "q": "Which is the best theme?",
+      "options": [
+       "Buses are often late.",
+       "Small daily kindnesses can build real community.",
+       "Retirement is boring.",
+       "Nurses work long hours."
+      ]
+     },
+     {
+      "skill": "Vocabulary in context",
+      "type": "mc",
+      "q": "“The manager was reluctant to approve the plan; she asked for more information first.” “Reluctant” means:",
+      "options": [
+       "unwilling or hesitant",
+       "eager",
+       "angry",
+       "quick"
+      ]
+     },
+     {
+      "skill": "Modifiers",
+      "type": "mc",
+      "q": "Which sentence is clear?",
+      "options": [
+       "Covered in snow, we saw the mountain.",
+       "We saw covered in snow the mountain.",
+       "Covered in snow, the car took us to see it.",
+       "We saw the mountain, which was covered in snow."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Test day, practised",
+   "sub": "RLA Practice Test & Error Analysis"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Take** a full practice test in three sections.",
+      "**Rest** in the break, then finish strong.",
+      "**Analyse** your errors: what, why, which skill.",
+      "**Write** your readiness plan."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The practice test",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Time",
+       "What"
+      ],
+      "rows": [
+       [
+        "Section 1",
+        "30 min",
+        "20 reading and language questions"
+       ],
+       [
+        "Section 2",
+        "45 min",
+        "Extended Response"
+       ],
+       [
+        "Break",
+        "10 min",
+        "rest"
+       ],
+       [
+        "Section 3",
+        "45 min",
+        "30 reading and language questions"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Class practice times. The real test has 3 sections and a 10-minute break."
+    }
+   ]
+  },
+  {
+   "h": "Rules for today",
+   "blocks": [
+    {
+     "list": [
+      "Each section has its own clock.",
+      "When a section ends, you cannot go back.",
+      "Answer every question: a blank is always wrong.",
+      "Your essay is marked by Ms. Maria."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Pacing",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Section",
+       "About"
+      ],
+      "rows": [
+       [
+        "Questions",
+        "90 seconds each"
+       ],
+       [
+        "Stuck?",
+        "best guess, move on"
+       ],
+       [
+        "Essay",
+        "10 · 4 · 24 · 4 · 3"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Use the break well",
+   "blocks": [
+    {
+     "list": [
+      "Stand up and stretch.",
+      "Drink water.",
+      "Look away from the screen.",
+      "Do not review Section 1. It is finished."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four reasons for an error",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reason",
+       "Example"
+      ],
+      "rows": [
+       [
+        "I did not know the rule",
+        "its / it's"
+       ],
+       [
+        "I misread",
+        "missed the word NOT"
+       ],
+       [
+        "I fell for a trap",
+        "too big: “always”"
+       ],
+       [
+        "I ran out of time",
+        "guessed the last five"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Error analysis in 4 questions",
+   "blocks": [
+    {
+     "steps": [
+      "**What** did I get wrong?",
+      "**Why** did I get it wrong?",
+      "**Which skill** do I need to improve?",
+      "**What strategy** will I use next time?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From errors to a plan",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "If you missed",
+       "Go back to"
+      ],
+      "rows": [
+       [
+        "main idea, inference, vocabulary",
+        "Session 2"
+       ],
+       [
+        "claims and evidence",
+        "Sessions 3–4"
+       ],
+       [
+        "sentences and agreement",
+        "Session 5 + supplement"
+       ],
+       [
+        "punctuation",
+        "Session 6 + supplement"
+       ],
+       [
+        "the essay",
+        "Sessions 7–10"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "My readiness plan",
+   "blocks": [
+    {
+     "list": [
+      "What I got wrong",
+      "Why I got it wrong",
+      "What I will practise",
+      "My strategy next time",
+      "What I will do each week before the GED® test"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Test day tips",
+   "blocks": [
+    {
+     "list": [
+      "Sleep well and eat before the test.",
+      "Bring the ID the test centre asks for.",
+      "Read every question to the end.",
+      "Trust your method."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "A mistake you understand is a point you can win next time."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Practice test",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Well done!",
+   "sub": "You finished all twelve RLA sessions."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Why a practice test?",
+   "blocks": [
+    {
+     "p": "A practice test shows you two things: **what you know**, and **how you work under time**. Both matter on test day. Today's test has the same shape as the RLA test: three sections and a 10-minute break, with the Extended Response in the middle."
+    },
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Time today",
+       "Content"
+      ],
+      "rows": [
+       [
+        "Section 1",
+        "30 minutes",
+        "20 reading and language questions"
+       ],
+       [
+        "Section 2",
+        "45 minutes",
+        "the Extended Response"
+       ],
+       [
+        "Break",
+        "10 minutes",
+        "rest"
+       ],
+       [
+        "Section 3",
+        "45 minutes",
+        "30 reading and language questions"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "The section times are Ms. Maria's class practice times. Check ged.com for the official test details before your test."
+    }
+   ]
+  },
+  {
+   "h": "1 · Test-taking rules",
+   "blocks": [
+    {
+     "steps": [
+      "Read the question first, then the passage (the 4-step method).",
+      "Answer every question. A blank is always wrong; a careful guess may be right.",
+      "Spend about 90 seconds on a question. If you are stuck, choose your best answer and move on.",
+      "In the essay, follow 10 · 4 · 24 · 4 · 3.",
+      "In the break, rest. Do not think about the section you finished."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "2 · The four reasons for an error",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reason",
+       "What it looks like",
+       "Fix"
+      ],
+      "rows": [
+       [
+        "I did not know the rule",
+        "I guessed between its and it's",
+        "Review the rule in the reviewer; do the workbook again."
+       ],
+       [
+        "I misread",
+        "I missed NOT, EXCEPT or BEST",
+        "Underline key words in the question."
+       ],
+       [
+        "I fell for a trap",
+        "I chose “always” or a true detail that did not answer the question",
+        "Predict first, then eliminate."
+       ],
+       [
+        "I ran out of time",
+        "I guessed the last questions",
+        "Watch the clock; move on after 90 seconds."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "3 · Reading your results",
+   "blocks": [
+    {
+     "p": "After the test, you see your score, a table of **skills** (✓ strong or ! practise), and the **numbers** of the questions you got wrong, with their skill. You do not see the answers, so you can take the test again later."
+    },
+    {
+     "steps": [
+      "Look at the skills marked **! practise**.",
+      "Find the session for each skill (see the table below).",
+      "Ask yourself which of the four reasons caused the errors.",
+      "Write your readiness plan."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Skill",
+       "Review"
+      ],
+      "rows": [
+       [
+        "main idea, details, inference, vocabulary, tone, purpose, structure, story questions",
+        "Session 2"
+       ],
+       [
+        "claim, evidence, fact and opinion, assumptions, comparing arguments",
+        "Sessions 3–4"
+       ],
+       [
+        "fragments, run-ons, agreement, pronouns, tense, parallel, modifiers",
+        "Session 5 and its supplement"
+       ],
+       [
+        "commas, apostrophes, its/it's, homophones, semicolons, capitals, transitions",
+        "Session 6 and its supplement"
+       ],
+       [
+        "the Extended Response",
+        "Sessions 7–10"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "4 · Your readiness plan",
+   "blocks": [
+    {
+     "p": "Your plan answers five questions. Be specific."
+    },
+    {
+     "weak": "I need to study more.",
+     "label": "too general"
+    },
+    {
+     "strong": "I missed 4 comma questions because I put commas between subjects and verbs. I will redo the Session 6 supplement on Saturday and use the Lift-it-out test.",
+     "label": "specific"
+    },
+    {
+     "steps": [
+      "What I got wrong",
+      "Why I got it wrong",
+      "What I will practise",
+      "My strategy next time",
+      "What I will do each week before the GED® test"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "5 · Test day",
+   "blocks": [
+    {
+     "list": [
+      "Check your test date, time and place, and what ID you need, on ged.com.",
+      "Sleep well. Eat before the test.",
+      "Arrive early (or, for an online test, check your computer the day before).",
+      "Read every question to the end. Trust the 4-step method and S.C.A.N.",
+      "In the essay, judge the evidence, not the topic."
+     ]
+    },
+    {
+     "remember": "You have practised every skill on this test. Go step by step."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "practice test",
+   "a test in the same shape as the real one, for practice"
+  ],
+  [
+   "section",
+   "one timed part of the test"
+  ],
+  [
+   "pacing",
+   "using your time well"
+  ],
+  [
+   "error analysis",
+   "studying your mistakes to learn from them"
+  ],
+  [
+   "misread",
+   "read the question wrongly, for example missing NOT"
+  ],
+  [
+   "trap",
+   "an answer made to look right"
+  ],
+  [
+   "skill",
+   "one ability the test measures, like inference or commas"
+  ],
+  [
+   "readiness plan",
+   "your personal plan to prepare for the GED® test"
+  ],
+  [
+   "strategy",
+   "a method you use to answer a question"
+  ],
+  [
+   "test centre",
+   "the place where you take the official test"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Test format",
+   "type": "drag",
+   "q": "Put today's practice test in order.",
+   "items": [
+    "Section 1: reading and language",
+    "Section 2: Extended Response",
+    "Break",
+    "Section 3: reading and language"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Section 1, the essay, the 10-minute break, then Section 3."
+  },
+  {
+   "level": "easy",
+   "skill": "Test strategy",
+   "type": "mc",
+   "q": "You do not know an answer. What should you do?",
+   "options": [
+    "Leave it blank.",
+    "Choose your best answer and move on.",
+    "Spend ten minutes on it.",
+    "Skip the whole section."
+   ],
+   "answer": 1,
+   "why": "A blank is always wrong. A careful guess may be right, and moving on saves time."
+  },
+  {
+   "level": "easy",
+   "skill": "Error analysis",
+   "type": "drag",
+   "q": "Which reason caused each error?",
+   "items": [
+    "I did not know when to use a semicolon.",
+    "I did not see the word NOT in the question.",
+    "I chose an answer with “always”.",
+    "I guessed the last five questions."
+   ],
+   "targets": [
+    "I did not know the rule",
+    "I misread",
+    "I fell for a trap",
+    "I ran out of time"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Knowing the reason tells you how to fix it."
+  },
+  {
+   "level": "guided",
+   "skill": "Error analysis",
+   "type": "drag",
+   "q": "Match the reason to the fix.",
+   "items": [
+    "I did not know the rule",
+    "I misread",
+    "I fell for a trap",
+    "I ran out of time"
+   ],
+   "targets": [
+    "Review the rule and redo the workbook",
+    "Underline key words in the question",
+    "Predict first, then eliminate",
+    "Move on after about 90 seconds"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each reason has its own fix."
+  },
+  {
+   "level": "guided",
+   "skill": "Study plan",
+   "type": "drag",
+   "q": "Which session should you review for each skill?",
+   "items": [
+    "inference",
+    "comparing arguments",
+    "subject–verb agreement",
+    "apostrophes"
+   ],
+   "targets": [
+    "Session 2",
+    "Sessions 3–4",
+    "Session 5",
+    "Session 6"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Reading skills are in Session 2, arguments in 3–4, sentences in 5, punctuation in 6."
+  },
+  {
+   "level": "guided",
+   "skill": "Readiness plan",
+   "type": "mc",
+   "q": "Which plan sentence is the most useful?",
+   "options": [
+    "I need to study more.",
+    "I will be better next time.",
+    "I missed 3 inference questions because I chose details instead of conclusions; I will redo the Session 2 workbook on Monday.",
+    "Reading is hard."
+   ],
+   "answer": 2,
+   "why": "It says what, why, and exactly what to do and when."
+  },
+  {
+   "level": "application",
+   "skill": "Error analysis",
+   "type": "mc",
+   "q": "A student missed most questions in the last ten minutes of Section 3, but got most of the earlier ones right. What is the most likely reason?",
+   "options": [
+    "They did not know any rules.",
+    "They ran out of time.",
+    "They misread every question.",
+    "They did not try."
+   ],
+   "answer": 1,
+   "why": "Strong early results and weak late ones point to pacing, not knowledge."
+  },
+  {
+   "level": "application",
+   "skill": "Test strategy",
+   "type": "mc",
+   "q": "Which is the best use of the 10-minute break?",
+   "options": [
+    "Stand up, drink water and rest your eyes.",
+    "Go back over Section 1 in your head.",
+    "Start writing notes for Section 3.",
+    "Check your phone for the answers."
+   ],
+   "answer": 0,
+   "why": "Rest helps you focus in the next section. Section 1 is finished."
+  },
+  {
+   "level": "application",
+   "skill": "Study plan",
+   "type": "mc",
+   "q": "Your skill table shows “! practise” for Commas and Apostrophes. What is the best first step?",
+   "options": [
+    "Write more essays.",
+    "Read only stories.",
+    "Do nothing.",
+    "Redo the Session 6 workbook and its supplement."
+   ],
+   "answer": 3,
+   "why": "Both skills are in Session 6, which also has a supplementary workbook."
+  },
+  {
+   "level": "challenge",
+   "skill": "Error analysis",
+   "type": "mc",
+   "q": "A question asked: “Which detail does NOT support the main idea?” The student chose a detail that supports it. What happened?",
+   "options": [
+    "They did not know the main idea.",
+    "They ran out of time.",
+    "They misread the question and missed NOT.",
+    "The question was wrong."
+   ],
+   "answer": 2,
+   "why": "Choosing a supporting detail for a NOT question is a misreading. Fix: underline NOT, EXCEPT and BEST."
+  },
+  {
+   "level": "challenge",
+   "skill": "Test strategy",
+   "type": "mc",
+   "q": "In a reading question, two options look right. What should you do?",
+   "options": [
+    "Choose the longer one.",
+    "Go back to the passage and find the words that prove one of them.",
+    "Choose the first one.",
+    "Leave it blank."
+   ],
+   "answer": 1,
+   "why": "Every correct answer can be proved with words in the text."
+  },
+  {
+   "level": "challenge",
+   "skill": "Readiness plan",
+   "type": "drag",
+   "q": "Put the readiness plan questions in order.",
+   "items": [
+    "What I got wrong",
+    "Why I got it wrong",
+    "What I will practise",
+    "My strategy next time"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "What, why, practise, strategy. Then add your weekly plan until test day."
+  }
+ ],
+ "checklist": [
+  "take a full practice test in three timed sections with a break",
+  "keep my pace and answer every question",
+  "read my skill results and the questions I got wrong",
+  "name the reason for each error: rule, misread, trap or time",
+  "match each weak skill to the session I need to review",
+  "write a specific readiness plan for the GED® test"
+ ]
+}
