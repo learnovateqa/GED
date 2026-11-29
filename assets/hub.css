@@ -252,3 +252,27 @@ body>main{flex:1 0 auto;width:100%}
 @media (max-width:420px){.gfeat li{font-size:.84rem;padding:8px 10px}.gfeat li div br+*{display:none}}
 main.gatev{display:grid;align-content:center}
 main.gatev .glog{margin-top:3vh;margin-bottom:3vh}
+/* ---------- Essay (Extended Response) ---------- */
+.esgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:12px}
+.arts{position:sticky;top:70px;max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:1.5px solid var(--line2);border-radius:16px;padding:0 16px 14px}
+.atabs{position:sticky;top:0;display:flex;gap:6px;background:#fff;padding:10px 0;border-bottom:1.5px solid var(--line2);margin-bottom:10px;z-index:1}
+.atabs button{flex:1;min-height:44px;border-radius:10px;border:1.5px solid var(--line2);background:#fff;font:inherit;font-weight:600;cursor:pointer;color:inherit}
+.atabs button[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.art p{line-height:1.65}
+.art h3{margin:4px 0 2px}
+.pn{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:7px;background:var(--tint);border:1px solid var(--tint-b);font-size:.78rem;margin-inline-end:8px;vertical-align:1px}
+.work{min-width:0}
+.esbox{display:block;margin:0 0 12px}
+.esbox>span{display:block;margin-bottom:4px}
+.esbox small{display:block;color:var(--muted,#5b6470);font-size:.84rem}
+.esbox textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;line-height:1.55;border:1.5px solid var(--line2);border-radius:12px;padding:10px 12px;background:#fff;resize:vertical}
+.esbox textarea:focus{outline:3px solid var(--tint-b);border-color:var(--brand)}
+.chips .row{gap:6px;margin-top:6px}
+.chipb{min-height:40px;border-radius:999px;border:1.5px solid var(--line2);background:#fff;font:inherit;font-size:.86rem;padding:4px 12px;cursor:pointer;color:inherit}
+.chipb:hover{border-color:var(--brand)}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:5px 0;font-size:.94rem}
+.chk.todo .mark{background:#B86E00}
+.rubric{margin-top:12px;border:1.5px solid var(--line2);border-radius:14px;padding:10px 14px;background:#fff}
+.rubric summary{font-weight:600;cursor:pointer;min-height:40px;display:flex;align-items:center}
+@media (max-width:860px){.esgrid{grid-template-columns:1fr}.arts{position:static;max-height:60vh}}
+#esPick{width:100%;min-height:46px;border:1.5px solid var(--line2);border-radius:12px;padding:8px 12px;font:inherit;background:#fff;color:inherit}

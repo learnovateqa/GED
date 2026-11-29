@@ -1,0 +1,2281 @@
+{
+ "n": 6,
+ "title": "Punctuation & Language Conventions",
+ "minutes": 90,
+ "intro": "You learn the four jobs of a comma, how apostrophes show owning and missing letters, when to use a semicolon or a colon, which words get capitals, and how to choose between words that sound the same. You also learn to keep your writing formal. These are the small marks that the drop-down questions test.",
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Small marks, big meaning",
+   "sub": "Punctuation & Language Conventions"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Use** the four comma jobs: LIST, JOIN, INTRO, EXTRA.",
+      "**Choose** the right apostrophe: owning or missing letters.",
+      "**Pick** a semicolon or a colon.",
+      "**Fix** capitals, sound-alike words and informal language."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why this matters",
+   "blocks": [
+    {
+     "list": [
+      "**Drop-down questions:** you choose the correct punctuation or word inside a text.",
+      "**The essay:** Trait 3 is clear, correct English.",
+      "**Meaning:** one comma can change what a sentence says."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The four comma jobs",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Job",
+       "Rule",
+       "Example"
+      ],
+      "rows": [
+       [
+        "LIST",
+        "Between three or more items",
+        "eggs, rice, and milk"
+       ],
+       [
+        "JOIN",
+        "Before FANBOYS joining two sentences",
+        "I called, but she was out."
+       ],
+       [
+        "INTRO",
+        "After an opening word or phrase",
+        "After work, we met."
+       ],
+       [
+        "EXTRA",
+        "Around extra information",
+        "My boss, Ms. Ali, agreed."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The Lift-it-out test",
+   "blocks": [
+    {
+     "p": "Is the information **EXTRA**? Lift it out. If the sentence still makes sense, put commas around it."
+    },
+    {
+     "strong": "Doha, the capital of Qatar, is on the coast.",
+     "label": "extra: commas"
+    },
+    {
+     "weak": "The workers, who arrived late, missed the meeting.",
+     "label": "needed: no commas",
+     "note": "If only the late workers missed it, the clause is needed. Do not use commas."
+    }
+   ]
+  },
+  {
+   "h": "Two comma nevers",
+   "blocks": [
+    {
+     "mistake": "**Never** put a comma between a subject and its verb.\n~~The new manager, starts on Sunday.~~"
+    },
+    {
+     "mistake": "**Never** join two sentences with only a comma (a comma splice).\n~~The bus was late, I walked.~~"
+    }
+   ]
+  },
+  {
+   "h": "Apostrophes: own or missing",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Job",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Owning (one)",
+        "the driver's seat"
+       ],
+       [
+        "Owning (more than one, ends in s)",
+        "the drivers' room"
+       ],
+       [
+        "Owning (more than one, no s)",
+        "the children's books"
+       ],
+       [
+        "Missing letters",
+        "do not → don't · it is → it's"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Plurals do **not** take an apostrophe: two cars, not ~~two car's~~."
+    }
+   ]
+  },
+  {
+   "h": "The OF flip",
+   "blocks": [
+    {
+     "p": "Not sure where the apostrophe goes? Flip it with **of**."
+    },
+    {
+     "flow": [
+      "the room of the nurses",
+      "the nurses' room"
+     ]
+    },
+    {
+     "flow": [
+      "the bag of the woman",
+      "the woman's bag"
+     ]
+    },
+    {
+     "tip": "Write the owner. Then add 's, or only ' if the owner is plural and already ends in s."
+    }
+   ]
+  },
+  {
+   "h": "its or it's?",
+   "blocks": [
+    {
+     "p": "Say **it is** or **it has**. If that works, write **it's**. If not, write **its**."
+    },
+    {
+     "strong": "It's raining. (It is raining.)",
+     "label": "it's"
+    },
+    {
+     "strong": "The company changed its name.",
+     "label": "its"
+    },
+    {
+     "remember": "**its** is like his and her: no apostrophe."
+    }
+   ]
+  },
+  {
+   "h": "Words that sound the same",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Test",
+       "Example"
+      ],
+      "rows": [
+       [
+        "they're",
+        "= they are",
+        "They're ready."
+       ],
+       [
+        "their",
+        "owning",
+        "their car"
+       ],
+       [
+        "there",
+        "a place (here / there)",
+        "Sit there."
+       ],
+       [
+        "you're / your",
+        "you are / owning",
+        "You're late with your report."
+       ],
+       [
+        "who's / whose",
+        "who is / owning",
+        "Whose phone is this?"
+       ],
+       [
+        "than / then",
+        "compare / time",
+        "taller than · then we left"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Semicolon or colon?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Mark",
+       "Think of it as",
+       "Example"
+      ],
+      "rows": [
+       [
+        "; semicolon",
+        "a soft period: two full sentences",
+        "The shop closed; the staff went home."
+       ],
+       [
+        ": colon",
+        "a drumroll: here it comes",
+        "Bring three things: a pen, your ID and water."
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Before a colon, you need a full sentence. ~~We need: pens and paper.~~"
+    }
+   ]
+  },
+  {
+   "h": "Capitals: names, not types",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Capital (a name)",
+       "No capital (a type)"
+      ],
+      "rows": [
+       [
+        "Hamad Medical Corporation",
+        "a hospital"
+       ],
+       [
+        "Lake Victoria",
+        "a lake"
+       ],
+       [
+        "Ramadan, Monday, May",
+        "spring, summer"
+       ],
+       [
+        "Manager Ali (as a name)",
+        "the manager"
+       ],
+       [
+        "English, Arabic",
+        "history, science"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Transition words",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Purpose",
+       "Words"
+      ],
+      "rows": [
+       [
+        "Add",
+        "also, in addition, furthermore"
+       ],
+       [
+        "Contrast",
+        "however, on the other hand"
+       ],
+       [
+        "Result",
+        "therefore, as a result"
+       ]
+      ]
+     }
+    },
+    {
+     "strong": "The bus was late; however, we arrived on time.",
+     "label": "semicolon before, comma after"
+    }
+   ]
+  },
+  {
+   "h": "Keep it formal",
+   "blocks": [
+    {
+     "weak": "The plan is kinda bad and the boss gotta fix it ASAP.",
+     "label": "informal"
+    },
+    {
+     "strong": "The plan has serious problems, and the manager should correct them quickly.",
+     "label": "formal"
+    },
+    {
+     "tip": "No slang, no texting short forms, no “you guys”."
+    }
+   ]
+  },
+  {
+   "h": "How the GED tests this",
+   "blocks": [
+    {
+     "p": "You read an email, letter or article. Some sentences have a drop-down list. One option is correct."
+    },
+    {
+     "steps": [
+      "Read the **whole** sentence, not only the box.",
+      "Say each option in your head.",
+      "Ask: which **rule** is this? (comma job, apostrophe, its/it's…)",
+      "Choose. Then read the sentence again with your answer."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common traps",
+   "blocks": [
+    {
+     "mistake": "A comma before every **and**. Use it only when **and** joins two full sentences or ends a list."
+    },
+    {
+     "mistake": "An apostrophe in every word that ends in **s**: ~~The meeting's start at 9.~~"
+    },
+    {
+     "mistake": "A capital for every important word: ~~the Company~~ when it is not a name."
+    }
+   ]
+  },
+  {
+   "h": "Try one",
+   "blocks": [
+    {
+     "passage": "Our team has worked hard this year. {0} results are better than last year's.",
+     "title": "Email"
+    },
+    {
+     "question": "Which word fits? Their · There · They're"
+    },
+    {
+     "p": "**Answer:** Their. The results belong to the team members (owning)."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "**Commas:** LIST, JOIN, INTRO, EXTRA. **Apostrophes:** own or missing. **its** = owning, **it's** = it is. **;** soft period. **:** drumroll."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Extra practice",
+      "Checklist"
+     ]
+    },
+    {
+     "remember": "Name the rule before you choose the answer."
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 7: Understanding the Extended Response."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Why small marks matter",
+   "blocks": [
+    {
+     "p": "On the RLA test, punctuation and word choice are tested with **drop-down** lists inside short texts. In the essay, Trait 3 checks clear, correct English. Small marks change meaning."
+    },
+    {
+     "weak": "Let's eat Grandma.",
+     "label": "missing comma",
+     "note": "Without the comma, the sentence says we will eat Grandma."
+    },
+    {
+     "strong": "Let's eat, Grandma.",
+     "label": "comma",
+     "note": "Now we are talking to Grandma."
+    }
+   ]
+  },
+  {
+   "h": "1 · The four comma jobs",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Job",
+       "Rule",
+       "Example"
+      ],
+      "rows": [
+       [
+        "LIST",
+        "Between three or more items",
+        "We need gloves, masks, and bags."
+       ],
+       [
+        "JOIN",
+        "Before FANBOYS (for, and, nor, but, or, yet, so) that joins two full sentences",
+        "The office was closed, so we went home."
+       ],
+       [
+        "INTRO",
+        "After an opening word, phrase or waiting-word clause",
+        "However, the price rose. · When the rain stopped, we left."
+       ],
+       [
+        "EXTRA",
+        "Around information you can lift out",
+        "Mr. Saleh, our trainer, is from Jordan."
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "The comma before **and** at the end of a list is optional (eggs, rice, and milk · eggs, rice and milk). Choose one style and keep it."
+    },
+    {
+     "p": "**The Lift-it-out test:** lift out the words. If the sentence still makes sense and keeps its meaning, the words are extra. Put commas around them."
+    },
+    {
+     "strong": "The report, which took two weeks, is finished.",
+     "label": "extra"
+    },
+    {
+     "strong": "Students who miss two classes must see the teacher.",
+     "label": "needed",
+     "note": "Which students? Only the ones who miss classes. The words are needed, so there are no commas."
+    },
+    {
+     "mistake": "**Two nevers.** Never put a comma between a subject and its verb (~~The new rule, starts today.~~). Never join two sentences with only a comma (~~I was tired, I went to bed.~~)."
+    }
+   ]
+  },
+  {
+   "h": "2 · Apostrophes: own or missing",
+   "blocks": [
+    {
+     "p": "An apostrophe has two jobs only: it shows **owning**, or it shows **missing letters**."
+    },
+    {
+     "table": {
+      "head": [
+       "Owner",
+       "Add",
+       "Example"
+      ],
+      "rows": [
+       [
+        "one person or thing",
+        "'s",
+        "the manager's office"
+       ],
+       [
+        "more than one, ends in s",
+        "'",
+        "the managers' offices"
+       ],
+       [
+        "more than one, no s",
+        "'s",
+        "the women's team, the children's room"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**The OF flip:** turn it around with *of*. “The office of the managers” → the owner is *managers* → **the managers' office**."
+    },
+    {
+     "table": {
+      "head": [
+       "Long form",
+       "Short form"
+      ],
+      "rows": [
+       [
+        "do not",
+        "don't"
+       ],
+       [
+        "it is / it has",
+        "it's"
+       ],
+       [
+        "they are",
+        "they're"
+       ],
+       [
+        "we will",
+        "we'll"
+       ],
+       [
+        "cannot",
+        "can't"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "No apostrophe for a simple plural: ~~The employee's arrived early.~~ → The employees arrived early."
+    },
+    {
+     "tip": "In the essay, use full forms (do not, cannot). Short forms are less formal."
+    }
+   ]
+  },
+  {
+   "h": "3 · Words that sound the same",
+   "blocks": [
+    {
+     "p": "Use a **test** for each pair. Say the long form in the sentence."
+    },
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Test",
+       "Example"
+      ],
+      "rows": [
+       [
+        "it's / its",
+        "it is or it has / owning",
+        "It's late. · The team lost its match."
+       ],
+       [
+        "they're / their / there",
+        "they are / owning / a place",
+        "They're here with their bags over there."
+       ],
+       [
+        "you're / your",
+        "you are / owning",
+        "You're right about your plan."
+       ],
+       [
+        "who's / whose",
+        "who is / owning",
+        "Who's calling? · Whose turn is it?"
+       ],
+       [
+        "than / then",
+        "comparing / time",
+        "more than ten · first this, then that"
+       ],
+       [
+        "affect / effect",
+        "verb (to change) / noun (the result)",
+        "Noise affects sleep. · The effect was clear."
+       ],
+       [
+        "to / too / two",
+        "direction / also, very / 2",
+        "too late to go with two friends"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "**its** has no apostrophe, like **his** and **hers**."
+    }
+   ]
+  },
+  {
+   "h": "4 · Semicolons and colons",
+   "blocks": [
+    {
+     "p": "**Semicolon (;) = a soft period.** It joins two full sentences that are closely related. Both sides must be full sentences."
+    },
+    {
+     "strong": "The clinic opens at seven; the doctors arrive at eight.",
+     "label": "semicolon"
+    },
+    {
+     "p": "**Colon (:) = a drumroll.** A full sentence comes first. Then the colon announces a list, an example or an explanation."
+    },
+    {
+     "strong": "The job has one problem: the hours are long.",
+     "label": "colon"
+    },
+    {
+     "weak": "The kit includes: a torch, a map and water.",
+     "label": "wrong colon",
+     "note": "“The kit includes” is not a full sentence. Remove the colon."
+    },
+    {
+     "strong": "The bus was full; however, the driver let us on.",
+     "label": "transition",
+     "note": "With however, therefore or as a result between two sentences: semicolon before, comma after."
+    }
+   ]
+  },
+  {
+   "h": "5 · Capitals: names, not types",
+   "blocks": [
+    {
+     "p": "Capitals go on **names** of particular people, places, organizations, days, months, holidays, languages and nationalities. A general **type** has no capital."
+    },
+    {
+     "table": {
+      "head": [
+       "Name (capital)",
+       "Type (no capital)"
+      ],
+      "rows": [
+       [
+        "Qatar University",
+        "a university"
+       ],
+       [
+        "Corniche Street",
+        "the street"
+       ],
+       [
+        "Dr. Patel",
+        "the doctor"
+       ],
+       [
+        "Eid al-Fitr, Friday, July",
+        "a holiday, the weekend, summer"
+       ],
+       [
+        "the Ministry of Public Health",
+        "a government ministry"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "~~Our Company hired three new Engineers.~~ → Our company hired three new engineers."
+    }
+   ]
+  },
+  {
+   "h": "6 · Formal language and transitions",
+   "blocks": [
+    {
+     "p": "GED texts and your essay use **formal English**. Avoid slang, texting forms and very casual words."
+    },
+    {
+     "table": {
+      "head": [
+       "Informal",
+       "Formal"
+      ],
+      "rows": [
+       [
+        "a lot of",
+        "many / much"
+       ],
+       [
+        "kids",
+        "children"
+       ],
+       [
+        "gonna, wanna",
+        "going to, want to"
+       ],
+       [
+        "stuff, things",
+        "information, items, details"
+       ],
+       [
+        "really bad",
+        "harmful, serious"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Transitions** show how ideas connect. Choose the one that matches the meaning."
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Transitions"
+      ],
+      "rows": [
+       [
+        "add an idea",
+        "also, in addition, furthermore"
+       ],
+       [
+        "show a contrast",
+        "however, on the other hand, even so"
+       ],
+       [
+        "show a result",
+        "therefore, as a result, consequently"
+       ],
+       [
+        "give an example",
+        "for example, for instance"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Choosing a transition that does not fit: ~~It rained; therefore, we enjoyed the sunshine.~~ The ideas contrast, so use **however**."
+    }
+   ]
+  },
+  {
+   "h": "7 · How to answer an editing question",
+   "blocks": [
+    {
+     "steps": [
+      "Read the whole sentence, and the sentence before it.",
+      "Name the rule: comma job? apostrophe? its/it's? capital? transition?",
+      "Try each option in the sentence.",
+      "Choose, then read the sentence again with your answer."
+     ]
+    },
+    {
+     "remember": "If two options look correct, the shorter, clearer one is usually right. Do not add commas “to be safe”."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "comma",
+   "a mark (,) that shows a small pause and separates parts of a sentence"
+  ],
+  [
+   "FANBOYS",
+   "for, and, nor, but, or, yet, so: words that join two sentences after a comma"
+  ],
+  [
+   "comma splice",
+   "two full sentences joined with only a comma (a mistake)"
+  ],
+  [
+   "extra information",
+   "words you can lift out of a sentence without changing its main meaning"
+  ],
+  [
+   "apostrophe",
+   "a mark (') that shows owning or missing letters"
+  ],
+  [
+   "possessive",
+   "a word that shows who owns something (the driver's seat)"
+  ],
+  [
+   "contraction",
+   "a short form with missing letters (don't, it's)"
+  ],
+  [
+   "homophones",
+   "words that sound the same but have different meanings (their, there, they're)"
+  ],
+  [
+   "semicolon",
+   "a mark (;) that joins two closely related full sentences"
+  ],
+  [
+   "colon",
+   "a mark (:) after a full sentence that introduces a list or explanation"
+  ],
+  [
+   "proper noun",
+   "the name of a particular person, place or thing; it starts with a capital"
+  ],
+  [
+   "transition",
+   "a word or phrase that connects ideas (however, therefore)"
+  ],
+  [
+   "formal language",
+   "careful, serious English with no slang, used in tests and at work"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Commas",
+   "type": "drag",
+   "q": "Which comma job is each sentence using?",
+   "items": [
+    "We bought rice, beans, and oil.",
+    "The shop was open, so we went in.",
+    "After lunch, we started again.",
+    "Ms. Noor, the head nurse, called."
+   ],
+   "targets": [
+    "LIST",
+    "JOIN",
+    "INTRO",
+    "EXTRA"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Three items = LIST. FANBOYS joining two sentences = JOIN. An opening phrase = INTRO. Words you can lift out = EXTRA."
+  },
+  {
+   "level": "easy",
+   "skill": "Apostrophes",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The two car's were parked outside.",
+    "The two cars' were parked outside.",
+    "The two car were parked outside.",
+    "The two cars were parked outside."
+   ],
+   "answer": 3,
+   "why": "“Cars” is a simple plural. Nothing is owned and no letters are missing, so there is no apostrophe."
+  },
+  {
+   "level": "easy",
+   "skill": "its / it's",
+   "type": "dropdown",
+   "q": "Choose the correct word.",
+   "text": "{0} a good company, and {1} staff are friendly.",
+   "blanks": [
+    {
+     "options": [
+      "It's",
+      "Its"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "it's",
+      "its"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "First box: “It is a good company” works, so “It's”. Second box: “it is staff” does not work. The staff belong to the company, so “its”."
+  },
+  {
+   "level": "easy",
+   "skill": "Homophones",
+   "type": "dropdown",
+   "q": "Choose the correct word.",
+   "text": "The students left {0} books on the table over {1}.",
+   "blanks": [
+    {
+     "options": [
+      "their",
+      "there",
+      "they're"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "their",
+      "there",
+      "they're"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "The books belong to the students: “their”. “Over there” is a place: “there”."
+  },
+  {
+   "level": "easy",
+   "skill": "Capitals",
+   "type": "hotspot",
+   "q": "Tap the sentence with a capital letter mistake.",
+   "sentences": [
+    "We visited Doha in December.",
+    "My sister studies English and history.",
+    "The Hospital is near the park.",
+    "Dr. Khan works on Mondays."
+   ],
+   "answer": 2,
+   "why": "“The hospital” is a type, not a name. It needs a small h. Doha, December, English, Dr. Khan and Mondays are names."
+  },
+  {
+   "level": "guided",
+   "skill": "Commas",
+   "type": "mc",
+   "q": "Lift-it-out test: which sentence needs commas around the underlined idea “our new driver”?",
+   "options": [
+    "Our new driver is from Nepal.",
+    "Ravi our new driver is from Nepal.",
+    "I met our new driver.",
+    "The bus has our new driver."
+   ],
+   "answer": 1,
+   "why": "In B, you can lift out “our new driver” and the sentence still works: “Ravi is from Nepal.” So it is extra: Ravi, our new driver, is from Nepal."
+  },
+  {
+   "level": "guided",
+   "skill": "Commas",
+   "type": "mc",
+   "q": "Which sentence breaks a comma never?",
+   "options": [
+    "The team won, and they got a prize.",
+    "When the team won, they got a prize.",
+    "The team that won, will get a prize.",
+    "The team won the prize, a silver cup."
+   ],
+   "answer": 2,
+   "why": "“The team that won” is the subject and “will get” is the verb. Never put a comma between a subject and its verb."
+  },
+  {
+   "level": "guided",
+   "skill": "Apostrophes",
+   "type": "dropdown",
+   "q": "Use the OF flip. Choose the correct form.",
+   "text": "The room of the teachers is upstairs. → The {0} room is upstairs.",
+   "blanks": [
+    {
+     "options": [
+      "teacher's",
+      "teachers'",
+      "teachers's",
+      "teachers"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "The owner is “teachers” (more than one, ends in s). Add only an apostrophe: teachers'."
+  },
+  {
+   "level": "guided",
+   "skill": "Semicolons and colons",
+   "type": "dropdown",
+   "q": "Choose the correct punctuation.",
+   "text": "The meeting is cancelled{0} the manager is ill. Please bring one thing tomorrow{1} the signed form.",
+   "blanks": [
+    {
+     "options": [
+      ";",
+      ":",
+      ","
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      ";",
+      ":",
+      ","
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "First: two full sentences that are closely related, so a semicolon (a soft period). A comma would make a comma splice. Second: a full sentence, then the thing it announces, so a colon (a drumroll)."
+  },
+  {
+   "level": "guided",
+   "skill": "Transitions",
+   "type": "dropdown",
+   "q": "Choose the transition that fits the meaning.",
+   "text": "The training was free. {0}, only six people came.",
+   "blanks": [
+    {
+     "options": [
+      "Therefore",
+      "However",
+      "For example",
+      "In addition"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Free training should bring many people, but only six came. That is a contrast: “However”."
+  },
+  {
+   "level": "application",
+   "skill": "Homophones",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Your going to need you're passport.",
+    "You're going to need your passport.",
+    "You're going to need you're passport.",
+    "Your going to need your passport."
+   ],
+   "answer": 1,
+   "why": "“You are going” = you're. The passport belongs to you = your."
+  },
+  {
+   "level": "application",
+   "skill": "Formal language",
+   "type": "mc",
+   "q": "Which sentence is best for a formal report?",
+   "options": [
+    "Lots of workers were super unhappy with the new hours.",
+    "Many workers were unhappy with the new hours.",
+    "Tons of workers hated the new hours, honestly.",
+    "Workers were like, really unhappy with the hours."
+   ],
+   "answer": 1,
+   "why": "B is clear and formal. “Lots of”, “super”, “tons”, “honestly” and “like” are informal."
+  },
+  {
+   "level": "application",
+   "skill": "Capitals",
+   "type": "dropdown",
+   "q": "Choose the correct capitals.",
+   "text": "Next {0}, the {1} will visit our school.",
+   "blanks": [
+    {
+     "options": [
+      "Summer",
+      "summer"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "Minister of Education",
+      "minister of education",
+      "Minister of education"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "Seasons are not names, so “summer”. “Minister of Education” is the title of one particular office, so it has capitals (“of” stays small)."
+  },
+  {
+   "level": "application",
+   "skill": "Apostrophes",
+   "type": "hotspot",
+   "ptitle": "Notice",
+   "q": "Tap the sentence with an apostrophe mistake.",
+   "sentences": [
+    "The children's library opens at nine.",
+    "Visitors' bags must stay at the desk.",
+    "The library's café is on the first floor.",
+    "All book's must be returned in two weeks."
+   ],
+   "answer": 3,
+   "why": "“Books” is a simple plural with nothing owned. It needs no apostrophe. The other three show owning correctly."
+  },
+  {
+   "level": "application",
+   "skill": "Commas",
+   "type": "dropdown",
+   "q": "Choose the correct punctuation.",
+   "text": "The store opens at eight{0} but the pharmacy opens at nine.",
+   "blanks": [
+    {
+     "options": [
+      ",",
+      ";",
+      ":",
+      "(no mark)"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "“The store opens at eight” and “the pharmacy opens at nine” are two full sentences joined by “but” (FANBOYS). Use a comma before “but” (JOIN)."
+  },
+  {
+   "level": "challenge",
+   "skill": "Commas",
+   "ptitle": "Email",
+   "type": "dropdown",
+   "passage": "Dear staff,\n\nFrom Sunday, the main gate will close at 6 p.m. Staff who work late must use the north gate. Mr. Idris, the security manager, will give out the new passes.",
+   "q": "Read the email. Then complete the explanation.",
+   "text": "“Staff who work late” has no commas because the words are {0}. “the security manager” has commas because the words are {1}.",
+   "blanks": [
+    {
+     "options": [
+      "needed: they tell us which staff",
+      "extra: we can lift them out",
+      "a list"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "needed: they tell us which man",
+      "extra: we can lift them out",
+      "an introduction"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Only the staff who work late use the north gate, so the words are needed (no commas). “Mr. Idris will give out the new passes” still works without “the security manager”, so it is extra (commas)."
+  },
+  {
+   "level": "challenge",
+   "skill": "Semicolons and colons",
+   "type": "mc",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "The results were clear; sales rose by 20%.",
+    "The results were: clear and positive.",
+    "The results were clear, sales rose by 20%.",
+    "The results; were clear."
+   ],
+   "answer": 0,
+   "why": "A has two full sentences joined by a semicolon. B puts a colon after an incomplete sentence. C is a comma splice. D splits the subject from its verb."
+  },
+  {
+   "level": "challenge",
+   "skill": "Transitions",
+   "type": "dropdown",
+   "q": "Choose the correct transition and punctuation.",
+   "text": "The pilot program cut waiting times{0} the city will expand it next year.",
+   "blanks": [
+    {
+     "options": [
+      ", therefore",
+      "; therefore,",
+      "; however,",
+      ": for example"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "The second idea is a result of the first, so “therefore”. Between two full sentences, use a semicolon before it and a comma after it."
+  },
+  {
+   "level": "challenge",
+   "skill": "Homophones",
+   "type": "hotspot",
+   "ptitle": "Letter",
+   "q": "Tap the sentence with the wrong word.",
+   "sentences": [
+    "The new rules will affect every driver.",
+    "Whose responsible for the parking passes?",
+    "The effect of the change was clear in a week.",
+    "Fewer cars were parked there than before."
+   ],
+   "answer": 1,
+   "why": "“Who is responsible” = who's. “Whose” shows owning. The other sentences use affect (verb), effect (noun), there and than correctly."
+  },
+  {
+   "level": "challenge",
+   "skill": "its / it's",
+   "type": "drag",
+   "q": "Is each sentence correct or wrong?",
+   "items": [
+    "It's been a long week.",
+    "The school changed it's timetable.",
+    "The dog hurt its paw.",
+    "Its time to leave."
+   ],
+   "targets": [
+    "Correct",
+    "Wrong"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "“It has been” = It's (correct). “It is timetable” does not work, so it should be “its”. “Its paw” is owning (correct). “It is time” = It's, so “Its time” is wrong."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Commas",
+   "type": "dropdown",
+   "ptitle": "Email",
+   "q": "Read the email. Choose the option that correctly completes each sentence.",
+   "text": "Dear Ms. Farah,\n\nThank you for your interest in the evening course{0} I am happy to send you the details.",
+   "blanks": [
+    {
+     "options": [
+      ", ",
+      ". ",
+      " "
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "dropdown",
+   "q": "Continue the email.",
+   "text": "Classes meet on Sunday{0} Tuesday{1} and Thursday from 6 to 8 p.m.",
+   "blanks": [
+    {
+     "options": [
+      ",",
+      " and",
+      ";"
+     ]
+    },
+    {
+     "options": [
+      ",",
+      ";",
+      ":"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Apostrophes",
+   "type": "dropdown",
+   "q": "Continue the email.",
+   "text": "The {0} room is on the second floor of the main building.",
+   "blanks": [
+    {
+     "options": [
+      "students",
+      "student's",
+      "students'",
+      "students's"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "its / it's",
+   "type": "dropdown",
+   "q": "Continue the email.",
+   "text": "The centre has its own car park, and {0} free for all learners.",
+   "blanks": [
+    {
+     "options": [
+      "it's",
+      "its",
+      "its'"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Semicolons and colons",
+   "type": "dropdown",
+   "q": "Continue the email.",
+   "text": "Please bring three things to the first class{0} a photo, a copy of your ID and the signed form.",
+   "blanks": [
+    {
+     "options": [
+      ":",
+      ";",
+      ","
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "dropdown",
+   "q": "Continue the email.",
+   "text": "Mr. Joseph{0} our course leader{1} will meet you at the front desk.",
+   "blanks": [
+    {
+     "options": [
+      ",",
+      "(no mark)",
+      ";"
+     ]
+    },
+    {
+     "options": [
+      ",",
+      "(no mark)",
+      ";"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Formal language",
+   "type": "dropdown",
+   "q": "Finish the email.",
+   "text": "{0}\n\nKind regards,\nAmal Haddad",
+   "blanks": [
+    {
+     "options": [
+      "Hit me up if you've got questions!",
+      "Please contact me if you have any questions.",
+      "Text me with any stuff u need."
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Apostrophes",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The womens' team won the final.",
+    "The womens team won the final.",
+    "The women's team won the final.",
+    "The woman's' team won the final."
+   ]
+  },
+  {
+   "skill": "Apostrophes",
+   "type": "mc",
+   "q": "Use the OF flip. “The uniforms of the nurses” becomes:",
+   "options": [
+    "the nurse's uniforms",
+    "the nurses' uniforms",
+    "the nurses uniform's",
+    "the nurses's uniforms"
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "mc",
+   "q": "Which sentence has a comma splice?",
+   "options": [
+    "The road was closed, we turned back.",
+    "The road was closed, so we turned back.",
+    "The road was closed; we turned back.",
+    "Because the road was closed, we turned back."
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "mc",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "The manager, wants a report by Friday.",
+    "The manager wants a report, by Friday.",
+    "The manager wants, a report by Friday.",
+    "The manager wants a report by Friday."
+   ]
+  },
+  {
+   "skill": "Homophones",
+   "type": "dropdown",
+   "q": "Choose the correct words.",
+   "text": "{0} the woman {1} car was stolen?",
+   "blanks": [
+    {
+     "options": [
+      "Who's",
+      "Whose"
+     ]
+    },
+    {
+     "options": [
+      "who's",
+      "whose"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Homophones",
+   "type": "dropdown",
+   "q": "Choose the correct words.",
+   "text": "The new phone is faster {0} the old one, but it costs {1} much.",
+   "blanks": [
+    {
+     "options": [
+      "then",
+      "than"
+     ]
+    },
+    {
+     "options": [
+      "to",
+      "too",
+      "two"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Homophones",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The heat effected the crops.",
+    "The heat had a big affect on the crops.",
+    "The heat affected the crops.",
+    "The heat effects were affect."
+   ]
+  },
+  {
+   "skill": "Capitals",
+   "type": "hotspot",
+   "q": "Tap the sentence with a capital letter mistake.",
+   "sentences": [
+    "Our office is closed for Eid al-Adha.",
+    "She works for the Ministry of Labour.",
+    "My Uncle lives near the river.",
+    "We speak Arabic and English at home."
+   ]
+  },
+  {
+   "skill": "Capitals",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "I start at a new Bank in September.",
+    "I start at a new bank in September.",
+    "I start at a new bank in september.",
+    "I start at a New Bank in September."
+   ]
+  },
+  {
+   "skill": "Semicolons and colons",
+   "type": "mc",
+   "q": "Which sentence uses a colon correctly?",
+   "options": [
+    "We need three things: chairs, tables and cups.",
+    "We need: chairs, tables and cups.",
+    "We: need chairs, tables and cups.",
+    "We need three things, chairs: tables and cups."
+   ]
+  },
+  {
+   "skill": "Semicolons and colons",
+   "type": "mc",
+   "q": "Which sentence uses a semicolon correctly?",
+   "options": [
+    "The flight was delayed; so we waited.",
+    "The flight; was delayed.",
+    "Because the flight was delayed; we waited.",
+    "The flight was delayed; we waited for three hours."
+   ]
+  },
+  {
+   "skill": "Transitions",
+   "type": "dropdown",
+   "q": "Choose the transition that fits.",
+   "text": "Many shops now offer delivery. {0}, the supermarket on our street delivers in one hour.",
+   "blanks": [
+    {
+     "options": [
+      "However",
+      "For example",
+      "As a result",
+      "On the other hand"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Transitions",
+   "type": "dropdown",
+   "q": "Choose the transition and punctuation.",
+   "text": "The factory added a night shift{0} it doubled its output.",
+   "blanks": [
+    {
+     "options": [
+      "; as a result,",
+      ", as a result",
+      "; however,",
+      ": for instance"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Formal language",
+   "type": "mc",
+   "q": "Which sentence is most formal?",
+   "options": [
+    "The new policy is gonna help a lot of kids.",
+    "The new policy is awesome for kids.",
+    "The new policy will help many children.",
+    "This new policy thing helps kids tons."
+   ]
+  },
+  {
+   "skill": "its / it's",
+   "type": "drag",
+   "q": "Sort the sentences.",
+   "items": [
+    "The bank lowered its fees.",
+    "It's important to save money.",
+    "The bank lowered it's fees.",
+    "Its important to save money."
+   ],
+   "targets": [
+    "Correct",
+    "Wrong"
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "drag",
+   "q": "Which comma job is each sentence using?",
+   "items": [
+    "Yesterday, the lift broke.",
+    "Bring water, snacks, and a hat.",
+    "Amir, my neighbour, fixed it.",
+    "It rained, yet we played."
+   ],
+   "targets": [
+    "LIST",
+    "JOIN",
+    "INTRO",
+    "EXTRA"
+   ]
+  },
+  {
+   "skill": "Apostrophes",
+   "type": "drag",
+   "q": "What job does the apostrophe do in each phrase?",
+   "items": [
+    "the driver's licence",
+    "we don't know",
+    "the girls' school",
+    "they'll arrive"
+   ],
+   "targets": [
+    "Owning",
+    "Missing letters"
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "dropdown",
+   "ptitle": "Article",
+   "passage": "Late Buses Hurt Workers\n(1) Every morning, hundreds of workers wait at the stop on Market Road. (2) The number 12 bus is often twenty minutes late. (3) Workers who depend on it arrive late and lose pay. (4) The transport office, which manages the route, has promised a review.",
+   "q": "Read the article. Why are there commas around “which manages the route” in sentence 4?",
+   "text": "The commas are there because the words are {0}.",
+   "blanks": [
+    {
+     "options": [
+      "a list of three items",
+      "extra: the sentence still works without them",
+      "joining two sentences with FANBOYS"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "mc",
+   "again": true,
+   "q": "Why does sentence 3 have no commas around “who depend on it”?",
+   "options": [
+    "The words are extra.",
+    "The words tell us which workers lose pay, so they are needed.",
+    "The words start the sentence.",
+    "Commas are never used with “who”."
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "mc",
+   "again": true,
+   "q": "Why is there a comma after “Every morning” in sentence 1?",
+   "options": [
+    "LIST",
+    "JOIN",
+    "INTRO",
+    "EXTRA"
+   ]
+  },
+  {
+   "skill": "Apostrophes",
+   "type": "dropdown",
+   "again": true,
+   "q": "The writer adds a sentence. Choose the correct form.",
+   "text": "(5) The {0} complaints have been ignored for two years.",
+   "blanks": [
+    {
+     "options": [
+      "workers",
+      "worker's",
+      "workers'"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Semicolons and colons",
+   "type": "dropdown",
+   "again": true,
+   "q": "The writer adds another sentence. Choose the correct punctuation.",
+   "text": "(6) The solution is simple{0} add one more bus at peak time.",
+   "blanks": [
+    {
+     "options": [
+      ":",
+      ",",
+      "(no mark)"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Transitions",
+   "type": "dropdown",
+   "again": true,
+   "q": "Choose the transition for sentence 7.",
+   "text": "(7) The office says a new bus is too expensive. {0}, the lost hours cost workers far more.",
+   "blanks": [
+    {
+     "options": [
+      "Therefore",
+      "However",
+      "For example",
+      "Similarly"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Capitals",
+   "type": "hotspot",
+   "ptitle": "Notice",
+   "q": "Tap the sentence with a capital letter mistake.",
+   "sentences": [
+    "The clinic is open from Saturday to Thursday.",
+    "Patients should bring their health card.",
+    "Please speak to the Receptionist at the desk.",
+    "The clinic is part of Hamad Medical Corporation."
+   ]
+  },
+  {
+   "skill": "Homophones",
+   "type": "hotspot",
+   "ptitle": "Notice",
+   "q": "Tap the sentence with the wrong word.",
+   "sentences": [
+    "Visitors must sign in at the desk.",
+    "Please leave you're bags in the lockers.",
+    "Lockers are free for one day.",
+    "There is a café on the ground floor."
+   ]
+  },
+  {
+   "skill": "Apostrophes",
+   "type": "hotspot",
+   "ptitle": "Report",
+   "q": "Tap the sentence with an apostrophe mistake.",
+   "sentences": [
+    "The company's profits rose this year.",
+    "Our customers' feedback was positive.",
+    "The new product's sold out in a week.",
+    "The manager's plan worked well."
+   ]
+  },
+  {
+   "skill": "Formal language",
+   "type": "dropdown",
+   "ptitle": "Report",
+   "q": "Choose the most formal option.",
+   "text": "The survey showed that {0} customers were unhappy with the long wait.",
+   "blanks": [
+    {
+     "options": [
+      "a ton of",
+      "many",
+      "loads of",
+      "like, so many"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Commas",
+   "type": "mc",
+   "q": "Which sentence needs a comma?",
+   "options": [
+    "When the meeting ended we went home.",
+    "She called and left a message.",
+    "The tall man is my cousin.",
+    "We left early."
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "id": "5",
+   "short": "Supplement · Session 5",
+   "title": "Supplementary workbook · Session 5: Sentences",
+   "intro": "More practice with fragments, run-ons, comma splices, agreement, pronouns and tense. Use **S.C.A.N.**: Subject and verb · Complete · Agreement · Neat.",
+   "items": [
+    {
+     "level": "easy",
+     "skill": "Fragments",
+     "type": "drag",
+     "q": "Complete sentence or fragment?",
+     "items": [
+      "The shop opens at nine.",
+      "Because the bus was late.",
+      "Waiting outside the office.",
+      "We waited outside."
+     ],
+     "targets": [
+      "Complete sentence",
+      "Fragment"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "why": "A complete sentence has a subject, a verb and a complete thought. “Because…” needs a second half. “Waiting outside the office” has no subject and no main verb."
+    },
+    {
+     "level": "easy",
+     "skill": "Subject–verb agreement",
+     "type": "dropdown",
+     "q": "Choose the correct verb.",
+     "text": "Each of the workers {0} a uniform.",
+     "blanks": [
+      {
+       "options": [
+        "wear",
+        "wears",
+        "wearing"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "The subject is “Each” (one), not “workers”. One person wears."
+    },
+    {
+     "level": "easy",
+     "skill": "Run-ons",
+     "type": "mc",
+     "q": "Which sentence is correct?",
+     "options": [
+      "The lift broke we took the stairs.",
+      "The lift broke, we took the stairs.",
+      "The lift broke, so we took the stairs.",
+      "The lift broke so, we took the stairs."
+     ],
+     "answer": 2,
+     "why": "C joins two sentences with a comma and FANBOYS. A is a run-on and B is a comma splice. D puts the comma after “so”."
+    },
+    {
+     "level": "easy",
+     "skill": "Verb tense",
+     "type": "dropdown",
+     "q": "Keep the same time.",
+     "text": "Last week, the team finished the project and {0} it to the client.",
+     "blanks": [
+      {
+       "options": [
+        "sends",
+        "sent",
+        "will send"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "“Last week” and “finished” are past, so “sent”."
+    },
+    {
+     "level": "guided",
+     "skill": "Fragments",
+     "type": "mc",
+     "q": "How can you fix “While the manager was away.”?",
+     "options": [
+      "While the manager was away, the staff finished the order.",
+      "While, the manager was away.",
+      "The manager while was away.",
+      "While the manager was away and."
+     ],
+     "answer": 0,
+     "why": "“While” is a waiting word. The sentence needs a second half: “…, the staff finished the order.”"
+    },
+    {
+     "level": "guided",
+     "skill": "Pronouns",
+     "type": "mc",
+     "q": "Which sentence is correct?",
+     "options": [
+      "Me and Ali will open the shop.",
+      "Ali and I will open the shop.",
+      "Ali and me will open the shop.",
+      "Myself and Ali will open the shop."
+     ],
+     "answer": 1,
+     "why": "Cover “Ali and”: “I will open the shop.” So “Ali and I”."
+    },
+    {
+     "level": "guided",
+     "skill": "Subject–verb agreement",
+     "type": "dropdown",
+     "q": "Find the real subject. Choose the verb.",
+     "text": "The box of old files {0} in the storeroom.",
+     "blanks": [
+      {
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": 0
+      }
+     ],
+     "why": "Cover “of old files”. The subject is “The box” (one), so “is”."
+    },
+    {
+     "level": "guided",
+     "skill": "Run-ons",
+     "type": "drag",
+     "q": "Each sentence fixes “It was hot we stayed inside.” Which fix is it?",
+     "items": [
+      "It was hot. We stayed inside.",
+      "It was hot; we stayed inside.",
+      "It was hot, so we stayed inside.",
+      "Because it was hot, we stayed inside."
+     ],
+     "targets": [
+      "Period",
+      "Semicolon",
+      "Comma + FANBOYS",
+      "Waiting word"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "why": "These are the four ways to fix a run-on."
+    },
+    {
+     "level": "application",
+     "skill": "Parallel structure",
+     "type": "mc",
+     "q": "Which sentence is parallel?",
+     "options": [
+      "The job needs patience, care, and to be on time.",
+      "The job needs patience, care, and good timekeeping.",
+      "The job needs being patient, care, and on time.",
+      "The job needs patience, caring, and to keep time."
+     ],
+     "answer": 1,
+     "why": "B has three nouns in the list. The other lists mix different forms."
+    },
+    {
+     "level": "application",
+     "skill": "Modifiers",
+     "type": "mc",
+     "q": "Which sentence is clear?",
+     "options": [
+      "Walking to work, the rain started.",
+      "Walking to work, I felt the rain start.",
+      "The rain started walking to work.",
+      "Walking to work, it rained on me."
+     ],
+     "answer": 1,
+     "why": "The person walking must come right after the comma. In B, “I” was walking."
+    },
+    {
+     "level": "application",
+     "skill": "Pronouns",
+     "type": "dropdown",
+     "q": "Choose the clear pronoun.",
+     "text": "Every student must bring {0} own laptop.",
+     "blanks": [
+      {
+       "options": [
+        "their",
+        "his or her",
+        "its",
+        "our"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "“Every student” is one person. In formal GED editing, “his or her” agrees with a singular subject. “Its” is for things, and “our” changes the person."
+    },
+    {
+     "level": "application",
+     "skill": "Verb tense",
+     "type": "hotspot",
+     "ptitle": "Report",
+     "q": "Tap the sentence that changes tense by mistake.",
+     "sentences": [
+      "In 2023, the company opened two new branches.",
+      "It hired forty new staff.",
+      "Sales grow by 15% in the first year.",
+      "The owners were pleased with the results."
+     ],
+     "answer": 2,
+     "why": "The report is about 2023, so every verb is past. “Grow” should be “grew”."
+    },
+    {
+     "level": "challenge",
+     "skill": "Subject–verb agreement",
+     "type": "dropdown",
+     "ptitle": "Email",
+     "q": "Choose the correct verbs.",
+     "text": "Neither the manager nor the workers {0} happy with the plan. There {1} three problems with it.",
+     "blanks": [
+      {
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "With neither … nor, the verb agrees with the nearer subject: “the workers are”. With “There”, look after the verb: “three problems” (more than one), so “are”."
+    },
+    {
+     "level": "challenge",
+     "skill": "Fragments",
+     "type": "hotspot",
+     "ptitle": "Letter",
+     "q": "Tap the fragment.",
+     "sentences": [
+      "I am writing to complain about my order.",
+      "It arrived three days late.",
+      "Which was the second time this month.",
+      "Please refund the delivery fee."
+     ],
+     "answer": 2,
+     "why": "“Which was the second time this month” cannot stand alone. Join it to the sentence before: “It arrived three days late, which was the second time this month.”"
+    },
+    {
+     "level": "challenge",
+     "skill": "Run-ons",
+     "type": "dropdown",
+     "q": "Choose the correct way to join the ideas.",
+     "text": "The course is free{0} places are limited.",
+     "blanks": [
+      {
+       "options": [
+        ", however",
+        "; however,",
+        " however",
+        ", however,"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "“However” is not a FANBOYS word, so a comma alone makes a comma splice. Between two full sentences: semicolon before, comma after."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "short": "Supplement · Session 6",
+   "title": "Supplementary workbook · Session 6: Punctuation",
+   "intro": "More practice with commas, apostrophes, its/it's, sound-alike words, semicolons, colons, capitals and transitions. **Name the rule** before you choose.",
+   "items": [
+    {
+     "level": "easy",
+     "skill": "Commas",
+     "type": "mc",
+     "q": "Which sentence uses a LIST comma correctly?",
+     "options": [
+      "I need, eggs milk and bread.",
+      "I need eggs, milk, and bread.",
+      "I need eggs milk, and, bread.",
+      "I, need eggs milk and bread."
+     ],
+     "answer": 1,
+     "why": "Commas go between the items in a list of three or more."
+    },
+    {
+     "level": "easy",
+     "skill": "Apostrophes",
+     "type": "dropdown",
+     "q": "Choose the correct form.",
+     "text": "The {0} phone was on the desk. (one boss)",
+     "blanks": [
+      {
+       "options": [
+        "boss's",
+        "bosses'",
+        "boss"
+       ],
+       "answer": 0
+      }
+     ],
+     "why": "One owner: add 's. “The boss's phone.”"
+    },
+    {
+     "level": "easy",
+     "skill": "Homophones",
+     "type": "dropdown",
+     "q": "Choose the correct word.",
+     "text": "{0} going to the meeting after lunch.",
+     "blanks": [
+      {
+       "options": [
+        "Their",
+        "There",
+        "They're"
+       ],
+       "answer": 2
+      }
+     ],
+     "why": "“They are going” = They're."
+    },
+    {
+     "level": "easy",
+     "skill": "Capitals",
+     "type": "mc",
+     "q": "Which sentence is correct?",
+     "options": [
+      "We met on Friday at Qatar National Library.",
+      "We met on friday at Qatar National Library.",
+      "We met on Friday at qatar national library.",
+      "We met on Friday at the Library."
+     ],
+     "answer": 0,
+     "why": "Days and the names of particular places have capitals."
+    },
+    {
+     "level": "guided",
+     "skill": "Commas",
+     "type": "mc",
+     "q": "Lift-it-out test. Which sentence needs commas?",
+     "options": [
+      "The man who called is my uncle.",
+      "My uncle who lives in Al Khor called today.",
+      "People who exercise sleep better.",
+      "The car that broke down is mine."
+     ],
+     "answer": 1,
+     "why": "You have only one uncle in this sentence, and “who lives in Al Khor” is extra: “My uncle, who lives in Al Khor, called today.” In the others, the words tell us which person or thing."
+    },
+    {
+     "level": "guided",
+     "skill": "its / it's",
+     "type": "mc",
+     "q": "Which sentence is correct?",
+     "options": [
+      "The hotel raised it's prices.",
+      "Its been a busy day.",
+      "It's clear that the hotel raised its prices.",
+      "Its clear that the hotel raised it's prices."
+     ],
+     "answer": 2,
+     "why": "“It is clear” = It's. The prices belong to the hotel = its."
+    },
+    {
+     "level": "guided",
+     "skill": "Semicolons and colons",
+     "type": "dropdown",
+     "q": "Choose the correct mark.",
+     "text": "There is only one rule in the lab{0} wear your safety glasses.",
+     "blanks": [
+      {
+       "options": [
+        ":",
+        ";",
+        ","
+       ],
+       "answer": 0
+      }
+     ],
+     "why": "A full sentence, then the rule it announces. A colon is a drumroll."
+    },
+    {
+     "level": "guided",
+     "skill": "Transitions",
+     "type": "drag",
+     "q": "What does each transition do?",
+     "items": [
+      "however",
+      "therefore",
+      "for example",
+      "in addition"
+     ],
+     "targets": [
+      "Contrast",
+      "Result",
+      "Example",
+      "Add"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "why": "Match the transition to the meaning: contrast, result, example, add."
+    },
+    {
+     "level": "application",
+     "skill": "Apostrophes",
+     "type": "hotspot",
+     "q": "Tap the sentence with an apostrophe mistake.",
+     "sentences": [
+      "The men's changing room is closed.",
+      "We can't open the door.",
+      "The guard's are on duty at night.",
+      "The students' results came today."
+     ],
+     "answer": 2,
+     "why": "“Guards” is a simple plural. Nothing is owned, so there is no apostrophe."
+    },
+    {
+     "level": "application",
+     "skill": "Homophones",
+     "type": "dropdown",
+     "q": "Choose the correct words.",
+     "text": "The noise did not {0} my work. {1} it was finished.",
+     "blanks": [
+      {
+       "options": [
+        "affect",
+        "effect"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "Than",
+        "Then"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "“Affect” is the verb (to change). “Then” shows time."
+    },
+    {
+     "level": "application",
+     "skill": "Formal language",
+     "type": "dropdown",
+     "q": "Choose the formal word.",
+     "text": "The manager asked for more {0} about the accident.",
+     "blanks": [
+      {
+       "options": [
+        "stuff",
+        "information",
+        "things and stuff"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "“Information” is exact and formal. “Stuff” is informal."
+    },
+    {
+     "level": "application",
+     "skill": "Commas",
+     "type": "hotspot",
+     "q": "Tap the sentence with a comma mistake.",
+     "sentences": [
+      "After the storm, the roads were closed.",
+      "The driver, stopped at the red light.",
+      "We waited, but the bus did not come.",
+      "Mona, my colleague, gave me a lift."
+     ],
+     "answer": 1,
+     "why": "“The driver” is the subject and “stopped” is the verb. Never put a comma between them."
+    },
+    {
+     "level": "challenge",
+     "skill": "Semicolons and colons",
+     "type": "dropdown",
+     "ptitle": "Notice",
+     "q": "Choose the correct punctuation.",
+     "text": "The pool is closed for repairs{0} it will open again on Sunday. Swimmers may use the other pool{1} the one next to the gym.",
+     "blanks": [
+      {
+       "options": [
+        ";",
+        ":",
+        ","
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        ";",
+        ",",
+        ":"
+       ],
+       "answer": 1
+      }
+     ],
+     "why": "First: two full sentences, so a semicolon (a comma would be a splice). Second: “the one next to the gym” is extra information about the pool, so a comma."
+    },
+    {
+     "level": "challenge",
+     "skill": "Capitals",
+     "type": "drag",
+     "q": "Capital or no capital?",
+     "items": [
+      "the ministry of education (the name)",
+      "a ministry",
+      "ramadan",
+      "winter"
+     ],
+     "targets": [
+      "Capital",
+      "No capital"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "why": "Names of particular organizations and holidays have capitals: the Ministry of Education, Ramadan. A type (a ministry) and seasons (winter) do not."
+    },
+    {
+     "level": "challenge",
+     "skill": "Transitions",
+     "type": "dropdown",
+     "ptitle": "Report",
+     "q": "Choose the transition and punctuation.",
+     "text": "Online orders rose by 40%{0} the company hired ten new drivers.",
+     "blanks": [
+      {
+       "options": [
+        ", however",
+        "; however,",
+        "; as a result,",
+        ": for example"
+       ],
+       "answer": 2
+      }
+     ],
+     "why": "Hiring drivers is a result of more orders. Between two full sentences: semicolon, transition, comma."
+    }
+   ]
+  }
+ ],
+ "checklist": [
+  "name the four comma jobs: LIST, JOIN, INTRO, EXTRA",
+  "use the Lift-it-out test to decide on commas around extra information",
+  "avoid the two comma nevers",
+  "use an apostrophe for owning or for missing letters, and use the OF flip",
+  "choose its or it's, and their, there or they're",
+  "use a semicolon as a soft period and a colon as a drumroll",
+  "put capitals on names, not on types",
+  "choose a transition that matches the meaning and keep my writing formal"
+ ]
+}

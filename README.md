@@ -19,7 +19,9 @@ A learning website for GED® students. It is the sister site of *The English Aca
 1. **Reviewer** – the full explanation, with weak and strong examples, "Remember this", "Common mistake" and a glossary.
 2. **E-workbook** – easy → guided → application → challenge. After Submit, the student sees every answer with a short WHY, and a list of strong skills and skills to practise.
 3. **Short quiz** – 35 questions on the session's topic, in the GED pattern (passage sets; for RLA only the question types ged.com lists for RLA). Timed at 1.5 minutes per question (53 minutes; a teaching estimate, not an official GED rule). The clock keeps running if the student leaves, answers are kept on the phone, and the quiz is sent automatically when time ends. The student sees only the final score. Each attempt is saved in the grade book with the minutes used, blank answers and an **error log** (question number and skill for every wrong answer).
-4. **Checklist and badge.**
+4. **Essay (RLA Sessions 7–10)** – the Extended Response practice, on Ms. Maria's five article pairs (`rla/essays.json`, paragraphs numbered). Session 7: plan in four boxes. Session 8: one body paragraph, TELL · SHOW · PROVE · SHOW · PROVE · CLOSE, with sentence starters and live checks (framed quotations with paragraph numbers, an explanation for every quotation, no "I think"). Session 9: the full four paragraphs (target 400–450 words, Ms. Maria's practice target), then five revision questions and S.C.A.N. Session 10: one box, 45-minute clock, word count and the rubric beside it, no starters, sent when time ends. Drafts are kept on the phone. Sent essays go to the **Essays** tab; Ms. Maria marks the three traits (0–2 each) and a comment in the portal, and the student sees the marks on the essay page. Sending an essay is needed for the badge in those sessions.
+5. **Extra practice (Session 6)** – two optional supplementary workbooks, one for Session 5 (sentences) and one for Session 6 (punctuation), each with answers and WHY. Not needed for the badge.
+6. **Checklist and badge.**
 
 Question types: multiple choice, drag and drop (tap an item, then tap a box), drop-down, hot spot (select an area) and fill in the blank.
 
@@ -65,6 +67,7 @@ Until step 7 is done, the site runs in **preview**: no sign-in, work is saved on
 |---|---|---|
 | Teacher password | Only a salted hash, inside the Apps Script of the Google Sheet. Checked by the Sheet, never by the website. Five wrong tries lock the portal for 10 minutes. | No |
 | Access codes, student names, groups | The Students tab of the Google Sheet | No |
+| Student essays and marks | The Essays tab of the Google Sheet | No |
 | Quiz answer keys | The Quiz_Keys tab of the Google Sheet (imported from `quiz-keys.json`) | No |
 | Workbook answer keys | In `sessionNN.json`, because students see them after Submit | Yes (by design) |
 | Grade book web address | `config.js`. It does nothing without a valid access code or the teacher password. | Yes (safe) |

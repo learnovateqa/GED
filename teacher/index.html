@@ -34,6 +34,12 @@ td.det{white-space:normal;background:var(--soft);padding:14px}
 .ptabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
 .tsess{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0}
 .tsess.off{opacity:.6}
+.esm summary{display:block;cursor:pointer;min-height:44px;line-height:1.45}
+.etext{background:#fff;border:1.5px solid var(--line2);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.6;max-height:420px;overflow:auto;white-space:normal}
+.emark{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;align-items:end}
+.emark fieldset{border:1.5px solid var(--line2);border-radius:12px;padding:8px 12px;margin:0}
+.emark legend{font-weight:600;font-size:.9rem;padding:0 4px}
+.emark fieldset label{display:inline-flex;align-items:center;gap:4px;min-height:40px;margin-inline-end:14px;cursor:pointer}
 .ctimer{position:fixed;inset:0;z-index:300;background:var(--navy);color:#fff;display:grid;place-items:center;align-content:center;cursor:pointer;user-select:none}
 .ctimer .ct{font-size:min(34vw,40vh);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
 .ctimer .cs{font-size:1.2rem;opacity:.85}
@@ -160,12 +166,13 @@ body.signin .tlog{margin-top:3vh;margin-bottom:3vh}
   let view = location.hash === "#teach" ? "teach" : "results";
   function draw() {
     $("#out").hidden = false; document.body.classList.remove("signin");
-    const tabs = `<nav class="ptabs" aria-label="Teacher portal"><button type="button" data-v="teach" aria-pressed="${view === "teach"}">🎓 Teach</button><button type="button" data-v="results" aria-pressed="${view === "results"}">📊 Results</button><button type="button" data-v="manage" aria-pressed="${view === "manage"}">👤 Manage students</button></nav>`;
+    const tabs = `<nav class="ptabs" aria-label="Teacher portal"><button type="button" data-v="teach" aria-pressed="${view === "teach"}">🎓 Teach</button><button type="button" data-v="results" aria-pressed="${view === "results"}">📊 Results</button><button type="button" data-v="essays" aria-pressed="${view === "essays"}">✍️ Essays${(D.essays || []).filter(e => !e.marked).length ? ` <span class="pill">${(D.essays || []).filter(e => !e.marked).length}</span>` : ""}</button><button type="button" data-v="manage" aria-pressed="${view === "manage"}">👤 Manage students</button></nav>`;
     const hello = () => { const h = new Date().getHours(); return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening"; };
     const today = new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" });
     window.__pb = (icon, title, sub) => `<section class="pbanner"><span class="pbic" aria-hidden="true">${icon}</span><div><p class="eyebrow">${esc(hello())}, Ms. Maria · ${esc(today)}</p><h1>${esc(title)}</h1><p class="pbsub">${sub}</p></div></section>`;
     if (view === "manage") { manage(tabs); return; }
     if (view === "teach") { teach(tabs); return; }
+    if (view === "essays") { essays(tabs); return; }
     main.innerHTML = `${tabs}${__pb("📊", "Results", "Every student's sessions, workbooks, quiz attempts with error logs, and mock tests. Tap a student to see the details.")}
       <div class="kpi">
         <div class="pillar t-blue kp"><span aria-hidden="true">👥</span><small>STUDENTS</small><b>${D.students.filter(s => s.active).length}</b></div>
@@ -218,7 +225,7 @@ body.signin .tlog{margin-top:3vh;margin-bottom:3vh}
       $("#tList").innerHTML = C.sessions.map(s => {
         const ok = ready.includes(s.n), base = `../${tSubj}/#/session/${s.n}`;
         return `<div class="card tsess ${ok ? "" : "off"}"><div><b>Session ${s.n} · ${esc(s.title)}</b><br><span class="small muted">${esc(s.sub || "")}</span></div>
-          ${ok ? `<div class="row"><a class="btn sm primary" href="${base}/present">🖥️ Present slides</a><a class="btn sm" href="${base}/reviewer">📖 Reviewer</a><a class="btn sm" href="${base}/workbook">✏️ Workbook + answers</a><a class="btn sm" href="${base}/quiz">📝 Quiz + answers</a></div>` : `<span class="small muted">Not built yet</span>`}</div>`;
+          ${ok ? `<div class="row"><a class="btn sm primary" href="${base}/present">🖥️ Present slides</a><a class="btn sm" href="${base}/reviewer">📖 Reviewer</a><a class="btn sm" href="${base}/workbook">✏️ Workbook + answers</a><a class="btn sm" href="${base}/quiz">📝 Quiz + answers</a>${s.essay ? `<a class="btn sm" href="${base}/essay">✍️ Essay</a>` : ""}</div>` : `<span class="small muted">Not built yet</span>`}</div>`;
       }).join("");
     } catch (e) { $("#tList").innerHTML = `<p class="err">The sessions did not load. Check your internet.</p>`; }
   }
@@ -232,6 +239,29 @@ body.signin .tlog{margin-top:3vh;margin-bottom:3vh}
     el.onclick = e => { if (e.target.closest(".cx")) { clearInterval(iv); el.remove(); try { document.exitFullscreen && document.fullscreenElement && document.exitFullscreen(); } catch (x) {} return; } run = !run; last = Date.now(); draw(); };
     try { el.requestFullscreen && el.requestFullscreen().catch(() => {}); } catch (x) {}
     draw();
+  }
+  /* ---------- essays: read each response and mark the three traits (0, 1 or 2). The student sees the marks on the essay page. ---------- */
+  let eShow = "todo";
+  const TR = ["Evidence", "Organization", "English"];
+  const MODE = { plan: "Plan (4 boxes)", paragraph: "One paragraph", full: "Full essay", timed: "Timed 45 minutes" };
+  function essays(tabs) {
+    const all = (D.essays || []).slice().sort((a, b) => String(b.at).localeCompare(String(a.at))), list = all.filter(e => eShow === "all" || !e.marked);
+    const nm = c => { const s = D.students.find(x => x.code === c); return s ? s.name : c; };
+    main.innerHTML = `${tabs}${__pb("✍️", "Essays", "Read each extended-response practice and give 0, 1 or 2 points for each trait. Add a short comment. The student sees your marks on their essay page.")}
+      <div class="ptabs" role="group" aria-label="Which essays"><button type="button" data-e="todo" aria-pressed="${eShow === "todo"}">To mark (${all.filter(e => !e.marked).length})</button><button type="button" data-e="all" aria-pressed="${eShow === "all"}">All essays (${all.length})</button></div>
+      ${list.length ? list.map(e => `<details class="card esm" style="margin:10px 0" ${list.length === 1 ? "open" : ""}><summary><b>${esc(nm(e.code))}</b> · ${esc(e.subject)} Session ${esc(e.session)} · ${esc(MODE[e.mode] || e.mode)}<br><span class="small muted">${esc(new Date(e.at).toLocaleString())} · ${esc(e.practice)} · ${esc(e.words)} words${e.minutes ? " · " + esc(e.minutes) + " min" : ""}${e.marked ? ` · <b>marked ${esc(e.total)} / 6</b>` : " · not marked"}</span></summary>
+        <div class="etext en">${esc(e.text).replace(/\n/g, "<br>")}</div>
+        <form data-id="${esc(e.id)}" class="emark">${TR.map((t, i) => `<fieldset><legend>Trait ${i + 1} · ${esc(t)}</legend>${[0, 1, 2].map(v => `<label><input type="radio" name="t${i + 1}" value="${v}" ${String(e["t" + (i + 1)]) === String(v) && e.marked ? "checked" : ""} required> ${v}</label>`).join("")}</fieldset>`).join("")}
+          <label class="field" style="grid-column:1/-1"><span>Comment for the student (short and kind)</span><textarea name="c" rows="3" style="width:100%;border:1.5px solid var(--line2);border-radius:12px;padding:10px;font:inherit">${esc(e.comment || "")}</textarea></label>
+          <button class="btn primary" type="submit">${e.marked ? "Update the marks" : "Save the marks"}</button></form></details>`).join("") : `<div class="box t-green">✓ ${all.length ? "Every essay is marked." : "No essays yet. They appear here when students send them from Sessions 7 to 10."}</div>`}
+      <p class="small muted">The essays are also in the Essays tab of your Google Sheet.</p>`;
+    tabsWire();
+    main.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { eShow = b.dataset.e; essays(tabs); });
+    main.querySelectorAll(".emark").forEach(f => f.onsubmit = async ev => {
+      ev.preventDefault(); const b = f.querySelector("button[type=submit]"); b.disabled = true; b.innerHTML = '<span class="wait">Saving…</span>';
+      try { const r = await post({ action: "mark", id: f.dataset.id, t1: f.t1.value, t2: f.t2.value, t3: f.t3.value, comment: f.c.value }); if (!r.ok) throw new Error(r.error); await load(); toastT("Marks saved. The student can see them."); }
+      catch (e) { b.disabled = false; b.textContent = "Save the marks"; alert(MSG[e.message] || "It did not save. Check your internet and try again."); }
+    });
   }
   function tabsWire() { main.querySelectorAll(".ptabs [data-v]").forEach(b => b.onclick = () => { view = b.dataset.v; draw(); }); }
   /* ---------- manage students: add (codes are made by the grade book), edit, new code, stop ---------- */

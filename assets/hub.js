@@ -29,7 +29,7 @@
   const K = k => CFG.ID + ":" + who() + ":" + k;
   let state = store.get(K("state"), { s: {} });
   const ss = n => (state.s[n] = state.s[n] || {});
-  const partsDone = n => { const x = state.s[n] || {}; return { slides: !!x.sl, reviewer: !!x.rev, workbook: !!x.wb, quiz: !!(x.quiz && x.quiz.length), checklist: !!x.badge }; };
+  const partsDone = n => { const x = state.s[n] || {}; return { slides: !!x.sl, reviewer: !!x.rev, workbook: !!x.wb, quiz: !!(x.quiz && x.quiz.length), essay: !!(x.essays && x.essays.length), extra: !!(x.xwb && Object.keys(x.xwb).length), checklist: !!x.badge }; };
   const doneCount = () => Object.keys(state.s).filter(n => state.s[n].badge).length;
 
   /* Everything a student does is sent to Ms. Maria's grade book without a button.
@@ -104,7 +104,7 @@
     const out = { s: {} };
     new Set([...Object.keys(a.s), ...Object.keys(b.s)]).forEach(n => {
       const x = a.s[n] || {}, y = b.s[n] || {};
-      out.s[n] = { rev: x.rev || y.rev, wb: (x.wb && y.wb ? (x.wb.at > y.wb.at ? x.wb : y.wb) : x.wb || y.wb), quiz: (x.quiz || []).length >= (y.quiz || []).length ? x.quiz : y.quiz, check: x.check || y.check, badge: x.badge || y.badge };
+      out.s[n] = { sl: x.sl || y.sl, essays: (x.essays || []).length >= (y.essays || []).length ? x.essays : y.essays, xwb: Object.assign({}, y.xwb, x.xwb), rev: x.rev || y.rev, wb: (x.wb && y.wb ? (x.wb.at > y.wb.at ? x.wb : y.wb) : x.wb || y.wb), quiz: (x.quiz || []).length >= (y.quiz || []).length ? x.quiz : y.quiz, check: x.check || y.check, badge: x.badge || y.badge };
     });
     return out;
   }
@@ -295,7 +295,7 @@
   function pageSessions() { main.innerHTML = `${banner("🗂️", CFG.COURSE, t("sessions"), "Twelve sessions. Each one has slides, a reviewer, a workbook, a timed quiz and a checklist.", `<div class="row" style="margin-top:12px"><span class="chip">🏅 ${doneCount()} of ${CFG.SESSIONS} complete</span><span class="chip">📂 ${(COURSE.ready || []).length} open now</span></div>`)}${preview()}${sessionList()}`; }
 
   function stepsBar(n, cur) {
-    const d = partsDone(n), P = [...(LESSON[n] && (LESSON[n].slides || canvaFor(n)) ? [["slides", "🖥️", t("slides")]] : []), ["reviewer", "📖", t("reviewer")], ["workbook", "✏️", t("workbook")], ["quiz", "📝", t("quiz")], ["checklist", "🏅", t("checklist")]];
+    const d = partsDone(n), P = [...(LESSON[n] && (LESSON[n].slides || canvaFor(n)) ? [["slides", "🖥️", t("slides")]] : []), ["reviewer", "📖", t("reviewer")], ["workbook", "✏️", t("workbook")], ["quiz", "📝", t("quiz")], ...(LESSON[n] && LESSON[n].essay ? [["essay", "✍️", "Essay"]] : []), ...(LESSON[n] && LESSON[n].extra ? [["extra", "➕", "Extra practice"]] : []), ["checklist", "🏅", t("checklist")]];
     return `<nav class="steps" aria-label="Parts of this session">${P.map(p => `<a href="#/session/${n}/${p[0]}" class="${d[p[0]] ? "done" : ""}" ${p[0] === cur ? 'aria-current="step"' : ""}><i aria-hidden="true">${d[p[0]] && p[0] !== cur ? "✓" : p[1]}</i>${esc(p[2])}${d[p[0]] ? '<span class="sr"> (done)</span>' : ""}</a>`).join("")}</nav>`;
   }
   function head(L, s) {
@@ -379,18 +379,21 @@
   }
 
   /* ---------- 2 · E-workbook: easy → guided → application → challenge; the key and WHY appear after Submit ---------- */
-  function pageWorkbook(L) {
-    const items = L.workbook, n = L.n, res = ss(n).wb, last = store.get(K("wbA" + n), null);
+  function pageWorkbook(L, X) {
+    /* X = one supplementary workbook (Extra practice): same engine, its own save keys and result */
+    const n = L.n, items = X ? X.items : L.workbook, tag = X ? "x" + X.id : "", here = X ? `#/session/${n}/extra/${X.id}` : `#/session/${n}/workbook`;
+    const res = X ? (ss(n).xwb || {})[X.id] : ss(n).wb, last = store.get(K("wbA" + n + tag), null);
     const review = !!(res && last);
-    let draft = review ? last : store.get(K("wbD" + n), {});
+    let draft = review ? last : store.get(K("wbD" + n + tag), {});
     let h = "", lv = "";
     items.forEach((it, i) => {
       if (it.level !== lv) { lv = it.level; const m = LEVELS.find(x => x[0] === lv); h += `<div class="lvlh" id="lv-${lv}"><span class="chip t-${m[2]}">${m[1]}</span><h3>${esc({ easy: "Warm up", guided: "Guided practice", application: "Apply it", challenge: "GED-level challenge" }[lv])}</h3></div>`; }
       h += qHTML(it, i, items.length, "w");
     });
-    main.innerHTML = `${head(L)}${stepsBar(n, "workbook")}
+    main.innerHTML = `${head(L)}${stepsBar(n, X ? "extra" : "workbook")}
+      ${X ? `<p><a href="#/session/${n}/extra">← Extra practice</a></p><h2>${esc(X.title)}</h2>${X.intro ? `<div class="box t-blue">${fmt(X.intro)}</div>` : ""}` : ""}
       <p>Answer all ${items.length} questions. They start easy and get harder. When you submit, you see each answer and <b>why</b>.</p>
-      <nav class="lvl" aria-label="Levels">${LEVELS.map(m => `<a href="#/session/${n}/workbook" data-lv="${m[0]}">${m[1]}</a>`).join("")}</nav>
+      <nav class="lvl" aria-label="Levels">${LEVELS.map(m => `<a href="${here}" data-lv="${m[0]}">${m[1]}</a>`).join("")}</nav>
       <div id="wbTop"></div><form id="wb">${h}</form>
       <div id="wbEnd"></div>`;
     main.querySelectorAll("[data-lv]").forEach(a => a.onclick = e => { e.preventDefault(); const el = $("#lv-" + a.dataset.lv); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); });
@@ -401,18 +404,18 @@
       const lvl = LEVELS.map(m => { const xs = items.map((it, i) => [it, i]).filter(x => x[0].level === m[0]); return [m[1], xs.filter(x => r.ok[x[1]]).length, xs.length]; });
       const sk = {}; items.forEach((it, i) => { const k = it.skill || "General"; sk[k] = sk[k] || [0, 0]; sk[k][1]++; if (r.ok[i]) sk[k][0]++; });
       const strong = Object.keys(sk).filter(k => sk[k][0] / sk[k][1] >= 0.75), weak = Object.keys(sk).filter(k => sk[k][0] / sk[k][1] < 0.75);
-      return `<div class="score" role="status"><p class="eyebrow">${esc(CFG.SHORT)} · Session ${n} · Workbook</p><span class="big">${r.score} / ${r.total}</span>
+      return `<div class="score" role="status"><p class="eyebrow">${esc(CFG.SHORT)} · Session ${n} · ${X ? esc(X.short || "Extra practice") : "Workbook"}</p><span class="big">${r.score} / ${r.total}</span>
         <p class="sayso">${esc(r.score / r.total >= 0.8 ? "Great work. You are ready for the quiz." : r.score / r.total >= 0.5 ? "Good start. Read the WHY for the questions you missed, then take the quiz." : n === 1 ? "This is your starting point, not a pass or fail. Read the WHY for each question. Then try again." : "Read the WHY for each question you missed. Then look at the reviewer again and try the workbook once more.")}</p>
         <div class="bylvl">${lvl.map(x => `<div>${x[0]}<b>${x[1]} / ${x[2]}</b></div>`).join("")}</div>
         <div style="text-align:start">${strong.length ? `<p><b>✓ Your strong skills:</b> ${esc(strong.join(", "))}</p>` : ""}${weak.length ? `<p><b>➜ Skills to practise:</b> ${esc(weak.map(k => `${k} (${sk[k][0]} of ${sk[k][1]} right)`).join(", "))}</p>` : ""}</div>
-        <div class="row" style="justify-content:center;margin:4px 0 10px"><button class="btn soft sm" type="button" data-again>Try the workbook again</button><a class="btn primary sm" href="#/session/${n}/quiz">Go to the quiz <span aria-hidden="true">→</span></a></div>
+        <div class="row" style="justify-content:center;margin:4px 0 10px"><button class="btn soft sm" type="button" data-again>Try ${X ? "it" : "the workbook"} again</button>${X ? `<a class="btn primary sm" href="#/session/${n}/extra">Extra practice <span aria-hidden="true">→</span></a>` : `<a class="btn primary sm" href="#/session/${n}/quiz">Go to the quiz <span aria-hidden="true">→</span></a>`}</div>
         <p class="small muted" style="margin:0">${API.on() ? "✓ Saved. Ms. Maria can see your workbook result. You do not need to send it." : "Saved on this device."}</p></div>`;
     }
     function showKey(a, r) {
       items.forEach((it, i) => reveal(Q(i), it, a[i]));
       $("#wbTop").innerHTML = summary(r);
-      $("#wbEnd").innerHTML = `<div class="row" style="margin-top:14px"><button class="btn soft" type="button" id="wbAgain">Try the workbook again</button><a class="btn primary" href="#/session/${n}/quiz" style="flex:1">Go to the quiz <span aria-hidden="true">→</span></a></div>`;
-      main.querySelectorAll("#wbAgain,[data-again]").forEach(b => b.onclick = () => { store.del(K("wbA" + n)); store.del(K("wbD" + n)); pageWorkbook(L); window.scrollTo(0, 0); });
+      $("#wbEnd").innerHTML = `<div class="row" style="margin-top:14px"><button class="btn soft" type="button" id="wbAgain">Try ${X ? "it" : "the workbook"} again</button><a class="btn primary" href="#/session/${n}/${X ? "extra" : "quiz"}" style="flex:1">${X ? "Extra practice" : "Go to the quiz"} <span aria-hidden="true">→</span></a></div>`;
+      main.querySelectorAll("#wbAgain,[data-again]").forEach(b => b.onclick = () => { store.del(K("wbA" + n + tag)); store.del(K("wbD" + n + tag)); pageWorkbook(L, X); window.scrollTo(0, 0); });
     }
     if (TEACH) {
       $("#wbTop").innerHTML = `<div class="box t-gold">🎓 <b>Teacher view.</b> Go through the questions with the class, then show the answers and the reasons.</div><button class="btn primary" type="button" id="tShow">Show all answers</button>`;
@@ -421,7 +424,7 @@
     }
     if (review) { showKey(last, res); return; }
     if (res) $("#wbTop").innerHTML = `<div class="box t-blue">Your last workbook score: <b>${res.score} / ${res.total}</b>. You can do the workbook again here.</div>`;
-    wire(form, () => store.set(K("wbD" + n), collect()));
+    wire(form, () => store.set(K("wbD" + n + tag), collect()));
     $("#wbEnd").innerHTML = `<p class="err" id="wbErr" role="alert"></p><button class="btn primary" style="width:100%" type="button" id="wbGo">Submit my workbook</button>`;
     $("#wbGo").onclick = () => {
       const a = collect(), miss = items.map((it, i) => i).filter(i => !answered(items[i], a[i]));
@@ -432,8 +435,9 @@
       const ok = items.map((it, i) => correct(it, a[i]));
       const r = { score: ok.filter(Boolean).length, total: items.length, ok, at: new Date().toISOString() };
       const levels = {}; LEVELS.forEach(m => { const xs = items.map((it, i) => i).filter(i => items[i].level === m[0]); levels[m[0]] = xs.filter(i => ok[i]).length + "/" + xs.length; });
-      store.set(K("wbA" + n), a); store.del(K("wbD" + n));
-      ss(n).wb = r; ss(n).rev = true; save();
+      store.set(K("wbA" + n + tag), a); store.del(K("wbD" + n + tag));
+      if (X) { const x = ss(n); x.xwb = x.xwb || {}; x.xwb[X.id] = { score: r.score, total: r.total, at: r.at }; levels.extra = X.short || X.title; } else { ss(n).wb = r; ss(n).rev = true; }
+      save();
       send({ action: "workbook", session: n, score: r.score, total: r.total, levels, wrong: ok.map((x, i) => x ? 0 : i + 1).filter(Boolean) });
       showKey(a, r); window.scrollTo({ top: 0, behavior: "smooth" });
     };
@@ -521,11 +525,150 @@
     tick();
   }
 
+  /* ---------- Extra practice: supplementary workbooks (optional, not needed for the badge) ---------- */
+  function pageExtra(L) {
+    const n = L.n, got = ss(n).xwb || {};
+    main.innerHTML = `${head(L)}${stepsBar(n, "extra")}
+      <div class="box t-blue"><span class="lab">➕ Extra practice</span>More questions for students who want more. These are optional. They do not change your badge. Each one shows the answers and WHY after you submit.</div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${L.extra.map((X, i) => `<a class="card t-${["rose", "green", "lav", "gold"][i % 4]} nextc" style="background:var(--c)" href="#/session/${n}/extra/${X.id}"><span aria-hidden="true">✏️</span><b>${esc(X.title)}</b><span class="small">${X.items.length} questions${got[X.id] ? ` · last score ${got[X.id].score} / ${got[X.id].total} ✓` : ""}</span></a>`).join("")}</div>`;
+  }
+
+  /* ---------- Essay (Extended Response), Sessions 7–10 ----------
+     plan: four planning boxes · paragraph: TELL SHOW PROVE SHOW PROVE CLOSE · full: four paragraphs + revise + S.C.A.N. · timed: 45 minutes, one box, rubric beside it.
+     The articles come from essays.json (Ms. Maria's five practice pairs). Work saves on the phone and goes to the grade book when sent. */
+  let ESSAYS = null;
+  const essaysReady = () => ESSAYS ? Promise.resolve(ESSAYS) : fetch("essays.json", { cache: "no-cache" }).then(r => r.json()).then(j => (ESSAYS = j));
+  const TRAITS = [["Trait 1 · Arguments and evidence", "Says which writer is better supported. Uses relevant, specific evidence from both articles. Explains the evidence instead of only summarizing."],
+    ["Trait 2 · Ideas and organization", "Ideas are developed, not just listed. Clear paragraphs in a logical order, with transitions. A formal tone."],
+    ["Trait 3 · Clear, correct English", "Complete sentences, agreement, correct punctuation and word choice. Mistakes do not get in the way of meaning."]];
+  const STARTERS = {
+    show: ["She writes that “…” (paragraph _).", "He points out that “…” (paragraph _).", "According to ___, “…” (paragraph _)."],
+    prove: ["This shows that ", "This matters because ", "This proves that ", "In other words, ", "This weakens the claim that "],
+    concede: ["It is true that ", "Even so, "],
+    claim: ["___ presents the better-supported argument, because "]
+  };
+  const PARTS = {
+    plan: [["decision", "1 · My decision", "Which writer is better supported? One sentence.", "___ presents the better-supported argument."], ["proofA", "2 · Proof A", "A short quotation with its paragraph number, then why it is strong.", "“…” (paragraph _). This is strong support because …"], ["proofB", "3 · Proof B", "A second quotation, then why it is strong.", "“…” (paragraph _). This is strong support because …"], ["weak", "4 · The weaker writer", "One clear weakness, with a quotation.", "“…” (paragraph _). This is weak because …"]],
+    paragraph: [["tell", "TELL", "Say what you will prove. No quotation yet.", "___ proves the point with ___, not guesses."], ["show1", "SHOW", "Your words + a short quotation + (paragraph _).", "She writes that “…” (paragraph _)."], ["prove1", "PROVE", "What does the quotation prove? Why does it matter?", "This shows that …"], ["show2", "SHOW", "A second quotation inside your sentence.", "She adds that “…” (paragraph _)."], ["prove2", "PROVE", "Explain the second quotation. Do not repeat it.", "This matters because …"], ["close", "CLOSE", "Link back to your claim in new words.", "For these reasons, …"]],
+    full: [["intro", "1 · Introduction (3 sentences)", "The disagreement · what each writer argues · your claim with “because”.", ""], ["body1", "2 · The stronger writer", "TELL · SHOW · PROVE · SHOW · PROVE.", ""], ["body2", "3 · The weaker writer + concession", "Same moves. Agree with one fair point (“It is true that…”), then turn (“Even so,…”).", ""], ["concl", "4 · Conclusion (3 sentences)", "The fair point · the difference in method · your claim in new words. No new quotations.", ""]],
+    timed: [["all", "Your response", "Write your whole response here.", ""]]
+  };
+  const REVISE = ["My claim is one clear sentence in paragraph 1.", "Every quotation has an explanation after it.", "I agree with one point from the weaker writer, then turn with “Even so”.", "I used the delete test on every explanation.", "My last sentence says the claim in new words."];
+  const SCAN = ["S · Subjects and verbs agree (the evidence shows).", "C · Every sentence is complete (no “Because…” alone).", "A · One writer is he or she; writers act in the present (Ramos argues).", "N · No comma splices; full stops inside the quotation marks; it's = it is."];
+  const words = s => (String(s || "").trim().match(/[A-Za-z0-9’'-]+/g) || []).length;
+  /* live checks: simple, kind, and only about things a computer can see */
+  function essayChecks(mode, v) {
+    const all = Object.values(v).join("\n"), out = [];
+    const quotes = (all.match(/[“"][^”"]{3,}[”"]/g) || []).length, nums = (all.match(/\(paragraph \d+\)/gi) || []).length;
+    const proves = (all.match(/\b(this shows|this matters|this proves|in other words|which shows|this weakens)\b/gi) || []).length;
+    const add = (ok, good, todo) => out.push([ok, ok ? good : todo]);
+    if (mode === "plan") {
+      add(/better[- ]supported/i.test(v.decision || ""), "Your decision says who is better supported.", "Say who is better supported (“___ presents the better-supported argument”).");
+      add(quotes >= 3, "You have quotations for your proof.", "Put each piece of proof in quotation marks.");
+      add(nums >= 3, "Your quotations have paragraph numbers.", "Add the paragraph number after each quotation: (paragraph 2).");
+    }
+    if (mode === "paragraph" || mode === "full") {
+      add(quotes >= 2, `You quote the articles (${quotes} quotation${quotes === 1 ? "" : "s"}).`, "Quote the articles: put the writer's exact words in quotation marks.");
+      add(quotes && nums >= quotes, "Every quotation has a paragraph number.", "Add a paragraph number after every quotation: (paragraph 2).");
+      add(proves >= quotes && quotes > 0, "Every quotation is explained.", `Explain every quotation: ${quotes} quotation${quotes === 1 ? "" : "s"}, ${proves} explanation${proves === 1 ? "" : "s"} (“This shows that…”).`);
+    }
+    if (mode === "full") {
+      add(/better[- ]supported/i.test(v.intro || "") && /because/i.test(v.intro || ""), "Your claim is in the introduction, with “because”.", "Put your claim in the introduction: “___ presents the better-supported argument, because…”.");
+      add(/\b(it is true that|is right that|raises a fair)\b/i.test(v.body2 || "") && /\beven so\b/i.test(v.body2 || ""), "Paragraph 3 has a concession and a turn.", "In paragraph 3, agree with one fair point (“It is true that…”), then turn (“Even so,…”).");
+      add(!/[“"][^”"]{3,}[”"]/.test(v.concl || ""), "No new quotations in the conclusion.", "Do not add new quotations in the conclusion.");
+    }
+    if (mode !== "timed" && /\b(i think|in my opinion|i believe)\b/i.test(all)) out.push([false, "Remove “I think” or “in my opinion”. Judge the evidence, not the topic."]);
+    return out;
+  }
+  async function pageEssay(L) {
+    const n = L.n, E = L.essay, mode = E.mode, top = `${head(L)}${stepsBar(n, "essay")}`; main.classList.add("wide");
+    main.innerHTML = `${top}<div class="loader"><span class="ldots"><i></i><i></i><i></i><i></i></span><p>Opening the articles…</p></div>`;
+    let P; try { P = await essaysReady(); } catch (e) { main.innerHTML = `${top}<div class="box t-peach">The articles did not load. Check your internet and try again.</div>`; return; }
+    const KD = K("es" + n), draft = store.get(KD, { pid: (E.practice || [1])[0], v: {}, rev: [], scan: [] }), x = ss(n);
+    const list = P.filter(p => !E.practice || E.practice.includes(p.id)), pr = () => P.find(p => p.id === draft.pid) || list[0];
+    const sentList = (x.essays || []);
+    const timed = mode === "timed", mins = E.minutes || 45;
+    const article = (a, i) => `<article class="art" data-art="${i}" ${i ? "hidden" : ""}><h3 class="en">${esc(a.title)}</h3><p class="small muted en" style="margin:0 0 8px">${esc(a.author)}</p>${a.paras.map((t, j) => `<p class="en"><b class="pn">${j + 1}</b>${esc(t)}</p>`).join("")}</article>`;
+    const p = pr();
+    main.innerHTML = `${top}
+      <div class="box t-blue"><span class="lab">✍️ ${esc(E.title || "Essay")}</span>${fmt(E.intro || "")}</div>
+      ${!timed && list.length > 1 ? `<label class="field" style="max-width:420px"><span>Choose the articles</span><select id="esPick">${list.map(q => `<option value="${q.id}" ${q.id === p.id ? "selected" : ""}>${esc(q.topic)}</option>`).join("")}</select></label>` : ""}
+      <div class="box t-gold en"><span class="lab">The task</span>${esc(p.prompt)}</div>
+      ${timed ? `<div class="qclock" id="esClock" role="timer"><span>⏱ <b id="esLeft">${mins}:00</b> left</span><span id="esWords">0 words</span></div>` : ""}
+      <div class="esgrid">
+        <section class="arts"><div class="atabs" role="tablist">${p.passages.map((a, i) => `<button type="button" role="tab" data-t="${i}" aria-selected="${!i}">${esc(a.tab || "Article " + (i + 1))}</button>`).join("")}</div>${p.passages.map(article).join("")}</section>
+        <section class="work">
+          ${timed && !x.timedStart ? `<div class="box t-peach"><b>Test mode · ${mins} minutes.</b><br>The clock starts when you press Start and does not stop. No sentence starters and no checks, like the real test. When the time ends, your response is sent as it is.</div><button class="btn primary" type="button" id="esStart" style="width:100%">Start the ${mins} minutes</button>` : `
+          <form id="esForm">${PARTS[mode].map(pt => `<label class="esbox"><span><b>${esc(pt[1])}</b>${pt[2] ? `<small>${esc(pt[2])}</small>` : ""}</span><textarea class="en" name="${pt[0]}" rows="${timed ? 22 : mode === "full" ? 7 : 3}" placeholder="${esc(pt[3])}" spellcheck="${timed ? "false" : "true"}">${esc(draft.v[pt[0]] || "")}</textarea></label>`).join("")}</form>
+          ${!timed ? `<div class="chips" aria-label="Sentence starters"><span class="small muted">Tap to add a starter to the box you are writing in:</span><div class="row">${[...STARTERS.show, ...STARTERS.prove, ...(mode === "full" || mode === "plan" ? [...STARTERS.concede, ...STARTERS.claim] : [])].map(s => `<button type="button" class="chipb" data-s="${esc(s)}">${esc(s.replace(/ $/, "…"))}</button>`).join("")}</div></div>` : ""}
+          <p class="small" id="esCount"></p>
+          ${!timed ? `<div class="box" id="esChecks" aria-live="polite"></div>` : ""}
+          ${mode === "full" ? `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:10px"><div class="card t-lav" style="background:var(--c)"><h3>Revise · the argument</h3>${REVISE.map((r, i) => `<label class="ck"><input type="checkbox" data-rev="${i}" ${draft.rev[i] ? "checked" : ""}><span>${esc(r)}</span></label>`).join("")}</div><div class="card t-green" style="background:var(--c)"><h3>Edit · S.C.A.N.</h3>${SCAN.map((r, i) => `<label class="ck"><input type="checkbox" data-scan="${i}" ${draft.scan[i] ? "checked" : ""}><span>${esc(r)}</span></label>`).join("")}</div></div>` : ""}
+          <p class="err" id="esErr" role="alert"></p>
+          <button class="btn primary" type="button" id="esSend" style="width:100%">${API.on() && auth && !TEACH ? "Send to Ms. Maria" : "Save"}</button>`}
+          ${mode === "full" || timed ? `<details class="rubric" ${timed ? "open" : ""}><summary>📋 How the essay is scored (0, 1 or 2 points each)</summary>${TRAITS.map(tr => `<p><b>${esc(tr[0])}</b><br>${esc(tr[1])}</p>`).join("")}</details>` : ""}
+          <div id="esMine"></div>
+        </section>
+      </div>`;
+    main.querySelectorAll(".atabs [data-t]").forEach(b => b.onclick = () => { main.querySelectorAll(".atabs [data-t]").forEach(o => o.setAttribute("aria-selected", o === b)); main.querySelectorAll(".art").forEach(a => a.hidden = a.dataset.art !== b.dataset.t); });
+    const pick = $("#esPick"); if (pick) pick.onchange = () => { draft.pid = +pick.value; store.set(KD, draft); pageEssay(L); };
+    if ($("#esStart")) { $("#esStart").onclick = () => { x.timedStart = Date.now(); x.timedPid = draft.pid; save(); pageEssay(L); }; showMine(); return; }
+    const form = $("#esForm"), val = () => { const v = {}; form.querySelectorAll("textarea").forEach(t => v[t.name] = t.value); return v; };
+    let last = form.querySelector("textarea");
+    form.addEventListener("focusin", e => { if (e.target.matches("textarea")) last = e.target; });
+    main.querySelectorAll(".chips [data-s]").forEach(b => b.onclick = () => { const t = last, s = b.dataset.s, at = t.selectionStart ?? t.value.length; t.value = t.value.slice(0, at) + (at && !/\s$/.test(t.value.slice(0, at)) ? " " : "") + s + t.value.slice(at); t.focus(); refresh(); });
+    main.querySelectorAll("[data-rev]").forEach(c => c.onchange = () => { draft.rev[+c.dataset.rev] = c.checked; store.set(KD, draft); });
+    main.querySelectorAll("[data-scan]").forEach(c => c.onchange = () => { draft.scan[+c.dataset.scan] = c.checked; store.set(KD, draft); });
+    function refresh() {
+      draft.v = val(); store.set(KD, draft);
+      const w = words(Object.values(draft.v).join(" ")), tgt = mode === "full" || timed ? " · target 400–450" : "";
+      $("#esCount").textContent = `${w} words${tgt} · ${Object.values(draft.v).join("\n\n").split(/\n\s*\n/).filter(s => s.trim()).length} paragraph(s)`;
+      if ($("#esWords")) $("#esWords").textContent = w + " words";
+      const c = $("#esChecks"); if (c) { const ch = essayChecks(mode, draft.v); c.innerHTML = `<span class="lab">Check as you write</span>${ch.map(k => `<div class="chk ${k[0] ? "ok" : "todo"}"><span class="mark ${k[0] ? "ok" : "bad"}" aria-hidden="true">${k[0] ? "✓" : "!"}</span>${esc(k[1])}</div>`).join("")}<p class="small muted" style="margin:6px 0 0">A computer finds some problems and misses others. Ms. Maria reads every essay.</p>`; }
+    }
+    form.addEventListener("input", refresh); refresh();
+    let tm = null;
+    if (timed) {
+      const end = x.timedStart + mins * 60000;
+      const tick = () => { if (!document.body.contains($("#esLeft") || document.createElement("i"))) { clearInterval(tm); return; } const left = Math.max(0, Math.round((end - Date.now()) / 1000)); $("#esLeft").textContent = Math.floor(left / 60) + ":" + String(left % 60).padStart(2, "0"); $("#esClock").classList.toggle("low", left <= 300); if (!left) { clearInterval(tm); toast("Time is up. Your response is being sent."); submit(true); } };
+      tm = setInterval(tick, 1000); tick();
+    }
+    async function submit(timeUp) {
+      const v = val(), text = PARTS[mode].map(pt => v[pt[0]].trim()).filter(Boolean).join("\n\n"), w = words(text), btn = $("#esSend");
+      if (!timeUp && w < (mode === "plan" ? 15 : mode === "paragraph" ? 40 : 120)) { $("#esErr").textContent = "Write a little more before you send it."; return; }
+      if (tm) clearInterval(tm);
+      const rec = { at: new Date().toISOString(), mode, pid: draft.pid, words: w, secs: timed ? Math.round((Date.now() - x.timedStart) / 1000) : 0 };
+      if (API.on() && auth && !TEACH) {
+        btn.disabled = true; btn.innerHTML = `<span class="wait">Sending…</span>`;
+        try { const r = await API.post({ action: "essay", code: auth.code, name: auth.name, session: n, mode, practice: pr().topic, text, words: w, seconds: rec.secs }); if (!r.ok) throw new Error(r.error); rec.id = r.id; }
+        catch (e) { btn.disabled = false; btn.textContent = "Send to Ms. Maria"; $("#esErr").textContent = "No internet, or the grade book did not answer. Your writing is still here. Please try again."; return; }
+      }
+      (x.essays = x.essays || []).push(rec); if (timed) { delete x.timedStart; } save();
+      if (timed) store.del(KD);
+      toast(API.on() && auth && !TEACH ? "Sent. Ms. Maria will mark it." : "Saved on this device.");
+      pageEssay(L);
+    }
+    $("#esSend").onclick = () => submit(false);
+    showMine();
+    async function showMine() {
+      const box = $("#esMine"); if (!box) return;
+      const mine = (ss(n).essays || []);
+      if (!mine.length) return;
+      box.innerHTML = `<div class="sh"><span class="no">✓</span><h2>Sent</h2></div><p class="small">${mine.length} response${mine.length > 1 ? "s" : ""} sent for this session. Ms. Maria's marks appear here.</p><div id="esMarks"></div>`;
+      if (!API.on() || !auth || TEACH) return;
+      try {
+        const r = await API.post({ action: "myessays", code: auth.code, session: n });
+        if (r.ok && r.essays.length) $("#esMarks").innerHTML = r.essays.map(e => `<div class="card" style="margin:8px 0"><p class="small muted" style="margin:0">${esc(new Date(e.at).toLocaleDateString())} · ${esc(e.practice)} · ${e.words} words</p>
+          ${e.marked ? `<div class="bylvl">${[e.t1, e.t2, e.t3].map((v, i) => `<div>${esc(TRAITS[i][0].split(" · ")[1])}<b>${v} / 2</b></div>`).join("")}</div><p style="margin:0"><b>Total ${e.t1 + e.t2 + e.t3} / 6.</b> ${e.comment ? "Ms. Maria: " + esc(e.comment) : ""}</p>` : `<p style="margin:6px 0 0">⏳ Not marked yet.</p>`}</div>`).join("");
+      } catch (e) {}
+    }
+  }
+
   /* ---------- 4 · Checklist and badge ---------- */
   function pageChecklist(L) {
     const n = L.n, x = ss(n); x.check = x.check || L.checklist.map(() => false);
     const draw = () => {
-      const d = partsDone(n), all = x.check.every(Boolean), need = [!d.reviewer && "read the reviewer", !d.workbook && "submit the workbook", API.on() && !d.quiz && "take the short quiz"].filter(Boolean);
+      const d = partsDone(n), all = x.check.every(Boolean), need = [!d.reviewer && "read the reviewer", !d.workbook && "submit the workbook", API.on() && !d.quiz && "take the short quiz", L.essay && !d.essay && "send your essay practice"].filter(Boolean);
       const earned = all && !need.length;
       if (earned && !x.badge) { x.badge = new Date().toISOString(); save(); toast("🏅 Session " + n + " badge earned!"); }
       main.innerHTML = `${head(L)}${stepsBar(n, "checklist")}<h3>Tick what you can do now</h3><p class="muted small">Be honest. If you cannot tick a box, read that part again or ask Ms. Maria.</p>
@@ -599,7 +742,7 @@
       if (!ready(n)) { main.innerHTML = `<p class="eyebrow">${esc(CFG.COURSE)}</p><h1>Session ${n}: ${esc(s.title)}</h1><div class="box t-gold">⏳ <b>This session opens soon.</b> Ms. Maria will tell you when it is ready.</div><ul>${s.topics.map(x => `<li>${esc(x)}</li>`).join("")}</ul><a class="btn soft" href="#/sessions">All sessions</a>`; GED.apply(main); return; }
       main.innerHTML = `<div class="loader"><span class="ldots"><i></i><i></i><i></i><i></i></span><p>Opening Session ${n}…</p></div>`;
       let L; try { L = await lesson(n); await canvaReady; } catch (e) { main.innerHTML = `<div class="box t-peach">This session did not load. Check your internet and try again.</div>`; return; }
-      ({ present: L.slides ? pageSlides : pageReviewer, slides: L.slides || canvaFor(n) ? pageSlides : pageReviewer, reviewer: pageReviewer, workbook: pageWorkbook, quiz: pageQuiz, checklist: pageChecklist }[h[2]] || (L.slides || canvaFor(n) ? pageSlides : pageReviewer))(L);
+      ({ present: L.slides ? pageSlides : pageReviewer, slides: L.slides || canvaFor(n) ? pageSlides : pageReviewer, reviewer: pageReviewer, workbook: pageWorkbook, quiz: pageQuiz, essay: L.essay ? pageEssay : pageReviewer, extra: L.extra ? (h[3] ? () => { const X = L.extra.find(e => String(e.id) === h[3]); X ? pageWorkbook(L, X) : pageExtra(L); } : pageExtra) : pageReviewer, checklist: pageChecklist }[h[2]] || (L.slides || canvaFor(n) ? pageSlides : pageReviewer))(L);
     } else ({ home: pageHome, sessions: pageSessions, me: pageMe, syllabus: pageSyllabus, help: pageHelp }[page] || pageHome)();
     GED.apply(main); main.focus({ preventScroll: true });
   }

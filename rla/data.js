@@ -2,7 +2,7 @@
    Based on Ms. Maria's student syllabus, with corrections and additions (see README: "Syllabus changes").
    A session opens on the site when its number is in "ready" and its sessionNN.json file exists. */
 window.COURSE = {
-  ready: [1, 2, 3, 4, 5],
+  ready: [1, 2, 3, 4, 5, 6, 7, 8, 9],
   tagline: "Twelve sessions. One step at a time.",
   facts: [
     ["Test length", "150 minutes", "3 sections · 10-minute break"],
@@ -47,13 +47,13 @@ window.COURSE = {
       topics: ["Complete sentences", "Sentence fragments", "Run-on sentences and comma splices", "Independent and dependent clauses", "Joining ideas: coordination and subordination", "Subject-verb agreement", "Pronoun usage and agreement", "Verb tense consistency", "Parallel structure", "Misplaced and dangling modifiers", "Clear sentence construction", "How grammar is tested: drop-down choices inside a text"] },
     { n: 6, title: "Punctuation & Language Conventions", sub: "Commas, apostrophes, capitals and more.",
       topics: ["Comma usage rules", "Apostrophes and possessives", "Semicolons", "Colons", "Capitalization rules", "Punctuation in context", "Words that are often confused (their / there / they're, its / it's)", "Transition words and how to punctuate them", "Informal language to avoid in formal writing", "Common grammar and usage errors"] },
-    { n: 7, title: "Understanding the Extended Response", sub: "What the task asks you to do.",
+    { n: 7, essay: true, title: "Understanding the Extended Response", sub: "What the task asks you to do.",
       topics: ["Extended Response task requirements", "The task is to analyze the two arguments, not to give your own opinion on the topic", "How to read the two passages", "Identifying each author's argument", "Determining which argument is stronger", "Finding relevant evidence", "Planning an effective response", "How the response is scored: the three parts of the rubric"] },
-    { n: 8, title: "Building an Evidence-Based Response", sub: "Introduction to conclusion.",
+    { n: 8, essay: true, title: "Building an Evidence-Based Response", sub: "Introduction to conclusion.",
       topics: ["Response structure: Introduction → Claim → Evidence → Explanation → Additional evidence → The weaker argument → Conclusion", "Writing a clear claim about which argument is better supported", "Quoting and paraphrasing evidence from the passages", "Explaining how the evidence supports your claim", "Showing why the other argument is weaker", "Developing and organizing ideas with evidence and logical reasoning"] },
-    { n: 9, title: "Writing, Revising & Editing", sub: "Make it clear. Make it correct.",
+    { n: 9, essay: true, title: "Writing, Revising & Editing", sub: "Make it clear. Make it correct.",
       topics: ["Essay organization", "Paragraph development", "Integrating evidence", "Writing clear explanations", "Smooth transitions", "Sentence clarity and sentence variety", "Formal style and word choice", "Grammar application", "Revision and editing strategies", "A five-minute proofreading checklist"] },
-    { n: 10, title: "Timed Extended Response Practice", sub: "A full 45-minute practice.",
+    { n: 10, essay: true, title: "Timed Extended Response Practice", sub: "A full 45-minute practice.",
       topics: ["A full 45-minute Extended Response under test conditions", "A time plan: read and plan, write, check", "Reading both passages", "Planning the essay", "Selecting evidence", "Drafting the response", "Reviewing and revising", "Scoring your essay with the rubric", "Post-essay performance analysis: what to improve for a higher score"] },
     { n: 11, title: "RLA Master Review & Mixed Practice", sub: "Everything together.",
       topics: ["Reading comprehension", "Main idea and inferences", "Vocabulary in context", "Author's purpose", "Arguments, claims and evidence", "Logical reasoning", "Grammar and conventions", "Practice with every question type", "Timed mixed GED questions"] },

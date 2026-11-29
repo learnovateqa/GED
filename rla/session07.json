@@ -1,0 +1,1583 @@
+{
+ "n": 7,
+ "title": "Understanding the Extended Response",
+ "minutes": 90,
+ "intro": "You learn what the Extended Response asks you to do, how to read two articles that disagree, and how to judge which one is better supported. You finish by planning an essay in four boxes. You do not write the full essay yet.",
+ "essay": {
+  "mode": "plan",
+  "practice": [
+   2,
+   3,
+   4
+  ],
+  "title": "Plan an essay in four boxes",
+  "intro": "Choose a pair of articles. Read both. Then fill the four boxes: your **decision**, two pieces of **proof** from the stronger writer, and one **weakness** of the other writer. Put each quotation in quotation marks with its paragraph number. Ms. Maria reads your plan."
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Judge the argument, not the topic",
+   "sub": "Understanding the Extended Response"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Read** the prompt and find its three jobs.",
+      "**Find** each writer's argument, reasons and evidence.",
+      "**Test** the evidence: is it relevant? Is it strong?",
+      "**Plan** an essay in four boxes."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The task",
+   "blocks": [
+    {
+     "p": "You read **two articles** on one topic. They disagree. You write an essay that says **which argument is better supported**, and you prove it with evidence from **both** articles."
+    },
+    {
+     "table": {
+      "head": [
+       "What",
+       "On the test"
+      ],
+      "rows": [
+       [
+        "Time",
+        "45 minutes"
+       ],
+       [
+        "Where",
+        "Inside the RLA test"
+       ],
+       [
+        "Scored",
+        "3 traits, 0–2 points each"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The three jobs of the prompt",
+   "blocks": [
+    {
+     "steps": [
+      "**Analyze** both articles.",
+      "**Decide** which position is better supported.",
+      "**Use evidence** from both articles to explain why."
+     ]
+    },
+    {
+     "remember": "The prompt never asks what **you** think about the topic."
+    }
+   ]
+  },
+  {
+   "h": "Topic or argument?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Topic",
+       "Argument"
+      ],
+      "rows": [
+       [
+        "school uniforms",
+        "Schools should require uniforms because they save families money."
+       ],
+       [
+        "working from home",
+        "Companies should keep offices open because teams solve problems faster together."
+       ]
+      ]
+     }
+    },
+    {
+     "p": "The **topic** is what the articles are about. The **argument** is what the writer wants you to believe."
+    }
+   ]
+  },
+  {
+   "h": "How an argument is built",
+   "blocks": [
+    {
+     "flow": [
+      "Claim",
+      "Reason",
+      "Evidence",
+      "Reasoning"
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Question it answers"
+      ],
+      "rows": [
+       [
+        "Claim",
+        "What does the writer want?"
+       ],
+       [
+        "Reason",
+        "Why?"
+       ],
+       [
+        "Evidence",
+        "What is the proof?"
+       ],
+       [
+        "Reasoning",
+        "How does the proof support the claim?"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Types of evidence",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Type",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Statistics",
+        "Accidents fell by 18% in one year."
+       ],
+       [
+        "Study or report",
+        "A city report followed 2,000 riders."
+       ],
+       [
+        "Example",
+        "In one town, the plan…"
+       ],
+       [
+        "Personal story",
+        "My neighbour told me…"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Numbers, studies and experts are usually stronger than one story."
+    }
+   ]
+  },
+  {
+   "h": "Two tests for evidence",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Test",
+       "Ask"
+      ],
+      "rows": [
+       [
+        "Relevant?",
+        "Is it about **this** claim?"
+       ],
+       [
+        "Strong?",
+        "Is it specific, checkable, from a reliable source?"
+       ]
+      ]
+     }
+    },
+    {
+     "weak": "Everyone knows that buses are dirty.",
+     "label": "weak"
+    },
+    {
+     "strong": "A 2023 city survey of 1,200 riders: 64% rated the buses clean.",
+     "label": "strong"
+    }
+   ]
+  },
+  {
+   "h": "Read with four marks",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Mark",
+       "Use it for"
+      ],
+      "rows": [
+       [
+        "○ circle",
+        "the claim"
+       ],
+       [
+        "___ underline",
+        "evidence"
+       ],
+       [
+        "□ box",
+        "words like everyone, always, clearly"
+       ],
+       [
+        "?",
+        "a claim with no proof"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The evidence audit",
+   "blocks": [
+    {
+     "p": "List each writer's evidence. Give each one a mark."
+    },
+    {
+     "table": {
+      "head": [
+       "Evidence",
+       "Relevant?",
+       "Strong?"
+      ],
+      "rows": [
+       [
+        "Report: 31% more riders",
+        "✓",
+        "✓"
+       ],
+       [
+        "“Most people agree”",
+        "✓",
+        "✗"
+       ],
+       [
+        "My cousin's story",
+        "✓",
+        "✗"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Compare side by side",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Writer A",
+       "Writer B"
+      ],
+      "rows": [
+       [
+        "Claim",
+        "…",
+        "…"
+       ],
+       [
+        "Best evidence",
+        "…",
+        "…"
+       ],
+       [
+        "Weakness",
+        "…",
+        "…"
+       ],
+       [
+        "Verdict",
+        "stronger?",
+        "weaker?"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Don't choose what you agree with. Choose what the evidence supports."
+    }
+   ]
+  },
+  {
+   "h": "How it is scored",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Trait",
+       "What the reader looks for"
+      ],
+      "rows": [
+       [
+        "1 · Arguments and evidence",
+        "a clear decision, with evidence from both articles, explained"
+       ],
+       [
+        "2 · Ideas and organization",
+        "clear paragraphs in a logical order"
+       ],
+       [
+        "3 · Clear, correct English",
+        "complete, correct sentences; formal style"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The 4-box plan",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Box",
+       "Write"
+      ],
+      "rows": [
+       [
+        "1 · Decision",
+        "___ is better supported."
+       ],
+       [
+        "2 · Proof A",
+        "a quotation + why it is strong"
+       ],
+       [
+        "3 · Proof B",
+        "a second quotation + why"
+       ],
+       [
+        "4 · The weaker writer",
+        "one weakness + a quotation"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "A strong decision",
+   "blocks": [
+    {
+     "weak": "I agree with the first article because free buses are good.",
+     "label": "opinion"
+    },
+    {
+     "strong": "Ramos presents the better-supported argument, because she uses measured results from a real pilot.",
+     "label": "analysis"
+    }
+   ]
+  },
+  {
+   "h": "Six traps",
+   "blocks": [
+    {
+     "list": [
+      "Giving your own opinion on the topic.",
+      "Summarizing without judging.",
+      "Using only one article.",
+      "Choosing the side you like.",
+      "Quoting without explaining.",
+      "Saying “both are good”."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Read the prompt. Find claim, reason, evidence. Test the evidence. Decide. Plan in four boxes."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Essay plan",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 8: Building an Evidence-Based Response."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "What the Extended Response is",
+   "blocks": [
+    {
+     "p": "The RLA test includes one **Extended Response** (an essay). You have **45 minutes**. You read two short articles on the same topic. The writers disagree. You explain **which argument is better supported** and you use evidence from **both** articles."
+    },
+    {
+     "remember": "The task is to **judge the arguments**, not to give your own opinion on the topic."
+    },
+    {
+     "weak": "I think buses should be free because I take the bus every day and it is expensive.",
+     "label": "opinion",
+     "note": "This talks about the writer's own life. It does not judge the articles."
+    },
+    {
+     "strong": "The first writer presents the better-supported argument, because she uses results from a six-month pilot, while the second writer relies on predictions.",
+     "label": "analysis",
+     "note": "This judges the evidence in the articles."
+    }
+   ]
+  },
+  {
+   "h": "1 · The three jobs of the prompt",
+   "blocks": [
+    {
+     "p": "Every prompt gives you three jobs. Underline them before you read the articles."
+    },
+    {
+     "steps": [
+      "**Analyze** both articles: what does each writer claim, and how do they support it?",
+      "**Decide** which position is **better supported**.",
+      "**Explain** your decision with **relevant and specific evidence** from **both** articles."
+     ]
+    },
+    {
+     "tip": "“Better supported” means better proof. It does not mean “the side I agree with”."
+    }
+   ]
+  },
+  {
+   "h": "2 · Topic, claim, reason, evidence, reasoning",
+   "blocks": [
+    {
+     "p": "The **topic** is what the article is about. The **claim** is what the writer wants you to believe or do."
+    },
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Question",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Claim",
+        "What does the writer want?",
+        "The city should plant 5,000 trees."
+       ],
+       [
+        "Reason",
+        "Why?",
+        "Trees cool the streets."
+       ],
+       [
+        "Evidence",
+        "What is the proof?",
+        "A university study measured streets with trees at 4°C cooler."
+       ],
+       [
+        "Reasoning",
+        "How does the proof support the claim?",
+        "Cooler streets mean fewer heat illnesses."
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "Mixing up the topic and the claim. “Trees” is a topic. “The city should plant 5,000 trees” is a claim."
+    }
+   ]
+  },
+  {
+   "h": "3 · Judging evidence",
+   "blocks": [
+    {
+     "p": "Use two tests on every piece of evidence."
+    },
+    {
+     "table": {
+      "head": [
+       "Test",
+       "Ask",
+       "Weak sign"
+      ],
+      "rows": [
+       [
+        "Relevant",
+        "Is it about this claim?",
+        "true, but off topic"
+       ],
+       [
+        "Strong",
+        "Is it specific and checkable? Who is the source?",
+        "“everyone knows”, “many people say”, one story, no numbers"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Usually stronger",
+       "Usually weaker"
+      ],
+      "rows": [
+       [
+        "statistics with a source",
+        "vague words (many, most, always)"
+       ],
+       [
+        "a study or official report",
+        "one personal story"
+       ],
+       [
+        "an expert in the field",
+        "a famous person outside the field"
+       ],
+       [
+        "results that were measured",
+        "predictions and fears"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Watch for **emotional words** (disaster, shocking) that replace proof."
+    }
+   ]
+  },
+  {
+   "h": "4 · How to read the two articles",
+   "blocks": [
+    {
+     "steps": [
+      "Read the **prompt** first.",
+      "Read **Article 1**. Circle the claim. Underline evidence. Box vague words. Put **?** next to claims with no proof.",
+      "Do the same with **Article 2**.",
+      "Make an **evidence audit**: list each writer's evidence and mark it relevant/strong."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Mark",
+       "Use it for"
+      ],
+      "rows": [
+       [
+        "○ circle",
+        "the claim"
+       ],
+       [
+        "___ underline",
+        "evidence"
+       ],
+       [
+        "□ box",
+        "vague or emotional words"
+       ],
+       [
+        "?",
+        "a claim with no proof"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "5 · Compare and decide",
+   "blocks": [
+    {
+     "p": "Put the two writers side by side. Then decide."
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "Writer A",
+       "Writer B"
+      ],
+      "rows": [
+       [
+        "Claim",
+        "Make the buses free.",
+        "Keep the fares."
+       ],
+       [
+        "Best evidence",
+        "a 6-month pilot: riders +31%",
+        "the fares bring in money for repairs"
+       ],
+       [
+        "Weakness",
+        "does not say how to replace the money",
+        "uses “people will abuse it” with no proof"
+       ],
+       [
+        "Verdict",
+        "better supported",
+        "weaker"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "A writer who admits a problem can still be stronger, if the evidence is better."
+    }
+   ]
+  },
+  {
+   "h": "6 · How the essay is scored",
+   "blocks": [
+    {
+     "p": "A reader gives 0, 1 or 2 points for each of three traits."
+    },
+    {
+     "table": {
+      "head": [
+       "Trait",
+       "A 2-point essay"
+      ],
+      "rows": [
+       [
+        "1 · Arguments and evidence",
+        "makes a clear decision; uses relevant, specific evidence from both articles; explains it"
+       ],
+       [
+        "2 · Ideas and organization",
+        "develops ideas in clear paragraphs, in a logical order, with transitions"
+       ],
+       [
+        "3 · Clear, correct English",
+        "uses complete, varied sentences, correct grammar and a formal style"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Ms. Maria's target for your practice essays: **400 to 450 words** in four paragraphs. Quality matters more than length."
+    }
+   ]
+  },
+  {
+   "h": "7 · Plan in four boxes",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Box",
+       "What to write"
+      ],
+      "rows": [
+       [
+        "1 · Decision",
+        "___ presents the better-supported argument."
+       ],
+       [
+        "2 · Proof A",
+        "a short quotation (paragraph _) + why it is strong"
+       ],
+       [
+        "3 · Proof B",
+        "a second quotation (paragraph _) + why it is strong"
+       ],
+       [
+        "4 · The weaker writer",
+        "one clear weakness + a quotation"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "**Six traps:** your own opinion · only summary · only one article · choosing the side you like · quotations with no explanation · “both are good”."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "Extended Response",
+   "the 45-minute essay on the RLA test"
+  ],
+  [
+   "prompt",
+   "the instructions that tell you what to write"
+  ],
+  [
+   "position",
+   "the side a writer takes"
+  ],
+  [
+   "claim",
+   "what the writer wants you to believe or do"
+  ],
+  [
+   "reason",
+   "why the writer says the claim is true"
+  ],
+  [
+   "evidence",
+   "proof: facts, numbers, studies, experts, examples"
+  ],
+  [
+   "reasoning",
+   "how the evidence connects to the claim"
+  ],
+  [
+   "relevant",
+   "about the claim; on topic"
+  ],
+  [
+   "credible",
+   "from a source you can trust"
+  ],
+  [
+   "better supported",
+   "having stronger, more relevant evidence"
+  ],
+  [
+   "evidence audit",
+   "a list of each writer's evidence, marked relevant and strong or not"
+  ],
+  [
+   "rubric",
+   "the guide that says how an essay is scored"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "What does the Extended Response ask you to do?",
+   "options": [
+    "Say which side you agree with.",
+    "Say which argument is better supported, using evidence from both articles.",
+    "Summarize the first article.",
+    "Write a story about the topic."
+   ],
+   "answer": 1,
+   "why": "The task is to judge the arguments and prove your decision with evidence from both articles."
+  },
+  {
+   "level": "easy",
+   "skill": "Claim and topic",
+   "type": "drag",
+   "q": "Topic or claim?",
+   "items": [
+    "Public parks",
+    "The city should keep parks open until midnight.",
+    "Mobile phones in schools",
+    "Schools should ban phones during lessons."
+   ],
+   "targets": [
+    "Topic",
+    "Claim"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "A topic is a subject. A claim tells you what the writer wants you to believe or do."
+  },
+  {
+   "level": "easy",
+   "skill": "Argument parts",
+   "type": "drag",
+   "q": "Sort the sentences.",
+   "items": [
+    "The company should offer free lunches.",
+    "Free lunches help staff work better.",
+    "In one study, staff who ate lunch at work made 12% fewer errors."
+   ],
+   "targets": [
+    "Claim",
+    "Reason",
+    "Evidence"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Claim = what the writer wants. Reason = why. Evidence = the proof with a number and a source."
+  },
+  {
+   "level": "easy",
+   "skill": "Evidence types",
+   "type": "drag",
+   "q": "What type of evidence is each one?",
+   "items": [
+    "Crime fell by 9% last year.",
+    "Dr. Lee, a sleep scientist, says teens need 9 hours.",
+    "My friend's son failed because of his phone."
+   ],
+   "targets": [
+    "Statistics",
+    "Expert",
+    "Personal story"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "A number is a statistic. A trained person in the field is an expert. One story about one person is a personal story."
+  },
+  {
+   "level": "easy",
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "How long do you have for the Extended Response?",
+   "options": [
+    "25 minutes",
+    "45 minutes",
+    "60 minutes",
+    "150 minutes"
+   ],
+   "answer": 1,
+   "why": "The Extended Response is 45 minutes, inside the RLA test."
+  },
+  {
+   "level": "guided",
+   "skill": "Strong evidence",
+   "type": "mc",
+   "q": "Which evidence is strongest?",
+   "options": [
+    "Everybody knows that walking is healthy.",
+    "My aunt walks every day and feels great.",
+    "A ten-year study of 8,000 adults found that daily walkers had 20% fewer heart problems.",
+    "Walking is clearly the best exercise."
+   ],
+   "answer": 2,
+   "why": "C is specific (numbers), checkable and comes from a study. A and D are vague. B is one story."
+  },
+  {
+   "level": "guided",
+   "skill": "Relevant evidence",
+   "type": "hotspot",
+   "ptitle": "Argument",
+   "q": "The claim is: “The library should open on Fridays.” Tap the evidence that is NOT relevant.",
+   "sentences": [
+    "Friday is the only day off for many workers in the city.",
+    "A survey of 600 members found that 70% would visit on Fridays.",
+    "The library building has a beautiful glass roof.",
+    "Libraries in two nearby cities open on Fridays and are busy."
+   ],
+   "answer": 2,
+   "why": "The glass roof is true, but it does not prove the library should open on Fridays."
+  },
+  {
+   "level": "guided",
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "Which sentence is the best decision for an Extended Response?",
+   "options": [
+    "I agree with Writer B because I hate traffic.",
+    "Both writers make good points.",
+    "Writer B presents the better-supported argument, because she uses data from two city studies.",
+    "Traffic is a big problem in many cities."
+   ],
+   "answer": 2,
+   "why": "C judges the support, names the writer and gives a reason. A is opinion, B does not decide, and D is only the topic."
+  },
+  {
+   "level": "guided",
+   "skill": "Weak support",
+   "type": "mc",
+   "q": "A writer says: “This plan will be a total disaster for everyone.” What is the problem?",
+   "options": [
+    "It uses emotional words instead of proof.",
+    "It uses statistics.",
+    "It quotes an expert.",
+    "It is too specific."
+   ],
+   "answer": 0,
+   "why": "“Total disaster” and “everyone” are emotional and vague. There is no proof."
+  },
+  {
+   "level": "guided",
+   "skill": "Scoring",
+   "type": "drag",
+   "q": "Which trait does each comment belong to?",
+   "items": [
+    "You used evidence from only one article.",
+    "Your paragraphs are in a clear order.",
+    "Several sentences are fragments."
+   ],
+   "targets": [
+    "Trait 1 · Arguments and evidence",
+    "Trait 2 · Ideas and organization",
+    "Trait 3 · Clear, correct English"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Evidence = Trait 1. Order and paragraphs = Trait 2. Sentences and grammar = Trait 3."
+  },
+  {
+   "level": "application",
+   "skill": "Strong evidence",
+   "ptitle": "Two arguments",
+   "type": "mc",
+   "passage": "Writer A: “Our town should build a covered market. When the town of Selby built one in 2021, the number of stalls grew from 40 to 95, and the council's report shows that rent from the stalls paid for the building in six years.”\n\nWriter B: “A covered market is a bad idea. People prefer big shops. Nobody wants to buy vegetables in a market anymore, and I am sure it would be empty.”",
+   "q": "Which writer is better supported?",
+   "options": [
+    "Writer A, because the evidence is specific and comes from a council report.",
+    "Writer B, because most people prefer big shops.",
+    "Writer B, because the writer is sure.",
+    "Neither, because both are opinions."
+   ],
+   "answer": 0,
+   "why": "Writer A uses numbers and an official report. Writer B uses vague claims (“nobody”, “I am sure”) with no proof."
+  },
+  {
+   "level": "application",
+   "skill": "Weak support",
+   "type": "mc",
+   "again": true,
+   "q": "Which phrase from Writer B would you box as vague?",
+   "options": [
+    "“a covered market”",
+    "“vegetables”",
+    "“in a market”",
+    "“Nobody wants to”"
+   ],
+   "answer": 3,
+   "why": "“Nobody” is an absolute word with no proof. Box words like nobody, everyone, always and clearly."
+  },
+  {
+   "level": "application",
+   "skill": "Evidence audit",
+   "type": "dropdown",
+   "again": true,
+   "q": "Complete the evidence audit.",
+   "text": "Writer A's evidence is {0}. Writer B's evidence is {1}.",
+   "blanks": [
+    {
+     "options": [
+      "relevant and strong",
+      "relevant but weak",
+      "not relevant"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "relevant and strong",
+      "relevant but weak",
+      "not relevant"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Both writers talk about the market, so both are relevant. Only Writer A gives specific, checkable proof."
+  },
+  {
+   "level": "application",
+   "skill": "The 4-box plan",
+   "type": "drag",
+   "q": "Put each part of the plan in its box.",
+   "items": [
+    "Writer A presents the better-supported argument.",
+    "“the number of stalls grew from 40 to 95”: measured growth.",
+    "“rent from the stalls paid for the building in six years”: an official report.",
+    "Writer B says “I am sure it would be empty” with no proof."
+   ],
+   "targets": [
+    "1 · Decision",
+    "2 · Proof A",
+    "3 · Proof B",
+    "4 · The weaker writer"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "The plan has a decision, two pieces of proof from the stronger writer, and one weakness of the weaker writer."
+  },
+  {
+   "level": "application",
+   "skill": "The prompt",
+   "type": "hotspot",
+   "ptitle": "A student's introduction",
+   "q": "Tap the sentence that is a trap: it gives the student's own opinion.",
+   "sentences": [
+    "The two writers disagree about a four-day school week.",
+    "Writer A argues that it improves attendance.",
+    "Writer B argues that it harms working parents.",
+    "Personally, I would love a three-day weekend."
+   ],
+   "answer": 3,
+   "why": "The essay judges the arguments. “Personally, I would love…” is the student's own opinion on the topic."
+  },
+  {
+   "level": "challenge",
+   "skill": "Strong evidence",
+   "ptitle": "Two arguments",
+   "type": "mc",
+   "passage": "Article 1 (by a hospital manager): “We should let nurses work twelve-hour shifts. In our six-month trial, handover mistakes fell by 22%, because there were fewer shift changes.”\n\nArticle 2 (by a nursing union leader): “Twelve-hour shifts are dangerous. A national study of 30,000 nurses found that error rates rose in the last two hours of long shifts. Tired nurses make mistakes.”",
+   "q": "Both writers use evidence. What makes this pair hard to judge?",
+   "options": [
+    "Both use specific, relevant evidence, so you must compare which evidence is stronger.",
+    "Neither uses evidence.",
+    "Only Article 1 uses evidence.",
+    "Both use only personal stories."
+   ],
+   "answer": 0,
+   "why": "Both articles are well supported. You must compare the evidence: a 6-month trial in one hospital vs. a national study of 30,000 nurses."
+  },
+  {
+   "level": "challenge",
+   "skill": "Strong evidence",
+   "type": "mc",
+   "again": true,
+   "q": "Which is the best reason to say Article 2 is better supported?",
+   "options": [
+    "The union leader is more likable.",
+    "Its study is much larger and national, while Article 1 uses one hospital's six-month trial.",
+    "Article 2 is longer.",
+    "Nurses should never work long hours."
+   ],
+   "answer": 1,
+   "why": "Compare the evidence: size and range. A national study of 30,000 nurses is broader than one hospital's trial. D is an opinion on the topic."
+  },
+  {
+   "level": "challenge",
+   "skill": "Weak support",
+   "type": "mc",
+   "again": true,
+   "q": "What could a careful reader question about Article 1?",
+   "options": [
+    "It uses a number.",
+    "It talks about nurses.",
+    "Its source: the hospital manager ran the trial that supports the plan.",
+    "It is about shifts."
+   ],
+   "answer": 2,
+   "why": "The writer ran the trial and wants the plan. That does not make the trial wrong, but it is fair to ask whether the source is neutral."
+  },
+  {
+   "level": "challenge",
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "A student writes a clear, correct essay that summarizes both articles but never says which is better supported. Which trait will be lowest?",
+   "options": [
+    "Trait 1 · Arguments and evidence",
+    "Trait 2 · Ideas and organization",
+    "Trait 3 · Clear, correct English",
+    "All traits get 2 points."
+   ],
+   "answer": 0,
+   "why": "Trait 1 needs a clear decision about which argument is better supported. A summary with no decision scores low on Trait 1."
+  },
+  {
+   "level": "challenge",
+   "skill": "The 4-box plan",
+   "type": "dropdown",
+   "q": "Complete the decision box.",
+   "text": "{0} presents the better-supported argument, because {1}.",
+   "blanks": [
+    {
+     "options": [
+      "The national study",
+      "The union leader (Article 2)",
+      "I"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "she uses a national study of 30,000 nurses",
+      "long shifts are bad",
+      "I am a nurse too"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "Name the writer, then give a reason about the evidence. Do not use your own opinion or your own life."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "What is the main job in the Extended Response?",
+   "options": [
+    "Give your opinion on the topic.",
+    "Correct the grammar in two articles.",
+    "Write a summary of one article.",
+    "Decide which argument is better supported and prove it."
+   ]
+  },
+  {
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "Evidence must come from:",
+   "options": [
+    "your own life",
+    "the first article only",
+    "both articles",
+    "the internet"
+   ]
+  },
+  {
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "“Better supported” means:",
+   "options": [
+    "the side most people agree with",
+    "the side with stronger, more relevant evidence",
+    "the longer article",
+    "the side you like"
+   ]
+  },
+  {
+   "skill": "The prompt",
+   "type": "drag",
+   "q": "Put the three jobs of the prompt in order.",
+   "items": [
+    "Analyze both articles.",
+    "Decide which position is better supported.",
+    "Explain with evidence from both articles."
+   ],
+   "targets": [
+    "Job 1",
+    "Job 2",
+    "Job 3"
+   ]
+  },
+  {
+   "skill": "Claim and topic",
+   "type": "mc",
+   "q": "Which is a claim?",
+   "options": [
+    "The government should give a discount on electric cars.",
+    "Electric cars",
+    "The price of petrol",
+    "Cars in the Gulf"
+   ]
+  },
+  {
+   "skill": "Claim and topic",
+   "type": "drag",
+   "q": "Topic or claim?",
+   "items": [
+    "Homework",
+    "Schools should limit homework to one hour a night.",
+    "Plastic bags",
+    "Shops should charge for plastic bags."
+   ],
+   "targets": [
+    "Topic",
+    "Claim"
+   ]
+  },
+  {
+   "skill": "Argument parts",
+   "type": "drag",
+   "q": "Sort the sentences.",
+   "items": [
+    "The city should add more bike lanes.",
+    "Bike lanes make cycling safer.",
+    "After one city added bike lanes, cycling injuries fell by 28%.",
+    "Safer cycling means more people will leave their cars at home."
+   ],
+   "targets": [
+    "Claim",
+    "Reason",
+    "Evidence",
+    "Reasoning"
+   ]
+  },
+  {
+   "skill": "Evidence types",
+   "type": "drag",
+   "q": "What type of evidence is each one?",
+   "items": [
+    "Unemployment fell to 4%.",
+    "A Ministry report followed 900 families.",
+    "Professor Ali, an economist, explains the risk.",
+    "My uncle lost his job last year."
+   ],
+   "targets": [
+    "Statistics",
+    "Study or report",
+    "Expert",
+    "Personal story"
+   ]
+  },
+  {
+   "skill": "Strong evidence",
+   "type": "mc",
+   "q": "Which evidence is strongest?",
+   "options": [
+    "Many people think the new road is dangerous.",
+    "The new road looks dangerous.",
+    "My friend nearly had an accident there.",
+    "A police report shows 14 accidents on the new road in its first month, compared with 3 on the old road."
+   ]
+  },
+  {
+   "skill": "Strong evidence",
+   "type": "mc",
+   "q": "Which source is most credible about safe medicine use?",
+   "options": [
+    "a famous football player",
+    "an online comment",
+    "a pharmacist with 20 years of experience",
+    "a company selling the medicine"
+   ]
+  },
+  {
+   "skill": "Relevant evidence",
+   "type": "hotspot",
+   "ptitle": "Argument",
+   "q": "The claim is: “Our company should allow flexible start times.” Tap the evidence that is NOT relevant.",
+   "sentences": [
+    "Staff who choose their start time took 30% fewer sick days in a two-year study.",
+    "Traffic in the city is lightest before 7 a.m. and after 9:30 a.m.",
+    "Our company was founded in 1995.",
+    "Two other firms in our area offer flexible start times and keep their staff longer."
+   ]
+  },
+  {
+   "skill": "Weak support",
+   "type": "mc",
+   "q": "Which sentence uses emotional words instead of proof?",
+   "options": [
+    "The plan cost 2 million riyals.",
+    "This shocking plan will destroy our community.",
+    "A survey found that 60% of residents support the plan.",
+    "The plan begins in March."
+   ]
+  },
+  {
+   "skill": "Weak support",
+   "type": "hotspot",
+   "q": "Tap the claim that has no proof (you would mark it with ?).",
+   "sentences": [
+    "The school library lends 4,000 books a month.",
+    "Obviously, students no longer read books.",
+    "A 2024 survey found that 58% of students read for fun every week.",
+    "The library opened a new reading room in May."
+   ]
+  },
+  {
+   "skill": "Reading strategy",
+   "type": "drag",
+   "q": "Which mark do you use?",
+   "items": [
+    "the writer's claim",
+    "a statistic",
+    "the word “everyone”",
+    "a claim with no proof"
+   ],
+   "targets": [
+    "○ circle",
+    "___ underline",
+    "□ box",
+    "?"
+   ]
+  },
+  {
+   "skill": "Reading strategy",
+   "type": "mc",
+   "q": "What should you read first?",
+   "options": [
+    "The prompt",
+    "The longer article",
+    "The second article",
+    "The last paragraph of each article"
+   ]
+  },
+  {
+   "skill": "Strong evidence",
+   "type": "mc",
+   "ptitle": "Two arguments",
+   "passage": "Article 1 — by Hana Sabri\n(1) The city should ban cars from Old Market Street on weekends. (2) When the street was closed for a festival last April, the traders' association counted 11,000 visitors in two days, three times the usual number. (3) Shop owners reported that sales rose by an average of 40%. (4) The street is narrow, and the city's own safety report lists it as the most dangerous street for walkers in the old town.\n\nArticle 2 — by Karim Yusuf\n(1) Closing Old Market Street to cars would be a mistake. (2) Older shoppers need to park close to the shops. (3) I have talked to many customers, and they all say they will stop coming. (4) A festival is not a normal weekend, so one busy festival proves nothing. (5) Closing the street would be a disaster for local business.",
+   "q": "What is Hana Sabri's claim?",
+   "options": [
+    "Festivals bring visitors.",
+    "Old Market Street is narrow.",
+    "Shop sales rose by 40%.",
+    "The city should ban cars from Old Market Street on weekends."
+   ]
+  },
+  {
+   "skill": "Evidence types",
+   "type": "mc",
+   "again": true,
+   "q": "What type of evidence is Sabri's sentence 4?",
+   "options": [
+    "a personal story",
+    "an expert's opinion",
+    "an official report",
+    "an emotional appeal"
+   ]
+  },
+  {
+   "skill": "Weak support",
+   "type": "mc",
+   "again": true,
+   "q": "What kind of evidence is Yusuf's sentence 3?",
+   "options": [
+    "a study with numbers",
+    "vague, unmeasured talks with customers",
+    "an official count",
+    "an expert's report"
+   ]
+  },
+  {
+   "skill": "Weak support",
+   "type": "hotspot",
+   "again": true,
+   "ptitle": "Article 2 — Yusuf",
+   "q": "Tap the sentence that uses an emotional word instead of proof.",
+   "sentences": [
+    "Closing Old Market Street to cars would be a mistake.",
+    "Older shoppers need to park close to the shops.",
+    "A festival is not a normal weekend, so one busy festival proves nothing.",
+    "Closing the street would be a disaster for local business."
+   ]
+  },
+  {
+   "skill": "Comparing arguments",
+   "type": "mc",
+   "again": true,
+   "q": "Which of Yusuf's points is his strongest?",
+   "options": [
+    "“A festival is not a normal weekend, so one busy festival proves nothing.”",
+    "“They all say they will stop coming.”",
+    "“It would be a disaster.”",
+    "“It would be a mistake.”"
+   ]
+  },
+  {
+   "skill": "Comparing arguments",
+   "type": "dropdown",
+   "again": true,
+   "q": "Complete the evidence audit.",
+   "text": "Sabri's visitor count is {0}. Yusuf's “many customers” is {1}.",
+   "blanks": [
+    {
+     "options": [
+      "relevant and specific",
+      "not relevant",
+      "vague"
+     ]
+    },
+    {
+     "options": [
+      "specific and measured",
+      "relevant but vague",
+      "an official report"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Comparing arguments",
+   "type": "mc",
+   "again": true,
+   "q": "Which writer presents the better-supported argument?",
+   "options": [
+    "Sabri, because she uses counts, sales figures and a city safety report.",
+    "Yusuf, because he talked to customers.",
+    "Yusuf, because closing streets is always bad.",
+    "Neither, because they disagree."
+   ]
+  },
+  {
+   "skill": "The 4-box plan",
+   "type": "drag",
+   "again": true,
+   "q": "Build the 4-box plan.",
+   "items": [
+    "Sabri presents the better-supported argument.",
+    "“counted 11,000 visitors in two days” (paragraph 2)",
+    "“the city's own safety report lists it as the most dangerous street” (paragraph 4)",
+    "Yusuf relies on “many customers” with no numbers (paragraph 3)."
+   ],
+   "targets": [
+    "1 · Decision",
+    "2 · Proof A",
+    "3 · Proof B",
+    "4 · The weaker writer"
+   ]
+  },
+  {
+   "skill": "The prompt",
+   "type": "hotspot",
+   "ptitle": "A student's plan",
+   "q": "Tap the sentence that is a trap.",
+   "sentences": [
+    "Sabri gives a visitor count from the traders' association.",
+    "Yusuf's point about festivals is fair but does not prove sales will fall.",
+    "I love walking in the old town, so I agree with Sabri.",
+    "Sabri also uses the city's safety report."
+   ]
+  },
+  {
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "Which is a trap in the Extended Response?",
+   "options": [
+    "using evidence from both articles",
+    "explaining each quotation",
+    "naming the writers",
+    "saying “both writers make good points” and not deciding"
+   ]
+  },
+  {
+   "skill": "The prompt",
+   "type": "mc",
+   "q": "Which sentence is the best decision?",
+   "options": [
+    "Both writers are right in some ways.",
+    "I think cars are bad for cities.",
+    "Sabri presents the better-supported argument, because her evidence is measured and official.",
+    "Old Market Street is a famous street."
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "drag",
+   "q": "Which trait does each comment belong to?",
+   "items": [
+    "You explained your evidence well.",
+    "Your introduction and conclusion are clear.",
+    "Check your apostrophes and commas."
+   ],
+   "targets": [
+    "Trait 1 · Arguments and evidence",
+    "Trait 2 · Ideas and organization",
+    "Trait 3 · Clear, correct English"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "How many points can each trait get?",
+   "options": [
+    "0 or 1",
+    "0, 1 or 2",
+    "1 to 5",
+    "0 to 10"
+   ]
+  },
+  {
+   "skill": "Scoring",
+   "type": "mc",
+   "q": "An essay uses evidence from only one article. Which trait does this hurt most?",
+   "options": [
+    "Trait 1 · Arguments and evidence",
+    "Trait 2 · Ideas and organization",
+    "Trait 3 · Clear, correct English",
+    "None"
+   ]
+  },
+  {
+   "skill": "Relevant evidence",
+   "type": "mc",
+   "q": "A writer argues that the school day should start later. Which evidence is relevant?",
+   "options": [
+    "The school has a new football field.",
+    "The school was painted last year.",
+    "A study found that students who started at 8:45 slept 40 minutes more and had better grades.",
+    "The principal likes coffee."
+   ]
+  },
+  {
+   "skill": "Strong evidence",
+   "type": "mc",
+   "q": "Which is usually stronger evidence?",
+   "options": [
+    "a prediction",
+    "a measured result",
+    "a fear",
+    "a rumour"
+   ]
+  },
+  {
+   "skill": "Weak support",
+   "type": "mc",
+   "q": "A writer says, “A famous actor uses this diet, so it must work.” What is the problem?",
+   "options": [
+    "The source is not an expert on diet.",
+    "It has too many numbers.",
+    "It is a study.",
+    "It is relevant."
+   ]
+  },
+  {
+   "skill": "Comparing arguments",
+   "type": "mc",
+   "q": "Writer A admits one problem with the plan but gives strong data. Writer B admits nothing but gives no data. Which is better supported?",
+   "options": [
+    "Writer A",
+    "Writer B",
+    "Neither",
+    "Both equally"
+   ]
+  },
+  {
+   "skill": "The 4-box plan",
+   "type": "mc",
+   "q": "What goes in box 4 of the plan?",
+   "options": [
+    "your opinion",
+    "a summary of both articles",
+    "a new topic",
+    "one weakness of the weaker writer, with a quotation"
+   ]
+  },
+  {
+   "skill": "The 4-box plan",
+   "type": "mc",
+   "q": "Why put a paragraph number after a quotation in your plan?",
+   "options": [
+    "Because it looks nice",
+    "To make the essay longer",
+    "So you can find it again fast and show where it is",
+    "It is never needed"
+   ]
+  }
+ ],
+ "checklist": [
+  "explain what the Extended Response asks me to do",
+  "find the three jobs in a prompt",
+  "tell a topic from a claim",
+  "find the claim, reasons, evidence and reasoning in an article",
+  "test evidence: is it relevant, and is it strong?",
+  "read with the four marks: circle, underline, box, ?",
+  "compare two writers side by side and decide who is better supported",
+  "plan an essay in four boxes"
+ ]
+}

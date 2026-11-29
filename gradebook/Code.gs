@@ -18,7 +18,7 @@
  *  When this code changes later: Deploy > Manage deployments > Edit (pencil) > Version: New version > Deploy.
  */
 
-const TAB = { settings: 'Settings', students: 'Students', progress: 'Progress', wb: 'Workbooks', quiz: 'Quiz_Scores', mock: 'Mock_Tests', keys: 'Quiz_Keys' };
+const TAB = { settings: 'Settings', students: 'Students', progress: 'Progress', wb: 'Workbooks', quiz: 'Quiz_Scores', mock: 'Mock_Tests', keys: 'Quiz_Keys', essay: 'Essays' };
 const HEAD = {
   Settings: ['Setting', 'Value'],
   Students: ['Name', 'Access code', 'Group (optional)', 'Active (yes / no)', 'Notes', 'Name the student typed', 'Last sign-in'],
@@ -26,6 +26,7 @@ const HEAD = {
   Workbooks: ['Timestamp', 'Access code', 'Name', 'Subject', 'Session', 'Score', 'Total', 'By level', 'Wrong question numbers'],
   Quiz_Scores: ['Timestamp', 'Access code', 'Name', 'Subject', 'Session', 'Score', 'Total', 'Attempt', 'Minutes used', 'Unanswered', 'Error log (question: skill)', 'Skills to review'],
   Mock_Tests: ['Timestamp', 'Access code', 'Name', 'Subject', 'Session', 'Score', 'Total', 'By skill', 'Wrong question numbers', 'Minutes used'],
+  Essays: ['Essay ID', 'Timestamp', 'Access code', 'Name', 'Subject', 'Session', 'Type', 'Articles', 'Words', 'Minutes used', 'Response', 'Trait 1 (0-2)', 'Trait 2 (0-2)', 'Trait 3 (0-2)', 'Total (0-6)', 'Comment for the student', 'Marked on'],
   Quiz_Keys: ['Quiz (subject-session)', 'Answer key (JSON) · imported from the teacher portal · do not edit']
 };
 const SUBJECTS = { rla: 'RLA', ss: 'Social Studies', science: 'Science', math: 'Math' };
@@ -121,6 +122,7 @@ function doPost(e) {
     if (b.action === 'teacher') return out_(teacher_(b));
     if (b.action === 'keys') return out_(keys_(b));
     if (b.action === 'students') return out_(students_(b));
+    if (b.action === 'mark') return out_(mark_(b));
     if (b.action === 'quizkey') { const ok = teacherOk_(b.password); if (ok !== 'ok') return out_({ ok: false, error: ok }); const k = key_(String(b.program) + '-' + (Number(b.session) || 0)); return out_(k ? { ok: true, key: k } : { ok: false, error: 'nokey' }); }
     const code = code_(b.code), st = student_(code);
     if (!st) return out_({ ok: false, error: 'code' });
@@ -134,6 +136,8 @@ function doPost(e) {
       if (b.action === 'workbook') return out_(workbook_(b, code, name, prog));
       if (b.action === 'quiz') return out_(quiz_(b, code, name, prog));
       if (b.action === 'mock') return out_(mock_(b, code, name, prog));
+      if (b.action === 'essay') return out_(essay_(b, code, name, prog));
+      if (b.action === 'myessays') return out_(myessays_(b, code, prog));
     } finally { lock.releaseLock(); }
     return out_({ ok: false, error: 'action' });
   } catch (err) { return out_({ ok: false, error: 'server', detail: String(err) }); }
@@ -211,8 +215,33 @@ function teacher_(b) {
     workbooks: rows_(TAB.wb).map(function (r) { return { at: iso(r[0]), code: code_(r[1]), subject: r[3], session: r[4], score: r[5], total: r[6], levels: r[7], wrong: r[8] }; }),
     quizzes: rows_(TAB.quiz).map(function (r) { return { at: iso(r[0]), code: code_(r[1]), subject: r[3], session: r[4], score: r[5], total: r[6], attempt: r[7], minutes: r[8], blank: r[9], log: r[10], review: r[11] }; }),
     mocks: rows_(TAB.mock).map(function (r) { return { at: iso(r[0]), code: code_(r[1]), subject: r[3], session: r[4], score: r[5], total: r[6], bySkill: r[7], wrong: r[8], minutes: r[9] }; }),
+    essays: rows_(TAB.essay).filter(function (r) { return r[0]; }).map(function (r) { return { id: String(r[0]), at: iso(r[1]), code: code_(r[2]), name: r[3], subject: r[4], session: r[5], mode: r[6], practice: r[7], words: r[8], minutes: r[9], text: String(r[10]), t1: r[11], t2: r[12], t3: r[13], total: r[14], comment: r[15], marked: r[16] ? iso(r[16]) : '' }; }),
     keys: rows_(TAB.keys).map(function (r) { return String(r[0]); })
   };
+}
+/* ---------- essays (Extended Response practice) ----------
+   A student sends an essay; the teacher marks the three traits (0, 1 or 2 each) in the portal; the student then sees the marks. */
+function essay_(b, code, name, prog) {
+  const id = 'E' + new Date().getTime().toString(36).toUpperCase() + Math.floor(Math.random() * 1296).toString(36).toUpperCase();
+  const text = String(b.text == null ? '' : b.text).replace(/\r/g, '').slice(0, 20000);
+  sheet_(TAB.essay).appendRow([id, new Date(), code, name, SUBJECTS[prog], Number(b.session) || 0, clean_(b.mode, 20), clean_(b.practice, 120),
+    Number(b.words) || 0, b.seconds ? Math.round(Number(b.seconds) / 60) : '', /^[=+\-@]/.test(text) ? "'" + text : text, '', '', '', '', '', '']);
+  return { ok: true, id: id };
+}
+function myessays_(b, code, prog) {
+  const n = Number(b.session) || 0, iso = function (d) { return d instanceof Date ? d.toISOString() : String(d); };
+  return { ok: true, essays: rows_(TAB.essay).filter(function (r) { return code_(r[2]) === code && r[4] === SUBJECTS[prog] && (!n || Number(r[5]) === n); })
+    .map(function (r) { return { id: String(r[0]), at: iso(r[1]), session: r[5], mode: r[6], practice: r[7], words: r[8], marked: !!r[16], t1: Number(r[11]) || 0, t2: Number(r[12]) || 0, t3: Number(r[13]) || 0, comment: r[16] ? String(r[15]) : '' }; }) };
+}
+function mark_(b) {
+  const ok = teacherOk_(b.password); if (ok !== 'ok') return { ok: false, error: ok };
+  const sh = sheet_(TAB.essay), v = rows_(TAB.essay), t = [b.t1, b.t2, b.t3].map(function (x) { x = Number(x); return x === 0 || x === 1 || x === 2 ? x : 0; });
+  for (let i = 0; i < v.length; i++) if (String(v[i][0]) === String(b.id)) {
+    const c = clean_(b.comment, 600);
+    sh.getRange(i + 2, 12, 1, 6).setValues([[t[0], t[1], t[2], t[0] + t[1] + t[2], /^[=+\-@]/.test(c) ? "'" + c : c, new Date()]]);
+    return { ok: true };
+  }
+  return { ok: false, error: 'noessay' };
 }
 function keys_(b) {
   const ok = teacherOk_(b.password); if (ok !== 'ok') return { ok: false, error: ok };
@@ -261,8 +290,8 @@ function students_(b) {
       if (s.newCode) {
         const old = code; delete used[code]; code = newCode_(used);
         /* move the student's earlier results to the new code, so nothing is lost */
-        [TAB.progress, TAB.wb, TAB.quiz, TAB.mock].forEach(function (name) {
-          const t = sheet_(name), col = name === TAB.progress ? 1 : 2, vals = rows_(name);
+        [TAB.progress, TAB.wb, TAB.quiz, TAB.mock, TAB.essay].forEach(function (name) {
+          const t = sheet_(name), col = name === TAB.progress ? 1 : name === TAB.essay ? 3 : 2, vals = rows_(name);
           vals.forEach(function (r, i) { if (code_(r[col - 1]) === old) t.getRange(i + 2, col).setValue(code); });
         });
       }

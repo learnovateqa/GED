@@ -1,0 +1,1381 @@
+{
+ "n": 8,
+ "title": "Building an Evidence-Based Response",
+ "minutes": 90,
+ "intro": "You learn to build one strong body paragraph with TELL, SHOW, PROVE: say your point, show a quotation, then explain what it proves. You learn to frame a quotation, to explain it so it passes the delete test, and to agree with one fair point before you turn back to your claim.",
+ "essay": {
+  "mode": "paragraph",
+  "practice": [
+   1,
+   2,
+   3
+  ],
+  "title": "Build one body paragraph",
+  "intro": "Choose a pair of articles. Write **one paragraph** about the stronger writer in six sentences: **TELL · SHOW · PROVE · SHOW · PROVE · CLOSE**. Tap a starter to add it to the box you are in. The checks under the boxes help you. Ms. Maria reads and marks your paragraph."
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Tell it. Show it. Prove it.",
+   "sub": "Building an Evidence-Based Response"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Build** a body paragraph with TELL · SHOW · PROVE.",
+      "**Frame** each quotation with your own words and a paragraph number.",
+      "**Explain** every quotation so it passes the delete test.",
+      "**Concede** one fair point, then turn back."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Think like a lawyer",
+   "blocks": [
+    {
+     "p": "A lawyer does not say “My client is innocent, trust me.” A lawyer shows the evidence and **explains what it proves**."
+    },
+    {
+     "flow": [
+      "Your claim",
+      "The evidence",
+      "What it proves"
+     ]
+    },
+    {
+     "remember": "You are the lawyer. The articles are your evidence."
+    }
+   ]
+  },
+  {
+   "h": "TELL · SHOW · PROVE",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Move",
+       "What you do",
+       "Starter"
+      ],
+      "rows": [
+       [
+        "TELL",
+        "say the point of the paragraph",
+        "Ramos supports her claim with…"
+       ],
+       [
+        "SHOW",
+        "give a short quotation",
+        "She writes that “…” (paragraph 2)."
+       ],
+       [
+        "PROVE",
+        "explain what it proves",
+        "This shows that…"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Dropped or framed?",
+   "blocks": [
+    {
+     "weak": "“Ridership on those routes rose by thirty-one percent.” This is good.",
+     "label": "dropped",
+     "note": "The quotation falls from the sky. Who said it? Where?"
+    },
+    {
+     "strong": "Ramos points out that during the pilot, “Ridership on those routes rose by thirty-one percent” (paragraph 2).",
+     "label": "framed"
+    }
+   ]
+  },
+  {
+   "h": "Framing a quotation",
+   "blocks": [
+    {
+     "list": [
+      "**Your words first:** Ramos points out that…",
+      "**A short quotation:** a few exact words in “quotation marks”.",
+      "**The paragraph number:** (paragraph 2)."
+     ]
+    },
+    {
+     "tip": "Quote 5 to 15 words. Never copy a whole paragraph."
+    }
+   ]
+  },
+  {
+   "h": "PROVE starters",
+   "blocks": [
+    {
+     "list": [
+      "This shows that…",
+      "This matters because…",
+      "This proves that…",
+      "In other words,…",
+      "This weakens the claim that…"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The delete test",
+   "blocks": [
+    {
+     "p": "Delete the quotation. Does your explanation still say something new?"
+    },
+    {
+     "weak": "This shows that ridership rose by thirty-one percent.",
+     "label": "repeats",
+     "note": "It only repeats the quotation."
+    },
+    {
+     "strong": "This shows that removing the fare brought new riders, so free buses can grow the service.",
+     "label": "explains"
+    }
+   ]
+  },
+  {
+   "h": "The six-sentence paragraph",
+   "blocks": [
+    {
+     "flow": [
+      "TELL",
+      "SHOW",
+      "PROVE",
+      "SHOW",
+      "PROVE",
+      "CLOSE"
+     ]
+    },
+    {
+     "tip": "CLOSE links back to your claim, in new words."
+    }
+   ]
+  },
+  {
+   "h": "A model paragraph",
+   "blocks": [
+    {
+     "p": "**TELL** Ramos supports her claim with measured results. **SHOW** She reports that during the pilot, “Ridership on those routes rose by thirty-one percent” (paragraph 2). **PROVE** This shows that free fares brought new riders, not only the old ones. **SHOW** She adds that the pilot results are “published in the authority's own pilot report” (paragraph 2). **PROVE** This matters because anyone can check her evidence. **CLOSE** Her argument rests on facts, not hopes."
+    }
+   ]
+  },
+  {
+   "h": "The weaker writer",
+   "blocks": [
+    {
+     "p": "Use the same moves to show a **weakness**."
+    },
+    {
+     "strong": "Whitfield claims that service cuts happen “every time” (paragraph 2), but he gives no example of a city where this happened. This weakens his claim, because a prediction is not proof.",
+     "label": "weakness"
+    }
+   ]
+  },
+  {
+   "h": "Concede, then turn",
+   "blocks": [
+    {
+     "p": "Agree with **one fair point** from the weaker writer. Then turn back."
+    },
+    {
+     "strong": "**It is true that** Whitfield uses a real figure, a deficit of “12 million riyals” (paragraph 4). **Even so,** he never shows that free fares would make it worse.",
+     "label": "concession"
+    },
+    {
+     "tip": "A concession shows the reader you are fair. It makes your claim stronger."
+    }
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "blocks": [
+    {
+     "list": [
+      "A **dropped** quotation: no frame, no paragraph number.",
+      "An explanation that only **repeats** the quotation.",
+      "“I think” or “in my opinion”.",
+      "A long quotation and a short explanation."
+     ]
+    },
+    {
+     "remember": "Explain more than you quote."
+    }
+   ]
+  },
+  {
+   "h": "The 60-second check",
+   "blocks": [
+    {
+     "steps": [
+      "Does my first sentence TELL the point?",
+      "Is every quotation framed, with a paragraph number?",
+      "Does every quotation have a PROVE sentence?",
+      "Does my explanation pass the delete test?",
+      "Does my last sentence link back to my claim?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "TELL · SHOW · PROVE. Frame every quotation. Explain more than you quote. Concede one point, then turn."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Essay paragraph",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 9: Writing, Revising & Editing."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Think like a lawyer",
+   "blocks": [
+    {
+     "p": "In Session 7 you planned an essay. Now you build its most important part: the **body paragraph**. Think like a lawyer in court. A lawyer does not ask the judge to trust them. A lawyer shows the evidence and explains what it proves."
+    },
+    {
+     "flow": [
+      "Claim",
+      "Evidence",
+      "Explanation"
+     ]
+    },
+    {
+     "weak": "Ramos is right. Free buses are better. Everyone likes free things.",
+     "label": "no evidence",
+     "note": "This is opinion. There is no quotation and no explanation."
+    },
+    {
+     "strong": "Ramos supports her claim with a measured result: “Ridership on those routes rose by thirty-one percent” (paragraph 2). This shows that removing the fare attracted new riders.",
+     "label": "evidence + explanation"
+    }
+   ]
+  },
+  {
+   "h": "1 · TELL · SHOW · PROVE",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Move",
+       "What you do",
+       "Example"
+      ],
+      "rows": [
+       [
+        "TELL",
+        "Say what this paragraph will prove. No quotation yet.",
+        "Ramos supports her claim with measured results, not guesses."
+       ],
+       [
+        "SHOW",
+        "Give a short, framed quotation.",
+        "She reports that “Boarding times fell by an average of forty seconds per stop” (paragraph 2)."
+       ],
+       [
+        "PROVE",
+        "Explain what the quotation proves and why it matters.",
+        "This shows that free fares make the whole service faster, not only cheaper."
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "Every SHOW needs a PROVE after it."
+    }
+   ]
+  },
+  {
+   "h": "2 · Frame every quotation",
+   "blocks": [
+    {
+     "p": "A **dropped** quotation stands alone. A **framed** quotation sits inside your own sentence, and it has a paragraph number."
+    },
+    {
+     "weak": "“People do not value what they do not pay for.”",
+     "label": "dropped"
+    },
+    {
+     "strong": "Whitfield claims that “People do not value what they do not pay for” (paragraph 3).",
+     "label": "framed"
+    },
+    {
+     "table": {
+      "head": [
+       "Framing verbs",
+       "Use for"
+      ],
+      "rows": [
+       [
+        "writes, states, says",
+        "neutral"
+       ],
+       [
+        "argues, claims",
+        "the writer's position"
+       ],
+       [
+        "reports, points out, shows",
+        "facts and data"
+       ],
+       [
+        "admits, concedes",
+        "the writer agrees with the other side"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Writers act in the present: Ramos **argues**, not ~~argued~~."
+    }
+   ]
+  },
+  {
+   "h": "3 · Explain: the delete test",
+   "blocks": [
+    {
+     "p": "Cover the quotation. Read your explanation. Does it add something **new**: what the evidence proves, or why it matters? If it only repeats the quotation, rewrite it."
+    },
+    {
+     "table": {
+      "head": [
+       "PROVE starters"
+      ],
+      "rows": [
+       [
+        "This shows that…"
+       ],
+       [
+        "This matters because…"
+       ],
+       [
+        "This proves that…"
+       ],
+       [
+        "In other words,…"
+       ],
+       [
+        "This weakens the claim that…"
+       ]
+      ]
+     }
+    },
+    {
+     "weak": "She says the authority spends eighteen cents of every riyal on collection. This shows that it spends eighteen cents.",
+     "label": "fails the delete test"
+    },
+    {
+     "strong": "This shows that charging a fare wastes almost one riyal in five, so the fare earns less than it seems.",
+     "label": "passes"
+    }
+   ]
+  },
+  {
+   "h": "4 · Showing the weaker argument",
+   "blocks": [
+    {
+     "p": "Use the same moves for the weaker writer, but SHOW a weakness: a vague word, a prediction, a story, or a claim with no proof."
+    },
+    {
+     "table": {
+      "head": [
+       "Weakness",
+       "Example from Whitfield"
+      ],
+      "rows": [
+       [
+        "a story instead of data",
+        "“Last Tuesday I waited eleven minutes” (paragraph 1)"
+       ],
+       [
+        "an absolute word",
+        "“It happens every time” (paragraph 2)"
+       ],
+       [
+        "“everyone knows”",
+        "“everyone knows it even if nobody says it” (paragraph 3)"
+       ],
+       [
+        "a prediction",
+        "“My prediction is that…” (paragraph 5)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "5 · Concede, then turn",
+   "blocks": [
+    {
+     "p": "A fair writer admits the other side has one good point. Then they turn back to their claim. This is called a **concession**."
+    },
+    {
+     "steps": [
+      "**It is true that** + the fair point (with a quotation).",
+      "**Even so,** + why your writer is still stronger."
+     ]
+    },
+    {
+     "strong": "It is true that Whitfield gives one real figure: a deficit of “12 million riyals” (paragraph 4). Even so, he never shows that free fares would make that deficit larger, while Ramos shows that collection itself costs money.",
+     "label": "concession"
+    },
+    {
+     "mistake": "Conceding and never turning back. The reader then thinks you changed sides."
+    }
+   ]
+  },
+  {
+   "h": "6 · A six-sentence model",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Move",
+       "Sentence"
+      ],
+      "rows": [
+       [
+        "TELL",
+        "Ramos supports her claim with measured results, not guesses."
+       ],
+       [
+        "SHOW",
+        "She reports that during the pilot, “Ridership on those routes rose by thirty-one percent” (paragraph 2)."
+       ],
+       [
+        "PROVE",
+        "This shows that free fares brought new riders, so the service can grow."
+       ],
+       [
+        "SHOW",
+        "She adds that the results are “published in the authority's own pilot report” (paragraph 2)."
+       ],
+       [
+        "PROVE",
+        "This matters because her evidence can be checked, unlike a prediction."
+       ],
+       [
+        "CLOSE",
+        "Her argument rests on facts, which makes it the better-supported position."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "7 · The 60-second check",
+   "blocks": [
+    {
+     "steps": [
+      "Does sentence 1 TELL the point, with no quotation?",
+      "Is every quotation framed, with a paragraph number?",
+      "Does every quotation have a PROVE sentence after it?",
+      "Does each PROVE pass the delete test?",
+      "Is there no “I think”?",
+      "Does the last sentence link back to the claim in new words?"
+     ]
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "body paragraph",
+   "a paragraph in the middle of the essay that proves one point"
+  ],
+  [
+   "TELL",
+   "the first sentence: what this paragraph will prove"
+  ],
+  [
+   "SHOW",
+   "a sentence with a short quotation from the article"
+  ],
+  [
+   "PROVE",
+   "a sentence that explains what the quotation proves"
+  ],
+  [
+   "quotation",
+   "the writer's exact words, in quotation marks"
+  ],
+  [
+   "framed quotation",
+   "a quotation inside your own sentence, with a paragraph number"
+  ],
+  [
+   "dropped quotation",
+   "a quotation that stands alone with no frame (a mistake)"
+  ],
+  [
+   "paraphrase",
+   "the writer's idea in your own words"
+  ],
+  [
+   "delete test",
+   "cover the quotation: your explanation must still say something new"
+  ],
+  [
+   "concession",
+   "agreeing with one fair point from the other side"
+  ],
+  [
+   "counterclaim",
+   "the other side's argument"
+  ],
+  [
+   "transition",
+   "a word that links ideas: also, however, even so"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "TELL · SHOW · PROVE",
+   "type": "drag",
+   "q": "Which move is each sentence?",
+   "items": [
+    "Ramos supports her claim with measured results.",
+    "She reports that “Ridership on those routes rose by thirty-one percent” (paragraph 2).",
+    "This shows that free fares brought new riders."
+   ],
+   "targets": [
+    "TELL",
+    "SHOW",
+    "PROVE"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "TELL says the point. SHOW gives the quotation. PROVE explains it."
+  },
+  {
+   "level": "easy",
+   "skill": "Framing quotations",
+   "type": "mc",
+   "q": "Which quotation is framed?",
+   "options": [
+    "“It happens every time.”",
+    "Whitfield claims that cuts happen “every time” (paragraph 2).",
+    "Every time. (paragraph 2)",
+    "“It happens every time” is good."
+   ],
+   "answer": 1,
+   "why": "B puts the quotation inside the student's own sentence, names the writer and gives the paragraph number."
+  },
+  {
+   "level": "easy",
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Which sentence starts a PROVE?",
+   "options": [
+    "She writes that…",
+    "According to Ramos,…",
+    "This shows that…",
+    "In paragraph 2,…"
+   ],
+   "answer": 2,
+   "why": "“This shows that…” explains the evidence. The others introduce a quotation (SHOW)."
+  },
+  {
+   "level": "easy",
+   "skill": "Concession",
+   "type": "dropdown",
+   "q": "Complete the concession.",
+   "text": "{0} Whitfield gives a real figure. {1}, he does not show that free fares would make it worse.",
+   "blanks": [
+    {
+     "options": [
+      "It is true that",
+      "Because",
+      "Therefore"
+     ],
+     "answer": 0
+    },
+    {
+     "options": [
+      "Even so",
+      "For example",
+      "In addition"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "A concession agrees with one fair point (“It is true that”), then turns back (“Even so”)."
+  },
+  {
+   "level": "easy",
+   "skill": "Formal style",
+   "type": "mc",
+   "q": "Which sentence belongs in the essay?",
+   "options": [
+    "I think Ramos is right.",
+    "In my opinion, buses should be free.",
+    "Ramos presents stronger evidence than Whitfield.",
+    "Free buses would be awesome."
+   ],
+   "answer": 2,
+   "why": "C judges the evidence in formal English. A and B give an opinion. D is informal and about the topic."
+  },
+  {
+   "level": "guided",
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Quotation: “Boarding times fell by an average of forty seconds per stop” (paragraph 2). Which explanation passes the delete test?",
+   "options": [
+    "This shows that boarding times fell by forty seconds.",
+    "This shows that free fares make every trip faster, which helps all riders, not only those who pay less.",
+    "This is a good quotation.",
+    "This is in paragraph 2."
+   ],
+   "answer": 1,
+   "why": "B says something new: what the fact proves and why it matters. A only repeats the quotation."
+  },
+  {
+   "level": "guided",
+   "skill": "Framing quotations",
+   "type": "hotspot",
+   "ptitle": "A student's paragraph",
+   "q": "Tap the dropped quotation.",
+   "sentences": [
+    "Ramos uses evidence that anyone can check.",
+    "“It is a measurement, and it is published in the authority's own pilot report.”",
+    "This matters because the reader does not have to trust her opinion.",
+    "Her argument rests on facts."
+   ],
+   "answer": 1,
+   "why": "Sentence 2 stands alone. It has no frame and no paragraph number. Fix: She notes that her figures are “published in the authority's own pilot report” (paragraph 2)."
+  },
+  {
+   "level": "guided",
+   "skill": "Weakness",
+   "type": "drag",
+   "q": "What kind of weakness is each quotation from Whitfield?",
+   "items": [
+    "“Last Tuesday I waited eleven minutes”",
+    "“It happens every time”",
+    "“My prediction is that…”"
+   ],
+   "targets": [
+    "A story, not data",
+    "An absolute word",
+    "A prediction"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "One day at one stop is a personal story. “Every time” is an absolute word with no examples. A prediction is not a measurement."
+  },
+  {
+   "level": "guided",
+   "skill": "Framing quotations",
+   "type": "dropdown",
+   "q": "Choose the best framing verb.",
+   "text": "Ramos {0} that the authority spends “about eighteen cents of every fare riyal on collection” (paragraph 3).",
+   "blanks": [
+    {
+     "options": [
+      "reports",
+      "reported",
+      "feels",
+      "hopes"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "“Reports” is used for facts and data, in the present tense. “Feels” and “hopes” do not fit a fact."
+  },
+  {
+   "level": "guided",
+   "skill": "Paragraph order",
+   "type": "drag",
+   "q": "Put the paragraph in order.",
+   "items": [
+    "Whitfield's argument depends on predictions.",
+    "He claims that service cuts happen “every time” (paragraph 2).",
+    "This weakens his case, because he names no city where it happened.",
+    "For this reason, his position is the weaker one."
+   ],
+   "targets": [
+    "1 · TELL",
+    "2 · SHOW",
+    "3 · PROVE",
+    "4 · CLOSE"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "TELL the point, SHOW a quotation, PROVE what it means, CLOSE by linking to the claim."
+  },
+  {
+   "level": "application",
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Quotation: “forty-one percent of bus riders earn less than the city's median wage” (paragraph 4). Which is the best PROVE?",
+   "options": [
+    "This shows that 41% earn less.",
+    "This matters because the fare falls hardest on the riders who can least afford it.",
+    "Ramos uses a number here.",
+    "I agree with this."
+   ],
+   "answer": 1,
+   "why": "B explains why the number matters to the argument. A repeats it, C only describes it, D is an opinion."
+  },
+  {
+   "level": "application",
+   "skill": "Concession",
+   "type": "mc",
+   "q": "Which is the best concession for an essay that says Ramos is stronger?",
+   "options": [
+    "Whitfield is completely wrong about everything.",
+    "It is true that Whitfield's 12-million-riyal deficit is a real figure; even so, he never shows that free fares would increase it.",
+    "Whitfield is right, so free buses are a bad idea.",
+    "Both writers are good."
+   ],
+   "answer": 1,
+   "why": "B agrees with one fair point, then turns back to the claim. C changes sides. A and D do not concede fairly."
+  },
+  {
+   "level": "application",
+   "skill": "TELL · SHOW · PROVE",
+   "type": "hotspot",
+   "ptitle": "A student's paragraph",
+   "q": "Tap the SHOW sentence that has no PROVE after it.",
+   "sentences": [
+    "Ramos supports her argument with measured results.",
+    "She reports that “Ridership on those routes rose by thirty-one percent” (paragraph 2).",
+    "She also states that buses “began arriving on time” (paragraph 2).",
+    "This shows that free fares improved the service for everyone.",
+    "Her evidence is stronger than predictions."
+   ],
+   "answer": 1,
+   "why": "Sentence 2 shows a quotation, but the next sentence is another SHOW. Add a PROVE after it: “This shows that free fares attracted new riders.”"
+  },
+  {
+   "level": "application",
+   "skill": "Formal style",
+   "type": "dropdown",
+   "q": "Choose the formal option.",
+   "text": "Whitfield's story about one bus {0} prove that the whole system is failing.",
+   "blanks": [
+    {
+     "options": [
+      "does not",
+      "doesn't really",
+      "totally doesn't"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "In the essay, use full forms and avoid casual words like “totally”."
+  },
+  {
+   "level": "application",
+   "skill": "Weakness",
+   "type": "mc",
+   "q": "Whitfield writes that “everyone knows it even if nobody says it out loud” (paragraph 3). How do you explain this weakness?",
+   "options": [
+    "This shows that everyone knows it.",
+    "This weakens his claim, because “everyone knows” replaces evidence; he gives no study or numbers.",
+    "This is a fact.",
+    "This is the best part of his article."
+   ],
+   "answer": 1,
+   "why": "“Everyone knows” is a vague phrase that hides the lack of proof. B explains that."
+  },
+  {
+   "level": "challenge",
+   "skill": "Paragraph order",
+   "type": "drag",
+   "q": "Build the six-sentence paragraph.",
+   "items": [
+    "Ramos shows that the fare costs the city money to collect.",
+    "She reports that the authority spends “about eighteen cents of every fare riyal on collection” (paragraph 3).",
+    "This shows that the fare earns much less than it seems.",
+    "She adds that “Nearly one fare in five is consumed by the act of taking the fare” (paragraph 3).",
+    "This matters because it answers Whitfield's question about who pays.",
+    "Her evidence turns a question of cost into a measured fact."
+   ],
+   "targets": [
+    "TELL",
+    "SHOW 1",
+    "PROVE 1",
+    "SHOW 2",
+    "PROVE 2",
+    "CLOSE"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "why": "TELL · SHOW · PROVE · SHOW · PROVE · CLOSE."
+  },
+  {
+   "level": "challenge",
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Ramos writes that “three cities that removed fares in the last decade still operated the same number of routes three years later” (paragraph 5). Which PROVE connects this to Whitfield?",
+   "options": [
+    "This shows that three cities removed fares.",
+    "This directly answers Whitfield's prediction that the city “would be running fewer buses”, because where free fares were tried, routes did not fall.",
+    "This is about other cities, so it does not matter.",
+    "This proves that buses are popular."
+   ],
+   "answer": 1,
+   "why": "B uses Ramos's evidence to answer Whitfield's prediction. Comparing the two writers is what makes a 2-point Trait 1 paragraph."
+  },
+  {
+   "level": "challenge",
+   "skill": "Concession",
+   "type": "hotspot",
+   "ptitle": "Ramos, paragraph 5",
+   "q": "Ramos also uses a concession. Tap the sentence where she agrees with the other side.",
+   "sentences": [
+    "I will concede one thing to those who disagree: a free bus is not a bus that costs nothing.",
+    "The money would come from general funds, and general funds are finite.",
+    "But three cities that removed fares in the last decade still operated the same number of routes three years later.",
+    "Meanwhile this city spends more each year resurfacing roads than the entire bus network costs to run."
+   ],
+   "answer": 0,
+   "why": "“I will concede one thing” is the concession. “But…” is her turn back to her claim."
+  },
+  {
+   "level": "challenge",
+   "skill": "TELL · SHOW · PROVE",
+   "type": "mc",
+   "q": "A student writes: “Whitfield is wrong. He says buses will be cut. That is bad.” What is missing?",
+   "options": [
+    "Only a better TELL.",
+    "A framed quotation with a paragraph number and a PROVE that explains the weakness.",
+    "A longer quotation.",
+    "The student's opinion."
+   ],
+   "answer": 1,
+   "why": "The paragraph has no framed quotation and no real explanation. It needs SHOW and PROVE."
+  },
+  {
+   "level": "challenge",
+   "skill": "Formal style",
+   "type": "dropdown",
+   "q": "Fix the paragraph.",
+   "text": "Ramos {0} that the pilot report is public. This {1} her evidence easy to check.",
+   "blanks": [
+    {
+     "options": [
+      "argued",
+      "argues",
+      "arguing"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "make",
+      "makes",
+      "making"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Writers act in the present: Ramos argues. “This” is singular, so “makes”."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "TELL · SHOW · PROVE",
+   "type": "mc",
+   "q": "What does a TELL sentence do?",
+   "options": [
+    "Says what the paragraph will prove",
+    "Gives a quotation",
+    "Explains a quotation",
+    "Ends the essay"
+   ]
+  },
+  {
+   "skill": "TELL · SHOW · PROVE",
+   "type": "mc",
+   "q": "What must come after every SHOW?",
+   "options": [
+    "another quotation",
+    "the conclusion",
+    "a question",
+    "a PROVE that explains it"
+   ]
+  },
+  {
+   "skill": "TELL · SHOW · PROVE",
+   "type": "drag",
+   "q": "Which move is each sentence?",
+   "items": [
+    "Sabri supports her claim with official counts.",
+    "She notes that “the traders' association counted 11,000 visitors in two days” (paragraph 2).",
+    "This shows that the closed street attracted far more people.",
+    "Her evidence makes her position the stronger one."
+   ],
+   "targets": [
+    "TELL",
+    "SHOW",
+    "PROVE",
+    "CLOSE"
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "mc",
+   "q": "Which is a framed quotation?",
+   "options": [
+    "“Sales rose by an average of 40%.”",
+    "Sales rose (paragraph 3).",
+    "Sabri reports that “sales rose by an average of 40%” (paragraph 3).",
+    "40% (paragraph 3)"
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "mc",
+   "q": "What does a framed quotation need?",
+   "options": [
+    "only quotation marks",
+    "your own words, the exact words in quotation marks, and a paragraph number",
+    "a whole paragraph copied",
+    "your opinion"
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "dropdown",
+   "q": "Choose the best framing verb for a statistic.",
+   "text": "Ramos {0} that ridership “rose by thirty-one percent” (paragraph 2).",
+   "blanks": [
+    {
+     "options": [
+      "reports",
+      "wishes",
+      "guesses",
+      "reported"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "mc",
+   "q": "How long should most quotations be?",
+   "options": [
+    "5 to 15 words",
+    "one word",
+    "a whole paragraph",
+    "as long as possible"
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "hotspot",
+   "ptitle": "A student's paragraph",
+   "q": "Tap the dropped quotation.",
+   "sentences": [
+    "Yusuf relies on what customers told him.",
+    "“I have talked to many customers, and they all say they will stop coming.”",
+    "This weakens his claim, because he gives no number.",
+    "A careful reader cannot check his evidence."
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "What is the delete test?",
+   "options": [
+    "Delete your TELL sentence.",
+    "Delete every quotation.",
+    "Delete the weaker writer.",
+    "Cover the quotation: your explanation must still say something new."
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Quotation: “the city's own safety report lists it as the most dangerous street for walkers” (paragraph 4). Which explanation passes the delete test?",
+   "options": [
+    "This shows it is the most dangerous street.",
+    "This is from paragraph 4.",
+    "This matters because closing it to cars would protect walkers where they are most at risk, and the proof comes from the city itself.",
+    "This is a long quotation."
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "Which sentence is a PROVE?",
+   "options": [
+    "She writes that “…” (paragraph 2).",
+    "This proves that the plan saves money.",
+    "In paragraph 3,",
+    "According to Ramos,"
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "drag",
+   "q": "SHOW or PROVE?",
+   "items": [
+    "She states that “none of this is a prediction” (paragraph 2).",
+    "In other words, her claim rests on results.",
+    "Whitfield writes that “it happens every time” (paragraph 2).",
+    "This weakens his claim, because he gives no example."
+   ],
+   "targets": [
+    "SHOW",
+    "PROVE"
+   ]
+  },
+  {
+   "skill": "Weakness",
+   "type": "mc",
+   "q": "Which is a weakness to show in the weaker writer?",
+   "options": [
+    "a claim with no proof, like “everyone knows”",
+    "a measured result",
+    "an official report",
+    "a study of 2,000 people"
+   ]
+  },
+  {
+   "skill": "Weakness",
+   "type": "drag",
+   "q": "What kind of weakness is each one?",
+   "items": [
+    "“My neighbour told me…”",
+    "“This always fails.”",
+    "“I predict that in five years…”",
+    "“It would be a disaster!”"
+   ],
+   "targets": [
+    "A story",
+    "An absolute word",
+    "A prediction",
+    "An emotional word"
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "mc",
+   "q": "What is a concession?",
+   "options": [
+    "changing sides",
+    "a summary",
+    "a new topic",
+    "agreeing with one fair point from the other side, then turning back"
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "dropdown",
+   "q": "Complete the concession.",
+   "text": "{0} Yusuf makes a fair point about festivals. {1}, he gives no numbers to show that sales would fall.",
+   "blanks": [
+    {
+     "options": [
+      "It is true that",
+      "Because",
+      "As a result"
+     ]
+    },
+    {
+     "options": [
+      "Even so",
+      "For example",
+      "Similarly"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "mc",
+   "q": "What is the mistake? “It is true that Yusuf makes a fair point about festivals. So the street should stay open to cars.”",
+   "options": [
+    "There is no concession.",
+    "It is too formal.",
+    "The writer concedes and then changes sides instead of turning back.",
+    "It has a quotation."
+   ]
+  },
+  {
+   "skill": "Paragraph order",
+   "type": "drag",
+   "q": "Put the paragraph in order.",
+   "items": [
+    "Yusuf's argument depends on what people told him.",
+    "He writes that customers “all say they will stop coming” (paragraph 3).",
+    "This weakens his case, because he does not say how many people or how he asked.",
+    "As a result, his evidence cannot match Sabri's counts."
+   ],
+   "targets": [
+    "1 · TELL",
+    "2 · SHOW",
+    "3 · PROVE",
+    "4 · CLOSE"
+   ]
+  },
+  {
+   "skill": "Paragraph order",
+   "type": "mc",
+   "q": "What is the order of the six-sentence paragraph?",
+   "options": [
+    "SHOW · TELL · PROVE · CLOSE · SHOW · PROVE",
+    "TELL · SHOW · PROVE · SHOW · PROVE · CLOSE",
+    "TELL · TELL · SHOW · SHOW · PROVE · PROVE",
+    "CLOSE · PROVE · SHOW · TELL · SHOW · PROVE"
+   ]
+  },
+  {
+   "skill": "Paragraph order",
+   "type": "mc",
+   "q": "What does the CLOSE sentence do?",
+   "options": [
+    "links back to the claim in new words",
+    "adds a new quotation",
+    "gives your opinion",
+    "starts a new topic"
+   ]
+  },
+  {
+   "skill": "Formal style",
+   "type": "mc",
+   "q": "Which sentence is best for the essay?",
+   "options": [
+    "I think Sabri is right.",
+    "Sabri totally wins this one.",
+    "In my opinion, cars are bad.",
+    "Sabri's evidence is more specific than Yusuf's."
+   ]
+  },
+  {
+   "skill": "Formal style",
+   "type": "dropdown",
+   "q": "Writers act in the present. Choose the verb.",
+   "text": "Whitfield {0} that a fare makes riders value the bus.",
+   "blanks": [
+    {
+     "options": [
+      "argued",
+      "argues",
+      "will argue",
+      "arguing"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Formal style",
+   "type": "hotspot",
+   "ptitle": "A student's paragraph",
+   "q": "Tap the sentence that does not belong in a formal essay.",
+   "sentences": [
+    "Sabri supports her claim with three kinds of evidence.",
+    "She reports a visitor count, sales figures and a safety report.",
+    "Honestly, I would vote for her plan too.",
+    "Her evidence is specific and can be checked."
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "ptitle": "Article",
+   "passage": "(1) Our company should let staff work from home two days a week. (2) In a twelve-month trial with 400 employees, the company's own data showed that output rose by 9% on home days. (3) Staff also took 25% fewer sick days. (4) Some managers worry that teams will lose contact, and this is a fair concern. (5) However, teams in the trial still met in person three days a week.",
+   "q": "A student quotes sentence 2. Which is the best PROVE?",
+   "options": [
+    "This shows that output rose by 9%.",
+    "This is a trial.",
+    "This shows that working from home did not make staff lazy; it made them more productive, according to the company's own records.",
+    "This is in sentence 2."
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "hotspot",
+   "again": true,
+   "q": "Tap the sentence where the writer concedes a point.",
+   "sentences": [
+    "Our company should let staff work from home two days a week.",
+    "Staff also took 25% fewer sick days.",
+    "Some managers worry that teams will lose contact, and this is a fair concern.",
+    "However, teams in the trial still met in person three days a week."
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "mc",
+   "again": true,
+   "q": "Which sentence is the writer's turn back after the concession?",
+   "options": [
+    "Sentence 1",
+    "Sentence 2",
+    "Sentence 3",
+    "Sentence 5"
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "dropdown",
+   "again": true,
+   "q": "Frame the quotation.",
+   "text": "The writer {0} that staff “took 25% fewer sick days” {1}.",
+   "blanks": [
+    {
+     "options": [
+      "reports",
+      "wishes",
+      "guesses"
+     ]
+    },
+    {
+     "options": [
+      "(paragraph 3)",
+      "(sentence 3)",
+      "(page 1)"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "TELL · SHOW · PROVE",
+   "type": "mc",
+   "again": true,
+   "q": "Which is the best TELL sentence for a paragraph about this article?",
+   "options": [
+    "“In a twelve-month trial, output rose by 9%.”",
+    "The writer supports the plan with the company's own measured results.",
+    "I like working from home.",
+    "This shows that output rose."
+   ]
+  },
+  {
+   "skill": "Weakness",
+   "type": "mc",
+   "q": "A writer says, “Every expert agrees with me.” What should your PROVE say?",
+   "options": [
+    "This weakens the claim, because the writer names no expert and gives no study.",
+    "This proves that every expert agrees.",
+    "This is a strong quotation.",
+    "This is a fact."
+   ]
+  },
+  {
+   "skill": "Explaining evidence",
+   "type": "mc",
+   "q": "A paragraph has two long quotations and one short explanation. How do you improve it?",
+   "options": [
+    "Add a third quotation.",
+    "Remove the explanation.",
+    "Add your opinion.",
+    "Use shorter quotations and explain each one."
+   ]
+  },
+  {
+   "skill": "TELL · SHOW · PROVE",
+   "type": "mc",
+   "q": "In the lawyer metaphor, what are the articles?",
+   "options": [
+    "the judge",
+    "the jury",
+    "the evidence",
+    "the crime"
+   ]
+  },
+  {
+   "skill": "Paragraph order",
+   "type": "mc",
+   "q": "Which sentence should come first in a body paragraph?",
+   "options": [
+    "She writes that “…” (paragraph 2).",
+    "Ramos supports her claim with measured results.",
+    "This shows that…",
+    "In conclusion,…"
+   ]
+  },
+  {
+   "skill": "Framing quotations",
+   "type": "mc",
+   "q": "Why include the paragraph number?",
+   "options": [
+    "It shows exactly where the evidence is.",
+    "It makes the essay longer.",
+    "The rubric asks for page numbers.",
+    "It replaces the explanation."
+   ]
+  },
+  {
+   "skill": "Weakness",
+   "type": "hotspot",
+   "q": "Tap the sentence that is a prediction, not a measurement.",
+   "sentences": [
+    "Last year, 3,200 people used the night bus.",
+    "The survey had 900 answers.",
+    "Within five years, nobody will use the night bus.",
+    "The night bus costs 1 million riyals a year."
+   ]
+  },
+  {
+   "skill": "Formal style",
+   "type": "mc",
+   "q": "Which is the 60-second check question about quotations?",
+   "options": [
+    "Is every quotation long?",
+    "Did I quote the title?",
+    "Did I use only one article?",
+    "Is every quotation framed, with a paragraph number?"
+   ]
+  }
+ ],
+ "checklist": [
+  "explain TELL, SHOW and PROVE",
+  "frame a quotation with my own words and a paragraph number",
+  "choose a good framing verb in the present tense",
+  "write an explanation that passes the delete test",
+  "show a weakness in the weaker writer's argument",
+  "write a concession with “It is true that…” and turn back with “Even so”",
+  "build a six-sentence body paragraph",
+  "use the 60-second check"
+ ]
+}

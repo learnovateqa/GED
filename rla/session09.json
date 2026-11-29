@@ -1,0 +1,1405 @@
+{
+ "n": 9,
+ "title": "Writing, Revising & Editing",
+ "minutes": 90,
+ "intro": "You put everything together: a four-paragraph essay with a clear introduction, two body paragraphs, a concession and a conclusion. You learn a time plan for the 45 minutes. Then you revise the argument and edit the English with S.C.A.N.",
+ "essay": {
+  "mode": "full",
+  "practice": [
+   1,
+   4,
+   5
+  ],
+  "title": "Write the full essay",
+  "intro": "Choose a pair of articles. Write all **four paragraphs**: introduction, the stronger writer, the weaker writer with a concession, and conclusion. Aim for **400 to 450 words**. Then **revise** (5 questions) and **edit** (S.C.A.N.), and tick each box. Ms. Maria marks the three traits."
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Write it. Fix it. Finish it.",
+   "sub": "Writing, Revising & Editing"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Map** the four paragraphs.",
+      "**Write** a three-sentence introduction and conclusion.",
+      "**Join** the body paragraphs and concede one point.",
+      "**Revise** the argument, then **edit** with S.C.A.N."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The four-paragraph map",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Paragraph",
+       "Job"
+      ],
+      "rows": [
+       [
+        "1 · Introduction",
+        "the disagreement + your claim"
+       ],
+       [
+        "2 · The stronger writer",
+        "TELL · SHOW · PROVE · SHOW · PROVE"
+       ],
+       [
+        "3 · The weaker writer",
+        "weaknesses + one concession"
+       ],
+       [
+        "4 · Conclusion",
+        "your claim in new words"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The 45-minute plan",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Minutes",
+       "Do"
+      ],
+      "rows": [
+       [
+        "10",
+        "Read both articles and plan (4 boxes)"
+       ],
+       [
+        "4",
+        "Write the introduction"
+       ],
+       [
+        "24",
+        "Write the two body paragraphs"
+       ],
+       [
+        "4",
+        "Write the conclusion"
+       ],
+       [
+        "3",
+        "Check: revise and edit"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Watch the clock",
+   "blocks": [
+    {
+     "p": "After the introduction, about **31 minutes** are left."
+    },
+    {
+     "tip": "Short on time? Write a two-sentence conclusion. A finished essay scores better."
+    }
+   ]
+  },
+  {
+   "h": "The three-sentence introduction",
+   "blocks": [
+    {
+     "steps": [
+      "**The disagreement:** The two writers disagree about…",
+      "**Each writer:** Ramos argues that… Whitfield argues that…",
+      "**Your claim:** ______ presents the better-supported argument, because ______."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Weak or strong introduction?",
+   "blocks": [
+    {
+     "weak": "Buses are important. Many people take buses. In this essay I will talk about buses.",
+     "label": "weak",
+     "note": "No writers, no claim."
+    },
+    {
+     "strong": "The two writers disagree about free bus fares. Ramos argues that free fares would grow the service, while Whitfield argues that the city cannot afford them. Ramos presents the better-supported argument, because she uses measured results from a real pilot.",
+     "label": "strong"
+    }
+   ]
+  },
+  {
+   "h": "Body 1: the stronger writer",
+   "blocks": [
+    {
+     "flow": [
+      "TELL",
+      "SHOW",
+      "PROVE",
+      "SHOW",
+      "PROVE"
+     ]
+    },
+    {
+     "tip": "Write about the stronger writer first. It is your best evidence."
+    }
+   ]
+  },
+  {
+   "h": "The join",
+   "blocks": [
+    {
+     "p": "Start body paragraph 2 with a transition that turns to the other writer."
+    },
+    {
+     "list": [
+      "**In contrast,** Whitfield relies on…",
+      "**On the other hand,** Whitfield…",
+      "**Whitfield, however,** depends on…"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Body 2: the weaker writer",
+   "blocks": [
+    {
+     "flow": [
+      "TELL",
+      "SHOW a weakness",
+      "PROVE",
+      "Concede",
+      "Turn"
+     ]
+    },
+    {
+     "strong": "It is true that Whitfield gives one real figure. Even so, he never shows that free fares would make it worse.",
+     "label": "concession"
+    }
+   ]
+  },
+  {
+   "h": "The three-sentence conclusion",
+   "blocks": [
+    {
+     "steps": [
+      "**The fair point:** Whitfield is right that…",
+      "**The difference in method:** Ramos uses measurements, while Whitfield uses predictions.",
+      "**Your claim, new words:** For this reason, Ramos's position is the stronger one."
+     ]
+    },
+    {
+     "mistake": "No new quotations in the conclusion."
+    }
+   ]
+  },
+  {
+   "h": "Revise first: the argument",
+   "blocks": [
+    {
+     "steps": [
+      "Is my claim one clear sentence in paragraph 1?",
+      "Does every quotation have an explanation?",
+      "Did I concede one point, then turn?",
+      "Do my explanations pass the delete test?",
+      "Does my last sentence say the claim in new words?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Then edit: S.C.A.N.",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Letter",
+       "Check"
+      ],
+      "rows": [
+       [
+        "S",
+        "Subjects and verbs agree: the evidence **shows**"
+       ],
+       [
+        "C",
+        "Complete sentences: no “Because…” alone"
+       ],
+       [
+        "A",
+        "Agreement: one writer = he or she; writers act in the present"
+       ],
+       [
+        "N",
+        "Neat: no comma splices; its/it's; capitals"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Six essay errors",
+   "blocks": [
+    {
+     "list": [
+      "“I think” or “in my opinion”",
+      "A dropped quotation",
+      "Past tense for writers (Ramos ~~argued~~)",
+      "“They” for one writer",
+      "A comma splice",
+      "A new quotation in the conclusion"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Checkpoint: find the errors",
+   "blocks": [
+    {
+     "passage": "In my opinion Ramos is right. She argued that free fares grow the service, ridership rose. “It happens every time.” Whitfield gives no examples, they only predict.",
+     "title": "Student paragraph"
+    },
+    {
+     "p": "**Five errors:** opinion · past tense · comma splice · dropped quotation · “they” for one writer."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Four paragraphs. 10 · 4 · 24 · 4 · 3. Revise the argument, then edit the English."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Quiz",
+      "Full essay",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 10: Timed Extended Response Practice."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "The four-paragraph map",
+   "blocks": [
+    {
+     "p": "A clear essay has four paragraphs. Ms. Maria's practice target is **400 to 450 words**. A reader cares more about clear, explained evidence than about length."
+    },
+    {
+     "table": {
+      "head": [
+       "Paragraph",
+       "Job",
+       "About"
+      ],
+      "rows": [
+       [
+        "1 · Introduction",
+        "the disagreement, each writer's argument, your claim",
+        "3 sentences"
+       ],
+       [
+        "2 · The stronger writer",
+        "TELL · SHOW · PROVE · SHOW · PROVE · CLOSE",
+        "6 sentences"
+       ],
+       [
+        "3 · The weaker writer",
+        "weaknesses, one concession, the turn",
+        "6 sentences"
+       ],
+       [
+        "4 · Conclusion",
+        "the fair point, the difference in method, your claim in new words",
+        "3 sentences"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "1 · The 45-minute plan",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Minutes",
+       "Step",
+       "Clock (if you start at 0:00)"
+      ],
+      "rows": [
+       [
+        "10",
+        "Read the prompt and both articles. Mark them. Fill the 4-box plan.",
+        "0:00–0:10"
+       ],
+       [
+        "4",
+        "Write the introduction.",
+        "0:10–0:14"
+       ],
+       [
+        "24",
+        "Write the two body paragraphs (about 12 minutes each).",
+        "0:14–0:38"
+       ],
+       [
+        "4",
+        "Write the conclusion.",
+        "0:38–0:42"
+       ],
+       [
+        "3",
+        "Revise and edit.",
+        "0:42–0:45"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "If time is short, write a two-sentence conclusion. An essay with an ending scores better than one that stops in the middle."
+    }
+   ]
+  },
+  {
+   "h": "2 · The introduction",
+   "blocks": [
+    {
+     "steps": [
+      "**The disagreement:** The two writers disagree about whether ___.",
+      "**Each writer:** ___ argues that ___, while ___ argues that ___.",
+      "**Your claim:** ___ presents the better-supported argument, because ___."
+     ]
+    },
+    {
+     "weak": "Free buses are a big topic today. Some people like them and some do not. I will discuss this.",
+     "label": "weak",
+     "note": "No writers are named. There is no claim and no reason."
+    },
+    {
+     "strong": "The two writers disagree about whether the city should make buses free. Ramos argues that free fares would grow the service, while Whitfield argues that the city cannot pay for them. Ramos presents the better-supported argument, because she uses measured results from the city's own pilot.",
+     "label": "strong"
+    }
+   ]
+  },
+  {
+   "h": "3 · The body paragraphs and the join",
+   "blocks": [
+    {
+     "p": "**Body paragraph 1** proves your claim with the **stronger** writer: TELL · SHOW · PROVE · SHOW · PROVE · CLOSE."
+    },
+    {
+     "p": "**Body paragraph 2** begins with a **join**, a transition that turns to the other writer: *In contrast, On the other hand, However*. Then SHOW and PROVE the weaknesses."
+    },
+    {
+     "strong": "In contrast, Whitfield relies on predictions. He claims that service cuts happen “every time” (paragraph 2), but he names no city where this happened. This weakens his argument, because a prediction is not a measurement.",
+     "label": "the join"
+    },
+    {
+     "strong": "It is true that Whitfield reports a real deficit of “12 million riyals” (paragraph 4). Even so, he never shows that free fares would increase it, while Ramos shows that collecting fares itself costs money.",
+     "label": "concession"
+    }
+   ]
+  },
+  {
+   "h": "4 · The conclusion",
+   "blocks": [
+    {
+     "steps": [
+      "**The fair point:** Whitfield is right that free buses still cost money.",
+      "**The difference in method:** However, Ramos supports her claim with measurements, while Whitfield depends on stories and predictions.",
+      "**Your claim, new words:** For this reason, Ramos offers the stronger, better-supported position."
+     ]
+    },
+    {
+     "mistake": "Adding a new quotation or a new idea in the conclusion. The conclusion only closes."
+    }
+   ]
+  },
+  {
+   "h": "5 · Revise the argument",
+   "blocks": [
+    {
+     "p": "**Revising** means improving the ideas. Do it before you edit."
+    },
+    {
+     "steps": [
+      "Is my claim one clear sentence in paragraph 1?",
+      "Does every quotation have an explanation after it?",
+      "Did I agree with one point from the weaker writer, then turn with “Even so”?",
+      "Do my explanations pass the delete test?",
+      "Does my last sentence say the claim in new words?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "6 · Edit the English: S.C.A.N.",
+   "blocks": [
+    {
+     "p": "**Editing** means fixing the English. Use S.C.A.N. from Session 5."
+    },
+    {
+     "table": {
+      "head": [
+       "Letter",
+       "Check",
+       "Fix"
+      ],
+      "rows": [
+       [
+        "S · Subject and verb",
+        "The evidence ~~show~~ → shows",
+        "find the subject; match the verb"
+       ],
+       [
+        "C · Complete",
+        "~~Because she uses data.~~",
+        "join it to the sentence before"
+       ],
+       [
+        "A · Agreement",
+        "~~Whitfield … they~~ → he; ~~Ramos argued~~ → argues",
+        "one writer = he or she; present tense"
+       ],
+       [
+        "N · Neat",
+        "~~The plan works, it saves money.~~",
+        "a period, a semicolon, or comma + FANBOYS"
+       ]
+      ]
+     }
+    },
+    {
+     "mistake": "**Six essay errors:** “I think” · a dropped quotation · past tense for the writers · “they” for one writer · a comma splice · a new quotation in the conclusion."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "introduction",
+   "the first paragraph: the disagreement and your claim"
+  ],
+  [
+   "conclusion",
+   "the last paragraph: your claim in new words"
+  ],
+  [
+   "body paragraph",
+   "a middle paragraph that proves your claim"
+  ],
+  [
+   "the join",
+   "a transition at the start of body paragraph 2 that turns to the other writer"
+  ],
+  [
+   "concession",
+   "agreeing with one fair point from the other side"
+  ],
+  [
+   "revise",
+   "improve the ideas and the argument"
+  ],
+  [
+   "edit",
+   "fix grammar, punctuation and spelling"
+  ],
+  [
+   "S.C.A.N.",
+   "Subject and verb · Complete · Agreement · Neat"
+  ],
+  [
+   "comma splice",
+   "two sentences joined with only a comma"
+  ],
+  [
+   "present tense",
+   "the verb form for now: Ramos argues, Whitfield claims"
+  ],
+  [
+   "formal tone",
+   "serious, careful English with no slang and no “I think”"
+  ],
+  [
+   "time plan",
+   "how you divide the 45 minutes: 10 · 4 · 24 · 4 · 3"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Essay structure",
+   "type": "drag",
+   "q": "Match each paragraph to its job.",
+   "items": [
+    "Paragraph 1",
+    "Paragraph 2",
+    "Paragraph 3",
+    "Paragraph 4"
+   ],
+   "targets": [
+    "The disagreement and my claim",
+    "The stronger writer",
+    "The weaker writer + concession",
+    "My claim in new words"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Introduction, stronger writer, weaker writer with a concession, conclusion."
+  },
+  {
+   "level": "easy",
+   "skill": "Time plan",
+   "type": "dropdown",
+   "q": "Complete the 45-minute plan.",
+   "text": "Read and plan: {0} minutes. Introduction: 4. Body paragraphs: {1} minutes. Conclusion: 4. Check: 3.",
+   "blanks": [
+    {
+     "options": [
+      "2",
+      "10",
+      "20"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "10",
+      "24",
+      "35"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "10 + 4 + 24 + 4 + 3 = 45 minutes."
+  },
+  {
+   "level": "easy",
+   "skill": "Introduction",
+   "type": "mc",
+   "q": "Which is the claim sentence of an introduction?",
+   "options": [
+    "Buses are important.",
+    "Ramos presents the better-supported argument, because she uses measured results.",
+    "In this essay, I will write about buses.",
+    "Many people take the bus."
+   ],
+   "answer": 1,
+   "why": "The claim names the stronger writer and gives a reason with “because”."
+  },
+  {
+   "level": "easy",
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "q": "Fix the verb.",
+   "text": "The evidence in both articles {0} that the topic is complex.",
+   "blanks": [
+    {
+     "options": [
+      "show",
+      "shows",
+      "showing"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "The subject is “The evidence” (one thing). Cover “in both articles”: the evidence shows."
+  },
+  {
+   "level": "easy",
+   "skill": "Revise or edit",
+   "type": "drag",
+   "q": "Is each task revising (ideas) or editing (English)?",
+   "items": [
+    "Add an explanation after a quotation.",
+    "Fix a comma splice.",
+    "Make the claim clearer.",
+    "Change “argued” to “argues”."
+   ],
+   "targets": [
+    "Revising",
+    "Editing"
+   ],
+   "answer": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "why": "Revising improves the ideas. Editing fixes the English."
+  },
+  {
+   "level": "guided",
+   "skill": "Introduction",
+   "type": "drag",
+   "q": "Put the introduction in order.",
+   "items": [
+    "The two writers disagree about whether shops should rely on self-checkout machines.",
+    "One writer argues that the machines cost shops more than they save, while the other argues that customers prefer them.",
+    "The first writer presents the better-supported argument, because he uses a national stocktake and a survey of 4,100 shoppers."
+   ],
+   "targets": [
+    "1 · The disagreement",
+    "2 · Each writer",
+    "3 · My claim"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Disagreement, each writer's position, then your claim with a reason."
+  },
+  {
+   "level": "guided",
+   "skill": "The join",
+   "type": "dropdown",
+   "q": "Choose the best start for body paragraph 2.",
+   "text": "{0} Whitfield relies on stories and predictions.",
+   "blanks": [
+    {
+     "options": [
+      "In contrast,",
+      "For example,",
+      "In addition,",
+      "Therefore,"
+     ],
+     "answer": 0
+    }
+   ],
+   "why": "Body paragraph 2 turns from the stronger writer to the weaker one. That is a contrast."
+  },
+  {
+   "level": "guided",
+   "skill": "Conclusion",
+   "type": "mc",
+   "q": "Which sentence should NOT be in the conclusion?",
+   "options": [
+    "Whitfield is right that free buses still cost money.",
+    "However, Ramos uses measurements, while Whitfield uses predictions.",
+    "Ramos also writes that “Buses that had been running four minutes behind schedule began arriving on time” (paragraph 2).",
+    "For this reason, Ramos offers the stronger position."
+   ],
+   "answer": 2,
+   "why": "C adds a new quotation. The conclusion closes; it does not add new evidence."
+  },
+  {
+   "level": "guided",
+   "skill": "S.C.A.N. editing",
+   "type": "hotspot",
+   "ptitle": "A student's paragraph",
+   "q": "Tap the sentence with a comma splice.",
+   "sentences": [
+    "Ramos uses evidence from the pilot report.",
+    "The report is public, anyone can check it.",
+    "This makes her argument hard to dismiss.",
+    "Whitfield offers no report of his own."
+   ],
+   "answer": 1,
+   "why": "“The report is public” and “anyone can check it” are two sentences joined by a comma. Fix: The report is public, so anyone can check it."
+  },
+  {
+   "level": "guided",
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "q": "Fix the agreement.",
+   "text": "Whitfield says that fares help riders value the bus, but {0} gives no study to prove it.",
+   "blanks": [
+    {
+     "options": [
+      "they",
+      "he",
+      "it",
+      "we"
+     ],
+     "answer": 1
+    }
+   ],
+   "why": "Whitfield is one person. In this essay he is “he”."
+  },
+  {
+   "level": "application",
+   "skill": "Introduction",
+   "type": "mc",
+   "q": "Which introduction is strongest?",
+   "options": [
+    "Self-checkout is everywhere. Some people like it. I will talk about it.",
+    "The two writers disagree about self-checkout machines. Achterberg argues that the machines cost shops more than they save, while Reyes argues that customers prefer them. Achterberg presents the better-supported argument, because he uses a national stocktake and a survey of 4,100 shoppers.",
+    "I think self-checkout machines are great because I hate queues.",
+    "Achterberg is wrong and Reyes is right."
+   ],
+   "answer": 1,
+   "why": "B has all three parts: the disagreement, each writer's argument and a claim with a reason about evidence."
+  },
+  {
+   "level": "application",
+   "skill": "Concession",
+   "type": "mc",
+   "q": "Where does the concession usually go?",
+   "options": [
+    "in body paragraph 2, about the weaker writer",
+    "in the first sentence of the introduction",
+    "in the conclusion as a new quotation",
+    "nowhere"
+   ],
+   "answer": 0,
+   "why": "In body paragraph 2 you agree with one fair point from the weaker writer, then turn back with “Even so”. The conclusion can mention the fair point briefly, without a new quotation."
+  },
+  {
+   "level": "application",
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "ptitle": "A student's paragraph",
+   "q": "Edit the paragraph.",
+   "text": "Ramos {0} that the city spends money to collect fares. {1} she uses the authority's own report. This {2} her argument strong.",
+   "blanks": [
+    {
+     "options": [
+      "argued",
+      "argues",
+      "arguing"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "Because",
+      "To prove this,",
+      "Which"
+     ],
+     "answer": 1
+    },
+    {
+     "options": [
+      "make",
+      "makes",
+      "making"
+     ],
+     "answer": 2
+    }
+   ],
+   "why": "Writers act in the present: argues. “Because she uses…” alone would be a fragment, so use “To prove this,”. “This” is singular: makes."
+  },
+  {
+   "level": "application",
+   "skill": "Revise or edit",
+   "type": "mc",
+   "q": "Revision question: “Does every quotation have an explanation?” A student finds a quotation with no PROVE. What should they do?",
+   "options": [
+    "Delete the essay.",
+    "Add another quotation.",
+    "Change the claim.",
+    "Add a sentence like “This shows that…” that explains what the quotation proves."
+   ],
+   "answer": 3,
+   "why": "Every SHOW needs a PROVE."
+  },
+  {
+   "level": "application",
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "You finish your introduction at minute 20. What should you do?",
+   "options": [
+    "Start again.",
+    "Write shorter body paragraphs and keep time for a short conclusion.",
+    "Skip the conclusion.",
+    "Rewrite the introduction."
+   ],
+   "answer": 1,
+   "why": "You are 6 minutes behind the plan. Keep moving: shorter body paragraphs, then a short conclusion. A finished essay scores better."
+  },
+  {
+   "level": "challenge",
+   "skill": "S.C.A.N. editing",
+   "type": "hotspot",
+   "ptitle": "Checkpoint",
+   "q": "Tap the sentence with a dropped quotation.",
+   "sentences": [
+    "In contrast, Whitfield relies on predictions.",
+    "“It happens every time.”",
+    "He does not name a single city where fares were removed and service was cut.",
+    "This weakens his argument."
+   ],
+   "answer": 1,
+   "why": "The quotation stands alone. Frame it: He claims that cuts happen “every time” (paragraph 2)."
+  },
+  {
+   "level": "challenge",
+   "skill": "S.C.A.N. editing",
+   "type": "drag",
+   "q": "Name the error in each sentence.",
+   "items": [
+    "In my opinion, Ramos is right.",
+    "Ramos argued that free fares help.",
+    "The pilot worked, ridership rose.",
+    "Whitfield is clear, but they give no data."
+   ],
+   "targets": [
+    "“I think” / opinion",
+    "Past tense for a writer",
+    "Comma splice",
+    "“They” for one writer"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "These are four of the six essay errors."
+  },
+  {
+   "level": "challenge",
+   "skill": "Conclusion",
+   "type": "drag",
+   "q": "Put the conclusion in order.",
+   "items": [
+    "Whitfield is right that free buses still cost money.",
+    "However, Ramos supports her claim with measurements, while Whitfield depends on predictions.",
+    "For this reason, Ramos offers the stronger, better-supported position."
+   ],
+   "targets": [
+    "1 · The fair point",
+    "2 · The difference in method",
+    "3 · My claim in new words"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "The fair point, the difference in method, then the claim in new words."
+  },
+  {
+   "level": "challenge",
+   "skill": "Revise or edit",
+   "type": "mc",
+   "q": "A student's claim is: “Both writers have good points about buses.” What is the best revision?",
+   "options": [
+    "Leave it.",
+    "Ramos presents the better-supported argument, because her evidence comes from a measured pilot.",
+    "Buses are good.",
+    "I agree with both writers."
+   ],
+   "answer": 1,
+   "why": "“Both have good points” does not decide. A claim must name the better-supported writer and give a reason."
+  },
+  {
+   "level": "challenge",
+   "skill": "Essay structure",
+   "type": "mc",
+   "q": "Why write about the stronger writer first?",
+   "options": [
+    "It is a rule of grammar.",
+    "The weaker writer is not important.",
+    "Your best evidence comes first, so the reader sees your proof early.",
+    "It makes the essay longer."
+   ],
+   "answer": 2,
+   "why": "Starting with your strongest proof makes your claim clear from the beginning."
+  }
+ ],
+ "quiz": [
+  {
+   "skill": "Essay structure",
+   "type": "mc",
+   "q": "How many paragraphs are in the essay map?",
+   "options": [
+    "two",
+    "three",
+    "four",
+    "six"
+   ]
+  },
+  {
+   "skill": "Essay structure",
+   "type": "drag",
+   "q": "Match each paragraph to its job.",
+   "items": [
+    "Introduction",
+    "Body 1",
+    "Body 2",
+    "Conclusion"
+   ],
+   "targets": [
+    "the disagreement and my claim",
+    "the stronger writer",
+    "the weaker writer and a concession",
+    "my claim in new words"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "How many minutes are planned for reading and planning?",
+   "options": [
+    "3",
+    "4",
+    "10",
+    "24"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "How many minutes are planned for the two body paragraphs?",
+   "options": [
+    "10",
+    "15",
+    "24",
+    "35"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "What do you do in the last 3 minutes?",
+   "options": [
+    "read the articles",
+    "revise and edit",
+    "write the introduction",
+    "start a new essay"
+   ]
+  },
+  {
+   "skill": "Introduction",
+   "type": "drag",
+   "q": "Put the introduction in order.",
+   "items": [
+    "The two writers disagree about a four-day work week.",
+    "Lindqvist argues one thing, while Mbeki argues another.",
+    "___ presents the better-supported argument, because ___."
+   ],
+   "targets": [
+    "Sentence 1",
+    "Sentence 2",
+    "Sentence 3"
+   ]
+  },
+  {
+   "skill": "Introduction",
+   "type": "mc",
+   "q": "Which is the best claim sentence?",
+   "options": [
+    "Work weeks are a big topic.",
+    "I want a four-day week.",
+    "Mbeki presents the better-supported argument, because she uses a six-month trial of sixty-one companies.",
+    "Both writers are interesting."
+   ]
+  },
+  {
+   "skill": "Introduction",
+   "type": "mc",
+   "q": "What is wrong with this introduction? “Many people work. Work is hard. I will write about work.”",
+   "options": [
+    "It names no writers and has no claim.",
+    "It is too formal.",
+    "It has a quotation.",
+    "It is too long."
+   ]
+  },
+  {
+   "skill": "The join",
+   "type": "dropdown",
+   "q": "Choose the join for body paragraph 2.",
+   "text": "{0} Whitfield depends on predictions.",
+   "blanks": [
+    {
+     "options": [
+      "On the other hand,",
+      "For example,",
+      "Similarly,",
+      "Also,"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "The join",
+   "type": "mc",
+   "q": "What does the join do?",
+   "options": [
+    "ends the essay",
+    "gives a new quotation",
+    "states your opinion",
+    "turns from the stronger writer to the weaker one"
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "dropdown",
+   "q": "Complete the concession.",
+   "text": "{0} Whitfield reports a real deficit. {1}, he does not show that free fares would make it larger.",
+   "blanks": [
+    {
+     "options": [
+      "It is true that",
+      "Because",
+      "Therefore"
+     ]
+    },
+    {
+     "options": [
+      "Even so",
+      "For instance",
+      "Similarly"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Conclusion",
+   "type": "drag",
+   "q": "Put the conclusion in order.",
+   "items": [
+    "Okafor is right that the change has a real cost for the bus budget.",
+    "However, Sandhu supports her claim with sleep research, while Okafor relies on his own experience.",
+    "For this reason, Sandhu offers the better-supported position."
+   ],
+   "targets": [
+    "1 · The fair point",
+    "2 · The difference in method",
+    "3 · My claim in new words"
+   ]
+  },
+  {
+   "skill": "Conclusion",
+   "type": "mc",
+   "q": "What should NOT be in a conclusion?",
+   "options": [
+    "your claim in new words",
+    "the difference in method",
+    "a new quotation",
+    "the fair point"
+   ]
+  },
+  {
+   "skill": "Revise or edit",
+   "type": "drag",
+   "q": "Revising or editing?",
+   "items": [
+    "Make the claim clearer.",
+    "Fix “the data show” agreement.",
+    "Add an explanation after a quotation.",
+    "Fix a comma splice."
+   ],
+   "targets": [
+    "Revising",
+    "Editing"
+   ]
+  },
+  {
+   "skill": "Revise or edit",
+   "type": "mc",
+   "q": "Which do you do first?",
+   "options": [
+    "edit the English",
+    "revise the argument",
+    "count the words",
+    "write a new introduction"
+   ]
+  },
+  {
+   "skill": "Revise or edit",
+   "type": "mc",
+   "q": "Which is a revision question?",
+   "options": [
+    "Does every quotation have an explanation?",
+    "Are my apostrophes correct?",
+    "Is “Monday” capitalized?",
+    "Are my commas correct?"
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "drag",
+   "q": "What does each letter of S.C.A.N. stand for?",
+   "items": [
+    "S",
+    "C",
+    "A",
+    "N"
+   ],
+   "targets": [
+    "Subject and verb",
+    "Complete",
+    "Agreement",
+    "Neat"
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "ptitle": "A student's essay",
+   "passage": "(1) The two writers disagree about whether the city should make buses free. (2) Ramos argues that free fares would grow the service, while Whitfield argues that the city cannot pay for them. (3) Ramos presents the better-supported argument, because she uses measured results.\n\n(4) Ramos supports her claim with evidence from a real pilot. (5) She reports that “Ridership on those routes rose by thirty-one percent” (paragraph 2). (6) This shows that free fares brought new riders. (7) The results in her report _____ easy to check.",
+   "q": "Read the essay. Choose the correct verb for sentence 7.",
+   "text": "The results in her report {0} easy to check.",
+   "blanks": [
+    {
+     "options": [
+      "is",
+      "are",
+      "was being"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "again": true,
+   "q": "The student adds sentence 8. Choose the correct option.",
+   "text": "(8) {0}",
+   "blanks": [
+    {
+     "options": [
+      "Because the report is public.",
+      "The report is public, anyone can read it.",
+      "The report is public, so anyone can read it."
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "again": true,
+   "q": "The student starts paragraph 3. Choose the correct option.",
+   "text": "(9) In contrast, Whitfield {0} on stories.",
+   "blanks": [
+    {
+     "options": [
+      "relied",
+      "relies",
+      "relying"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "dropdown",
+   "again": true,
+   "q": "Continue paragraph 3.",
+   "text": "(10) He describes waiting for a late bus, but {0} story is only one day at one stop.",
+   "blanks": [
+    {
+     "options": [
+      "their",
+      "his",
+      "there",
+      "they're"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Concession",
+   "type": "dropdown",
+   "again": true,
+   "q": "Continue paragraph 3.",
+   "text": "(11) {0} Whitfield reports a real deficit of “12 million riyals” (paragraph 4).",
+   "blanks": [
+    {
+     "options": [
+      "It is true that",
+      "In conclusion,",
+      "For example,"
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "Introduction",
+   "type": "mc",
+   "again": true,
+   "q": "Which sentence in the essay is the claim?",
+   "options": [
+    "Sentence 1",
+    "Sentence 2",
+    "Sentence 3",
+    "Sentence 5"
+   ]
+  },
+  {
+   "skill": "Essay structure",
+   "type": "mc",
+   "again": true,
+   "q": "Which sentence is a TELL?",
+   "options": [
+    "Sentence 4",
+    "Sentence 5",
+    "Sentence 6",
+    "Sentence 7"
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "hotspot",
+   "ptitle": "Checkpoint",
+   "q": "Tap the sentence with an error.",
+   "sentences": [
+    "Achterberg uses a national stocktake of shop losses.",
+    "He also uses a survey of 4,100 shoppers.",
+    "Reyes argued that customers prefer the machines.",
+    "Achterberg's evidence is more specific."
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "hotspot",
+   "ptitle": "Checkpoint",
+   "q": "Tap the fragment.",
+   "sentences": [
+    "Sandhu uses research on teenage sleep.",
+    "Because the studies measured grades and attendance.",
+    "This makes her evidence strong.",
+    "Okafor relies on his own school days."
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "hotspot",
+   "ptitle": "Checkpoint",
+   "q": "Tap the sentence that is not formal.",
+   "sentences": [
+    "Haddad argues that monitoring protects company data.",
+    "Fischer argues that monitoring lowers trust.",
+    "Honestly, I think spying on workers is creepy.",
+    "Fischer supports her claim with a study of 2,400 employees."
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The writers disagrees about the plan.",
+    "The writers disagreeing about the plan.",
+    "The writers was disagreeing about the plan.",
+    "The writers disagree about the plan."
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Fischer uses a survey, it has 500 answers.",
+    "Fischer uses a survey it has 500 answers.",
+    "Fischer uses a survey; it has 500 answers.",
+    "Fischer uses, a survey it has 500 answers."
+   ]
+  },
+  {
+   "skill": "Essay structure",
+   "type": "mc",
+   "q": "Ms. Maria's practice target for the full essay is:",
+   "options": [
+    "100–150 words",
+    "200–250 words",
+    "400–450 words",
+    "800–1,000 words"
+   ]
+  },
+  {
+   "skill": "Revise or edit",
+   "type": "mc",
+   "q": "A student's essay has no concession. Which revision question finds this?",
+   "options": [
+    "Is my claim in paragraph 1?",
+    "Did I agree with one point from the weaker writer, then turn?",
+    "Are my commas correct?",
+    "Is my last sentence new?"
+   ]
+  },
+  {
+   "skill": "Time plan",
+   "type": "mc",
+   "q": "You have 4 minutes left and no conclusion. What should you do?",
+   "options": [
+    "Write a short two- or three-sentence conclusion.",
+    "Leave it.",
+    "Start a new body paragraph.",
+    "Rewrite the introduction."
+   ]
+  },
+  {
+   "skill": "Essay structure",
+   "type": "mc",
+   "q": "Which writer goes in body paragraph 1?",
+   "options": [
+    "the weaker writer",
+    "the writer you like",
+    "the first article, always",
+    "the stronger writer"
+   ]
+  },
+  {
+   "skill": "Conclusion",
+   "type": "mc",
+   "q": "Which is the best final sentence?",
+   "options": [
+    "That is all I have to say.",
+    "In my opinion, school should start later.",
+    "For this reason, Sandhu offers the better-supported position.",
+    "Okafor also writes that “…” (paragraph 3)."
+   ]
+  },
+  {
+   "skill": "S.C.A.N. editing",
+   "type": "drag",
+   "q": "Name the error.",
+   "items": [
+    "Whitfield argued that fares matter.",
+    "Ramos is strong, Whitfield is weak.",
+    "Okafor tells one story, but they give no data.",
+    "I think Reyes is right."
+   ],
+   "targets": [
+    "Past tense for a writer",
+    "Comma splice",
+    "“They” for one writer",
+    "Opinion"
+   ]
+  }
+ ],
+ "checklist": [
+  "map an essay in four paragraphs",
+  "use the 45-minute plan: 10 · 4 · 24 · 4 · 3",
+  "write a three-sentence introduction with a clear claim",
+  "write about the stronger writer first, with TELL · SHOW · PROVE",
+  "start body paragraph 2 with a join and include a concession",
+  "write a three-sentence conclusion with no new quotation",
+  "revise the argument with the five questions",
+  "edit the English with S.C.A.N. and avoid the six essay errors"
+ ]
+}

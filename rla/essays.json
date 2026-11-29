@@ -1,0 +1,157 @@
+[
+ {
+  "id": 1,
+  "topic": "Free bus fares",
+  "prompt": "The two articles present different positions on whether the city should make bus travel free. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Ramos",
+    "title": "Make the Buses Free",
+    "author": "by Elena Ramos",
+    "paras": [
+     "Every weekday morning, about forty thousand people in this city climb onto a bus and pay a fare of two riyals. They do it because they have to get to work. The question in front of the council is not whether those trips will happen. It is whether we should keep charging for them — and whether charging is actually earning us anything.",
+     "We already have the answer, because we already ran the experiment. For six months last year, the transit authority suspended fares on the four Eastside routes. Ridership on those routes rose by thirty-one percent. Boarding times fell by an average of forty seconds per stop, because drivers were no longer handling cash and checking passes. Buses that had been running four minutes behind schedule began arriving on time. None of this is a prediction. It is a measurement, and it is published in the authority's own pilot report.",
+     "Collecting the fare is not free either. According to that same report, the transit authority spends about eighteen cents of every fare riyal on collection: the machines, the maintenance of the machines, the card system, the inspectors, and the accounting. Nearly one fare in five is consumed by the act of taking the fare. A business that spent eighteen percent of its revenue on the privilege of collecting that revenue would be asked some hard questions.",
+     "There is also the question of who pays. The transit department's 2024 rider survey found that forty-one percent of bus riders earn less than the city's median wage. For a worker on the lowest pay grade, the daily return fare is roughly one hour of work every week. A fare is not a small charge for everyone. It is a small charge for some people and a real one for others.",
+     "I will concede one thing to those who disagree: a free bus is not a bus that costs nothing. The money would come from general funds, and general funds are finite. But three cities that removed fares in the last decade still operated the same number of routes three years later, which suggests the collapse in service that critics predict has not actually happened where it has been tried. Meanwhile this city spends more each year resurfacing roads than the entire bus network costs to run."
+    ]
+   },
+   {
+    "tab": "Article 2 — Whitfield",
+    "title": "Someone Has to Pay",
+    "author": "by Daniel Whitfield",
+    "paras": [
+     "Last Tuesday I waited eleven minutes for the number 12 bus, and when it finally arrived there was nowhere to sit. A woman with two shopping bags stood the whole way. This is the system that some people now want to expand by making it free. I would suggest we make it work first.",
+     "The argument for free fares always sounds generous, and it always ends the same way. Take away the fare and you take away the revenue. Take away the revenue and the service is cut. It happens every time, because it has to happen — buses cost money to run whether or not anyone pays to board them. A promise of free transport is really a promise that somebody else will pay, and that somebody is usually the taxpayer who never uses the bus at all.",
+     "There is a deeper problem, and everyone knows it even if nobody says it out loud. People do not value what they do not pay for. A fare, even a small one, tells the rider that this journey has a cost and that the vehicle they are sitting in belongs to something larger than themselves. Remove it and you invite a decline that no budget line can measure.",
+     "I will be fair about the numbers where I have them. The city's transit fund closed last year with a deficit of 12 million riyals, according to the council's own published accounts. That is a real figure and it is not improving. Into that deficit, supporters of free fares propose to pour a further loss of every riyal currently collected at the farebox. It is not obvious to me where that money is supposed to come from.",
+     "So I ask the council a simple question. If the buses are free, who pays for the driver? Who pays for the diesel, the depot, the mechanic at two in the morning? The people demanding free transport have not answered that, and until they do, this proposal is a slogan rather than a policy. My prediction is that within five years of going free, this city would be running fewer buses than it does today."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "topic": "Later school start times",
+  "prompt": "The two articles present different positions on whether secondary schools should start the day later. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Sandhu",
+    "title": "Let Them Sleep",
+    "author": "by Dr. Priya Sandhu",
+    "paras": [
+     "Every argument about school start times eventually reaches the same objection: teenagers should simply go to bed earlier. I want to set that objection aside with evidence rather than opinion, because the biology here is not a matter of discipline.",
+     "During adolescence the body's sleep timing shifts later by roughly two hours and does not shift back until the early twenties. This is not laziness and it is not a habit. The National Sleep Research Centre's 2023 review of forty-one studies found the same delay in every country examined, including countries where children are put to bed strictly. Telling a fifteen-year-old to fall asleep at nine is closer to telling an adult to fall asleep at seven.",
+     "We also have local results. When the Northfield district moved its secondary start from 7:30 to 8:45 three years ago, average student sleep rose by thirty-four minutes on school nights. Unexcused absences fell by nineteen percent. The district's own attendance office published both figures, and neither has reversed in the three years since.",
+     "The safety evidence is harder to dismiss. In the two years after the change, road collisions involving drivers aged sixteen to eighteen during the morning commute fell by twenty-eight percent in that district, while remaining flat in the three neighbouring districts that kept the earlier start. Three separate districts, one change, one difference in outcome.",
+     "I accept that a later start creates real problems. Sports practice runs into the evening, and families who rely on older children for after-school care are genuinely inconvenienced. Those are costs, and they should be planned for rather than waved away. But they are scheduling costs, and scheduling can be changed. Adolescent sleep biology cannot."
+    ]
+   },
+   {
+    "tab": "Article 2 — Okafor",
+    "title": "The Day Still Has Twenty-Four Hours",
+    "author": "by Martin Okafor",
+    "paras": [
+     "My daughter's school moved its start time back by an hour two years ago. She does not sleep more. She stays up later. Every parent I have spoken to says the same thing, and I suspect most parents reading this are nodding.",
+     "This is the flaw at the centre of the whole proposal. You cannot legislate what time a teenager falls asleep. Move the start time and the bedtime moves with it, because the phone does not switch itself off at ten o'clock. Everybody knows this. We are being asked to rebuild the school day around a change that students will simply absorb and then cancel out.",
+     "There is a cost, and it is not small. Our district's transport office reported that redrawing the bus contracts to stagger the new timetable added 1.4 million to the annual budget. That figure is in the published accounts and nobody disputes it. It came out of the same budget that pays for teaching assistants.",
+     "Then there is everything the timetable touches. Practice ends after dark. Part-time jobs become impossible. Younger siblings come home to an empty house because the older one is still at school. These are not small inconveniences to a working family; they are the difference between a week that functions and one that does not.",
+     "Schools exist to prepare young people for the world of work, and that world begins early. A student who cannot rise at half past six will struggle at eighteen when an employer expects it. My prediction is that within a decade the districts that made this change will quietly reverse it, and we will have spent a great deal of money learning something we could have reasoned out in advance."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "topic": "Monitoring staff computers",
+  "prompt": "The two articles present different positions on whether employers should monitor what staff do on work computers. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Haddad",
+    "title": "If You Have Nothing to Hide",
+    "author": "by Omar Haddad",
+    "paras": [
+     "A company laptop is company property. So is the hour the employee is being paid for. I find it strange that this has become controversial, and stranger still that the people most opposed to monitoring are usually the ones with the least to show for their afternoons.",
+     "Let me be concrete about what is at stake. A single data breach caused by careless staff behaviour cost one regional firm 3.2 million last year, according to the industry security report published in March. Monitoring software would have flagged the file transfer that caused it within seconds. That is a real number and it is the reason boards are asking this question at all.",
+     "Beyond security, there is the simple matter of fairness. In every office I have managed, a small number of people carried a larger share of the work while others spent the afternoon somewhere else entirely. Monitoring does not punish the diligent. It makes the difference visible, which is exactly what the diligent have always wanted.",
+     "Employees say monitoring destroys trust. I would say the opposite: it replaces a vague suspicion with a clear record. A manager who can see the work does not need to guess, and an employee who is doing the work has nothing to fear from being seen doing it. That is not surveillance. That is simply an accurate account of the day.",
+     "The objection is really about comfort, not principle. Nobody complains about the security camera at the office entrance, or the badge that records when they arrive. Extending the same ordinary accountability to the machine they work on all day is not a new intrusion. It is the same one, and I expect that within five years it will be as unremarkable as the badge."
+    ]
+   },
+   {
+    "tab": "Article 2 — Fischer",
+    "title": "Watching Does Not Work",
+    "author": "by Lena Fischer",
+    "paras": [
+     "The case for monitoring rests on an assumption that sounds obvious and turns out to be false: that people who know they are watched do more work. The evidence points the other way, and it has for some time.",
+     "The Institute for Work Research tracked 2,400 employees across eleven firms for eighteen months, half of them under active monitoring software. Measured output in the monitored group was four percent lower at the end of the period. The researchers attributed the gap to what they called defensive activity — time spent appearing busy rather than being busy, which the software counts as work and a manager cannot distinguish.",
+     "Monitoring also costs money at the other end. In the same study, voluntary resignations in monitored teams ran at twenty-three percent annually against fourteen percent in unmonitored teams. Replacing a skilled employee costs somewhere between six and nine months of that employee's salary. A firm that introduces monitoring to protect against occasional waste frequently pays more in turnover than the waste was ever worth.",
+     "There is a narrower case that does hold. Where specific, regulated data is involved — medical records, client payment details — targeted logging of who opened which file is both lawful and sensible, and it is what the security incidents people cite actually involve. That is a different thing from recording keystrokes and taking screenshots every two minutes, and the two are routinely confused in this debate.",
+     "Two firms in the same sector, studied side by side, make the point. The one that introduced full monitoring reported a small drop in security incidents and a large rise in turnover. The one that introduced file-level logging alone reported the same drop in incidents and no change in turnover. If the goal is security, the narrow tool achieved it. The broad one mostly achieved resignations."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "topic": "The four-day work week",
+  "prompt": "The two articles present different positions on whether companies should move to a four-day work week. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Lindqvist",
+    "title": "The Missing Fifth Day",
+    "author": "by Peter Lindqvist",
+    "paras": [
+     "I ran a manufacturing business for nineteen years. When people describe the four-day week to me, I recognise the tone immediately. It is the tone of someone who has never had to explain to a customer why the delivery did not arrive.",
+     "Work does not compress. That is the part the enthusiasts never address. A week contains a certain quantity of orders, calls, repairs and deliveries, and removing a day does not remove the work — it moves it. My people would have finished Thursday exhausted and started Monday behind. Anyone who has actually run a schedule knows this in their bones.",
+     "There is one figure I will put forward, because it is the one that matters. The national employers' federation reported in February that in continuous-operation sectors — manufacturing, logistics, healthcare — a four-day arrangement raised staffing costs by between nine and fourteen percent, because the fifth day still has to be covered by somebody. That is published and it is not disputed.",
+     "Notice which companies appear in the celebrated trials. Software firms. Design agencies. Consultancies. Places where the output is a document and the deadline is soft. Nobody is running these trials in a hospital ward or a container port, and there is a reason for that, even if the reports politely avoid saying so.",
+     "So I am sceptical, and I think the scepticism is earned. My expectation is that in ten years the four-day week will be remembered as something a certain kind of office did for a while, and the rest of the economy will still be working five days, because the work is still there on the fifth day and somebody still has to do it."
+    ]
+   },
+   {
+    "tab": "Article 2 — Mbeki",
+    "title": "Four Days Is Enough",
+    "author": "by Grace Mbeki",
+    "paras": [
+     "The objection to a shorter week has always been that output would fall. That was a reasonable thing to assume before anybody tested it properly. It is no longer reasonable, because it has now been tested at scale.",
+     "The largest trial to date followed sixty-one companies and about 2,900 employees for six months, with no reduction in pay. Revenue across the participating firms rose by 1.4 percent on average against the same period the previous year. Fifty-six of the sixty-one companies chose to continue after the trial ended. Those figures come from the independent research team that ran the evaluation, not from the companies themselves.",
+     "The health results were larger than the financial ones. Days lost to sickness fell by sixty-five percent across the trial. Resignations fell by fifty-seven percent against the previous year. For an employer, those two numbers alone often exceed the cost of the fifth day, because absence and replacement hiring are among the most expensive things a company routinely pays for.",
+     "How the time is recovered is not mysterious, and the trial documented it: fewer and shorter meetings, less email, and a working day with fewer interruptions. Employees reported that the deadline did the work — given four days instead of five, the low-value activity was the first thing to go. This is a change in how time is used, not a demand that people work faster.",
+     "I want to be fair about the limits. Most participating firms were in offices and services, and the evaluation says plainly that continuous-operation sectors need a different model, usually shift redesign rather than a shorter week. That is a real qualification. But it narrows where the evidence applies; it does not undo the evidence itself."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "topic": "Self-checkout machines",
+  "prompt": "The two articles present different positions on whether shops should rely on self-checkout machines. Analyze both articles to determine which position is better supported. Use relevant and specific evidence from BOTH articles to support your response.",
+  "passages": [
+   {
+    "tab": "Article 1 — Achterberg",
+    "title": "Who Is Actually Working Here?",
+    "author": "by Samuel Achterberg",
+    "paras": [
+     "Self-checkout arrived with a simple promise: shorter queues and lower costs. Fifteen years of trading data are now available, and on both counts the promise has held up poorly.",
+     "Start with losses. The national retail association's 2024 stocktake found that shops where more than half of transactions went through self-checkout recorded unrecovered stock losses of 3.9 percent of turnover, against 1.4 percent in shops with staffed lanes only. Most of that gap is not deliberate theft. It is scanning errors that nobody catches, because the person scanning has no training and no reason to check.",
+     "The staffing saving is also smaller than it appears. The same report found that each bank of six machines required an average of 1.6 staff present to clear errors, verify age-restricted items and reset frozen terminals. A staffed lane needs one. The machines did not remove the worker; they moved the worker to the middle of the floor and gave them six problems at once.",
+     "Customers have noticed. In a survey of 4,100 shoppers, sixty-seven percent said they would choose a staffed lane if the wait were equal, and the most common reason given was not sentiment but speed — a staffed lane scans faster than an untrained customer, which is unsurprising when one person does it all day and the other does it once a week.",
+     "The clearest evidence is what large retailers have actually done. Four national chains have removed or substantially reduced self-checkout since 2023, and each cited losses rather than customer complaints in its own statement. Companies do not reverse an expensive investment for sentimental reasons."
+    ]
+   },
+   {
+    "tab": "Article 2 — Reyes",
+    "title": "Nobody Misses the Queue",
+    "author": "by Dana Reyes",
+    "paras": [
+     "I buy a sandwich and a coffee most weekdays. With a self-checkout I am out of the shop in under a minute. Without one I stand behind somebody doing a full weekly shop. I know which I prefer, and I have never met a customer who genuinely missed queuing.",
+     "The complaints about these machines come overwhelmingly from people who do not use them. Everyone knows the type of story that gets repeated — the unexpected item, the flashing light, the assistant who never comes. These stories travel because they are irritating, not because they are typical, and a technology is not judged fairly by its worst thirty seconds.",
+     "Retail runs on thin margins and this is the one place where a shop can save without raising a price. The sector's own trade magazine put the labour saving at around forty thousand per lane per year. In a business where net margin is commonly two or three percent, that is not a small figure, and it is the reason the machines exist at all.",
+     "The convenience argument is also a fairness argument, although it is rarely put that way. The shopper buying two items should not wait behind the shopper buying eighty. Self-checkout is what finally separated those two queues, and the person it helps most is the one with the least time to spare.",
+     "As for the errors, every new technology is clumsy at first and then it is not. Cash machines were once distrusted; now nobody thinks about them. Scanning will improve, the machines will get faster, and in ten years I expect the staffed lane will look the way the petrol attendant looks today — a pleasant memory that nobody is proposing to bring back."
+    ]
+   }
+  ]
+ }
+]
