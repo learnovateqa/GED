@@ -2,7 +2,7 @@
    Based on Ms. Maria's student syllabus, with corrections and additions (see README: "Syllabus changes").
    A session opens on the site when its number is in "ready" and its sessionNN.json file exists. */
 window.COURSE = {
-  ready: [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  ready: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   tagline: "Twelve sessions. One step at a time.",
   facts: [
     ["Test length", "70 minutes", "no break"],
@@ -65,12 +65,12 @@ window.COURSE = {
       key: "What does the evidence allow me to conclude?" },
     { n: 9, title: "Charts, Graphs & Data", sub: "Read the title first.",
       topics: ["Data formats: tables, bar graphs, line graphs, pie charts, maps, data sets", "Identify variables and read scales", "Compare values and find trends", "Mean, median, mode and range with the on-screen calculator", "Percent and percent change", "Check the text against the data", "Draw conclusions that the data supports", "Data strategy: READ TITLE → IDENTIFY VARIABLES → CHECK SCALE → COMPARE → INTERPRET → CONCLUDE"] },
-    { n: 10, title: "Mixed GED Social Studies Practice Test I", sub: "Timed practice and an error log.",
+    { n: 10, mock: true, title: "Mixed GED Social Studies Practice Test I", sub: "Timed practice and an error log.",
       topics: ["A timed mixed practice test with a visible clock", "Covers civics, history, economics, geography, primary sources, claims and data", "Error analysis log: What did I choose? What was correct? Why was I wrong? What skill was tested? What is my next strategy?"] },
     { n: 11, title: "Targeted Review & Mixed GED Practice II", sub: "Fix the mistakes you repeat.",
       topics: ["Civics: Constitution, branches, checks and balances, rights", "History: cause and effect, major events, historical evidence", "Economics: supply and demand, decisions, the role of government", "Geography: maps, population patterns, global relations", "Reasoning: claims, evidence, inference, bias and point of view", "Data: charts, graphs, tables, trends", "Mixed GED practice II"],
       key: "What mistake am I making repeatedly, and how can I fix it?" },
-    { n: 12, title: "Social Studies Mock Test & Error Analysis", sub: "Timed test and your readiness plan.",
+    { n: 12, mock: true, title: "Social Studies Mock Test & Error Analysis", sub: "Timed test and your readiness plan.",
       topics: ["A timed mock test with a visible clock", "Time management, passage analysis, finding evidence, reasoning and answer elimination", "Reviewing errors: the skill tested and the evidence I missed", "My readiness plan: strongest skills, weakest skills, most common mistake, best strategy, what to practise before the GED"] }
   ],
   cando: [

@@ -302,3 +302,4 @@ main.gatev .glog{margin-top:3vh;margin-bottom:3vh}
 .slide .pass .chart svg{max-height:min(32vh,240px)}
 .slide .pass .chart{margin-block:0}
 .slide .pass{padding-block:6px}
+.elog select,.elog input{font:inherit;min-height:40px;border:1.5px solid var(--line2);border-radius:10px;padding:4px 8px;background:#fff;width:100%;min-width:150px}

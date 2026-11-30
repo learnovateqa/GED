@@ -570,7 +570,7 @@
      plan: four planning boxes · paragraph: TELL SHOW PROVE SHOW PROVE CLOSE · full: four paragraphs + revise + S.C.A.N. · timed: 45 minutes, one box, rubric beside it.
      The articles come from essays.json (Ms. Maria's five practice pairs). Work saves on the phone and goes to the grade book when sent. */
   let ESSAYS = null;
-  const essaysReady = () => ESSAYS ? Promise.resolve(ESSAYS) : fetch("essays.json", { cache: "no-cache" }).then(r => r.json()).then(j => (ESSAYS = j));
+  const essaysReady = () => ESSAYS ? Promise.resolve(ESSAYS) : fetch("essays.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : [])).then(j => (ESSAYS = Array.isArray(j) ? j : []));
   const TRAITS = [["Trait 1 · Arguments and evidence", "Says which writer is better supported. Uses relevant, specific evidence from both articles. Explains the evidence instead of only summarizing."],
     ["Trait 2 · Ideas and organization", "Ideas are developed, not just listed. Clear paragraphs in a logical order, with transitions. A formal tone."],
     ["Trait 3 · Clear, correct English", "Complete sentences, agreement, correct punctuation and word choice. Mistakes do not get in the way of meaning."]];
@@ -797,20 +797,25 @@
       const sk = Object.entries(r.bySkill || {}).map(([k, v]) => [k, v[0], v[1]]).sort((a, b) => a[1] / a[2] - b[1] / b[2]);
       const pct = Math.round(r.score / r.total * 100), skillOf = g => (all[g - 1] || {}).skill || "";
       return `<div class="score" role="status"><p class="eyebrow">${esc(CFG.SHORT)} · Practice test</p><span class="big">${r.score} / ${r.total}</span>
-          <p style="margin:6px 0 0"><b class="en">${esc(auth.name)}</b> · ${pct}% of the reading and language questions${r.mins ? ` · ${r.mins} minutes` : ""}</p>
-          <p class="small" style="margin:6px 0 0">This is a class practice test, not a GED® score. Your essay is marked by Ms. Maria.</p></div>
+          <p style="margin:6px 0 0"><b class="en">${esc(auth.name)}</b> · ${pct}% of the questions${r.mins ? ` · ${r.mins} minutes` : ""}</p>
+          <p class="small" style="margin:6px 0 0">This is a class practice test, not a GED® score.${M.sections.some(z => z.essay) ? " Your essay is marked by Ms. Maria." : ""}</p></div>
         <div class="sh"><span class="no">1</span><h2>Your skills</h2></div>
         ${(() => { const row = s => `<tr><td>${esc(s[0])}</td><td>${s[1]} / ${s[2]}</td><td>${s[1] / s[2] >= 0.75 ? '<span class="mark ok" aria-hidden="true">✓</span> strong' : '<span class="mark bad" aria-hidden="true">!</span> practise'}</td></tr>`, tb = l => `<div class="scroll"><table class="tbl"><thead><tr><th>Skill</th><th>Right</th><th></th></tr></thead><tbody>${l.map(row).join("")}</tbody></table></div>`, weak = sk.filter(s => s[1] / s[2] < 0.75), strong = sk.filter(s => s[1] / s[2] >= 0.75);
           return `${weak.length ? `<p><b>Skills to practise (${weak.length})</b></p>${tb(weak)}` : `<p>✓ Every skill is strong.</p>`}${strong.length ? `<details class="card" style="margin-top:10px"><summary style="cursor:pointer;min-height:40px;font-weight:600">✓ Strong skills (${strong.length})</summary>${tb(strong)}</details>` : ""}`; })()}
         <div class="sh"><span class="no">2</span><h2>What I got wrong</h2></div>
-        <p>${(r.wrong || []).length ? `Questions ${(r.wrong || []).map(g => `<b>${g}</b> <span class="small muted">(${esc(skillOf(g))})</span>`).join(", ")}.` : "Nothing. Excellent work!"}</p>
+        ${(r.wrong || []).length ? `<p class="small">For each question, choose why you got it wrong and write what you will do next time. This is your error log.</p>
+        <form id="elog"><div class="scroll"><table class="tbl elog"><thead><tr><th>Q</th><th>Skill</th><th>Why I was wrong</th><th>My next strategy</th></tr></thead><tbody>${(r.wrong || []).map(g => { const e = (x.elog || {})[g] || {}; return `<tr><td><b>${g}</b></td><td>${esc(skillOf(g))}</td><td><select name="w${g}" aria-label="Why question ${g} was wrong"><option value="">Choose…</option>${WHY.map(w => `<option ${e.why === w ? "selected" : ""}>${esc(w)}</option>`).join("")}</select></td><td><input name="n${g}" value="${esc(e.next || "")}" aria-label="Next strategy for question ${g}" maxlength="200"></td></tr>`; }).join("")}</tbody></table></div>
+        <button class="btn soft sm" type="submit" style="margin-top:8px">Save my error log</button></form>` : "<p>Nothing. Excellent work!</p>"}
         <div class="sh"><span class="no">3</span><h2>My readiness plan</h2></div>
         <form id="plan" class="card">${PLAN.map((q, i) => `<label class="esbox"><span><b>${esc(q[0])}</b><small>${esc(q[1])}</small></span><textarea name="p${i}" rows="2">${esc(((x.plan || {})["p" + i]) || "")}</textarea></label>`).join("")}
           <button class="btn primary" type="submit">Save my plan</button> <span class="small muted">Ms. Maria can see your plan.</span></form>
         ${CFG.WHATSAPP ? `<div class="row" style="margin:12px 0">${waBtn(`Hello Ms. Maria, I finished the ${CFG.SHORT} practice test: ${r.score} / ${r.total}. Skills to practise: ${sk.filter(s => s[1] / s[2] < 0.75).map(s => s[0]).join(", ") || "none"}.`, "Send my result on WhatsApp", "primary sm")}</div>` : ""}`;
     }
-    function wirePlan() { const f = $("#plan"); if (!f) return; f.onsubmit = e => { e.preventDefault(); x.plan = {}; PLAN.forEach((_, i) => { x.plan["p" + i] = f["p" + i].value.trim(); }); save(); toast("Your plan is saved."); }; }
+    function wirePlan() {
+      const el = $("#elog"); if (el) el.onsubmit = e => { e.preventDefault(); x.elog = {}; el.querySelectorAll("select").forEach(sel => { const g = sel.name.slice(1); x.elog[g] = { why: sel.value, next: el["n" + g].value.trim() }; }); save(); toast("Your error log is saved."); };
+      const f = $("#plan"); if (!f) return; f.onsubmit = e => { e.preventDefault(); x.plan = {}; PLAN.forEach((_, i) => { x.plan["p" + i] = f["p" + i].value.trim(); }); save(); toast("Your plan is saved."); }; }
   }
+  const WHY = ["I did not know the skill", "I misread the question", "I fell for a trap answer", "I ran out of time", "I made a calculation mistake"];
   const PLAN = [["What I got wrong", "Which skills and question types?"], ["Why I got it wrong", "Did not know the rule? Read too fast? Ran out of time?"], ["What I will practise", "Which sessions and workbooks will I do again?"], ["My strategy next time", "One thing I will do differently in the test."], ["Before the GED® test", "What I will do each week until my test day."]];
 
   /* ---------- 4 · Checklist and badge ---------- */

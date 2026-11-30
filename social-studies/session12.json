@@ -1,0 +1,1148 @@
+{
+ "n": 12,
+ "title": "Social Studies Mock Test & Error Analysis",
+ "minutes": 120,
+ "intro": "You take a full timed mock test: 40 questions across civics, history, economics and geography, in the GED style. Then you analyse every error (the skill tested and the evidence you missed) and write your personal readiness plan for the official GED® Social Studies test.",
+ "mock": {
+  "title": "Social Studies mock test",
+  "intro": "40 questions, 70 minutes in total, like the real test. **Part 1:** 20 questions (35 minutes). **Pause:** 5 minutes. **Part 2:** 20 questions (35 minutes). The real GED® Social Studies test is one 70-minute section with no break; the pause is for class practice.",
+  "breakAfter": 1,
+  "breakMinutes": 5,
+  "sections": [
+   {
+    "title": "Part 1",
+    "minutes": 35,
+    "items": [
+     {
+      "skill": "Founding ideas",
+      "type": "mc",
+      "ptitle": "Declaration of Independence, 1776",
+      "passage": "“That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it…”",
+      "q": "Which idea does this passage support?",
+      "options": [
+       "People may change a government that violates their rights.",
+       "Kings rule by divine right.",
+       "Governments should never change.",
+       "Only Congress can make laws."
+      ]
+     },
+     {
+      "skill": "Separation of powers",
+      "type": "drag",
+      "q": "Which branch?",
+      "items": [
+       "writes laws",
+       "carries out laws",
+       "decides what laws mean"
+      ],
+      "targets": [
+       "Legislative",
+       "Executive",
+       "Judicial"
+      ]
+     },
+     {
+      "skill": "Checks and balances",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "The Supreme Court rules that a law passed by Congress violates the First Amendment.",
+      "q": "What is the effect of this ruling?",
+      "options": [
+       "The law becomes stronger.",
+       "The President must sign it again.",
+       "The states must vote on it.",
+       "The law cannot be enforced."
+      ]
+     },
+     {
+      "skill": "Federalism",
+      "type": "mc",
+      "q": "Which power is shared by the national and state governments?",
+      "options": [
+       "printing money",
+       "declaring war",
+       "collecting taxes",
+       "running state elections"
+      ]
+     },
+     {
+      "skill": "Federalism",
+      "type": "mc",
+      "ptitle": "10th Amendment",
+      "passage": "“The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.”",
+      "q": "What does the 10th Amendment do?",
+      "options": [
+       "It gives all power to Congress.",
+       "It keeps powers not given to the national government for the states or the people.",
+       "It ends the states.",
+       "It creates the Supreme Court."
+      ]
+     },
+     {
+      "skill": "Rights",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "A man accused of a crime cannot afford a lawyer. The court appoints one for him.",
+      "q": "Which amendment's protection is being followed?",
+      "options": [
+       "the 6th",
+       "the 1st",
+       "the 2nd",
+       "the 10th"
+      ]
+     },
+     {
+      "skill": "Rights",
+      "type": "hotspot",
+      "ptitle": "Report",
+      "q": "Tap the action that most likely violates the First Amendment.",
+      "sentences": [
+       "The city council approved a new park.",
+       "Police arrested protesters who were marching peacefully on a public sidewalk.",
+       "The mayor gave a speech about taxes.",
+       "A newspaper criticized the mayor."
+      ]
+     },
+     {
+      "skill": "Congress",
+      "type": "fill",
+      "q": "Type the number.",
+      "text": "Each state has {0} senators.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Elections",
+      "type": "mc",
+      "ptitle": "Chart",
+      "passage": "[bar] Electoral votes in four states\nState P: 54\nState Q: 40\nState R: 19\nState S: 3",
+      "q": "Why does State P have the most electoral votes?",
+      "options": [
+       "It has the largest population, so the most House seats.",
+       "It is the oldest state.",
+       "It has the most land.",
+       "Electoral votes are equal."
+      ]
+     },
+     {
+      "skill": "Elections",
+      "type": "fill",
+      "again": true,
+      "q": "Use the chart.",
+      "text": "States P and Q together have {0} electoral votes.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Public policy",
+      "type": "mc",
+      "q": "Which is the best example of public policy?",
+      "options": [
+       "a company's logo",
+       "a family's vacation plan",
+       "a club's meeting time",
+       "a state law requiring seat belts"
+      ]
+     },
+     {
+      "skill": "Colonial era",
+      "type": "mc",
+      "ptitle": "Passage",
+      "passage": "In 1765, Parliament passed the Stamp Act, a tax on printed papers in the colonies. Colonists protested that they had no representatives in Parliament. Some refused to buy British goods until the act was repealed in 1766.",
+      "q": "Why did colonists protest the Stamp Act?",
+      "options": [
+       "The tax was too low.",
+       "They wanted more British goods.",
+       "They were taxed without having representatives in Parliament.",
+       "Parliament had given them votes."
+      ]
+     },
+     {
+      "skill": "Colonial era",
+      "type": "mc",
+      "again": true,
+      "q": "What was the effect of the colonists' boycott?",
+      "options": [
+       "The tax doubled.",
+       "The act was repealed in 1766.",
+       "The colonies became independent in 1766.",
+       "Parliament added colonial members."
+      ]
+     },
+     {
+      "skill": "Civil rights",
+      "type": "mc",
+      "ptitle": "Letter from Birmingham Jail, Martin Luther King Jr., 1963 (excerpt)",
+      "passage": "“Injustice anywhere is a threat to justice everywhere.”",
+      "q": "What does King mean?",
+      "options": [
+       "Unfairness in one place affects everyone.",
+       "Justice only matters locally.",
+       "Laws are always fair.",
+       "People should ignore other cities."
+      ]
+     },
+     {
+      "skill": "Timelines",
+      "type": "drag",
+      "q": "Put the events in order.",
+      "items": [
+       "13th Amendment",
+       "19th Amendment",
+       "New Deal begins",
+       "Brown v. Board of Education"
+      ],
+      "targets": [
+       "1865",
+       "1920",
+       "1933",
+       "1954"
+      ]
+     },
+     {
+      "skill": "Supply and demand",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "Before a big storm, many people rush to buy bottled water. Stores have the same amount as usual.",
+      "q": "What is most likely to happen to the price of bottled water?",
+      "options": [
+       "It falls.",
+       "It stays the same.",
+       "It becomes free.",
+       "It rises."
+      ]
+     },
+     {
+      "skill": "Unemployment",
+      "type": "drag",
+      "q": "Counted as unemployed?",
+      "items": [
+       "a man laid off who applies for jobs every week",
+       "a retired nurse",
+       "a student who is not looking for work",
+       "a woman who lost her job and is interviewing"
+      ],
+      "targets": [
+       "Counted",
+       "Not counted"
+      ]
+     },
+     {
+      "skill": "Trade",
+      "type": "mc",
+      "q": "Country A sells rice to Country B. For Country A, the rice is:",
+      "options": [
+       "an import",
+       "a tariff",
+       "an export",
+       "a tax"
+      ]
+     },
+     {
+      "skill": "Map skills",
+      "type": "mc",
+      "ptitle": "Map",
+      "passage": "[map] Population change 2010–2020, Country K\nkey: grew over 10% | grew 0–10% | shrank\nCoastal Cities: ports, tech : 1\nInland Towns: factories : 2\nNorth Mines: mines closing : 3\nSouth Farms: farming : 3\nscale: 0 — 100 — 200 miles",
+      "q": "Which region grew the fastest?",
+      "options": [
+       "Inland Towns",
+       "Coastal Cities",
+       "North Mines",
+       "South Farms"
+      ]
+     },
+     {
+      "skill": "Migration",
+      "type": "mc",
+      "again": true,
+      "q": "Which is the most likely push factor in the North Mines region?",
+      "options": [
+       "mines closing, so fewer jobs",
+       "new tech jobs",
+       "better ports",
+       "rising wages"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2",
+    "minutes": 35,
+    "items": [
+     {
+      "skill": "Types of government",
+      "type": "mc",
+      "q": "In which government does one person hold power with no free elections and no limits?",
+      "options": [
+       "representative democracy",
+       "constitutional monarchy",
+       "direct democracy",
+       "dictatorship"
+      ]
+     },
+     {
+      "skill": "Clauses",
+      "type": "mc",
+      "q": "Congress creates an agency to collect taxes more efficiently, though the Constitution does not name the agency. Which clause allows this?",
+      "options": [
+       "the Establishment Clause",
+       "the 2nd Amendment",
+       "the Necessary and Proper Clause",
+       "the 19th Amendment"
+      ]
+     },
+     {
+      "skill": "Equal protection",
+      "type": "mc",
+      "ptitle": "Brown v. Board of Education, 1954",
+      "passage": "“Separate educational facilities are inherently unequal.”",
+      "q": "Which earlier idea did this decision reject?",
+      "options": [
+       "freedom of speech",
+       "“separate but equal”",
+       "federalism",
+       "checks and balances"
+      ]
+     },
+     {
+      "skill": "Amendments",
+      "type": "mc",
+      "q": "Why is it hard to amend the Constitution?",
+      "options": [
+       "It needs broad agreement: two-thirds of Congress and three-fourths of the states.",
+       "Only the President can amend it.",
+       "Amendments are not allowed.",
+       "One state can block every amendment by itself."
+      ]
+     },
+     {
+      "skill": "Civics data",
+      "type": "mc",
+      "ptitle": "Chart",
+      "passage": "[line] Women in Congress (number of members)\n1981: 21\n1993: 54\n2005: 83\n2023: 153",
+      "q": "What trend does the chart show?",
+      "options": [
+       "The number fell.",
+       "Women make up most of Congress.",
+       "The number stayed the same.",
+       "The number of women in Congress rose over time."
+      ]
+     },
+     {
+      "skill": "Civics data",
+      "type": "fill",
+      "again": true,
+      "q": "Use the chart.",
+      "text": "From 2005 to 2023, the number rose by {0}.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Reconstruction",
+      "type": "mc",
+      "ptitle": "Passage",
+      "passage": "The 15th Amendment (1870) said the right to vote could not be denied because of race. But some states used poll taxes and literacy tests that kept many Black citizens from voting until the 1960s.",
+      "q": "What does this passage show?",
+      "options": [
+       "The 15th Amendment was never passed.",
+       "Poll taxes helped people vote.",
+       "A right written in law was not always protected in practice.",
+       "Everyone voted freely after 1870."
+      ]
+     },
+     {
+      "skill": "20th century",
+      "type": "mc",
+      "q": "Which was a goal of the New Deal?",
+      "options": [
+       "independence from Britain",
+       "relief, recovery and reform during the Great Depression",
+       "ending slavery",
+       "winning the Revolutionary War"
+      ]
+     },
+     {
+      "skill": "Cause and effect",
+      "type": "drag",
+      "q": "Build the chain.",
+      "items": [
+       "The Dust Bowl drought ruins farms.",
+       "Many farm families lose their income.",
+       "Thousands migrate west to find work."
+      ],
+      "targets": [
+       "Cause",
+       "Effect",
+       "Later effect"
+      ]
+     },
+     {
+      "skill": "Primary sources",
+      "type": "mc",
+      "q": "A historian wants to know how factory workers felt in 1910. Which source would help most?",
+      "options": [
+       "letters written by factory workers in 1910",
+       "a 2020 textbook summary",
+       "a modern movie",
+       "a map of 2010 roads"
+      ]
+     },
+     {
+      "skill": "Inflation",
+      "type": "mc",
+      "ptitle": "Table",
+      "passage": "| Year | Price of a gallon of milk |\n| 2021 | $3.50 |\n| 2022 | $4.00 |\n| 2023 | $4.20 |",
+      "q": "Which statement is supported?",
+      "options": [
+       "The price fell in 2023.",
+       "Milk cost $5 in 2022.",
+       "Prices never change.",
+       "The price of milk rose each year."
+      ]
+     },
+     {
+      "skill": "Math",
+      "type": "fill",
+      "again": true,
+      "q": "Use the table.",
+      "text": "From 2021 to 2023, the price rose by {0}%.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Monetary policy",
+      "type": "mc",
+      "q": "Who sets monetary policy in the United States?",
+      "options": [
+       "Congress",
+       "the Supreme Court",
+       "the Federal Reserve",
+       "state governors"
+      ]
+     },
+     {
+      "skill": "Opportunity cost",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "Nadia has $500. She can take a computer course or buy a new phone. She takes the course.",
+      "q": "What is her opportunity cost?",
+      "options": [
+       "the course",
+       "the new phone",
+       "$500 in cash",
+       "her free time"
+      ]
+     },
+     {
+      "skill": "Density",
+      "type": "fill",
+      "q": "Calculate the density.",
+      "text": "A region has 1,200,000 people and an area of 4,000 square miles. Its density is {0} people per square mile.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Resources",
+      "type": "mc",
+      "q": "Which is a renewable resource?",
+      "options": [
+       "wind",
+       "coal",
+       "natural gas",
+       "oil"
+      ]
+     },
+     {
+      "skill": "Data",
+      "type": "mc",
+      "ptitle": "Chart",
+      "passage": "[bar] Share of electricity from renewable sources, Country H (%)\n2010: 8\n2015: 14\n2020: 22\n2025: 31\nunit: %",
+      "q": "Which prediction for 2030 is most reasonable?",
+      "options": [
+       "The share will be 100%.",
+       "The share will fall to 0%.",
+       "The chart cannot show any trend.",
+       "The share will probably be higher than 31%."
+      ]
+     },
+     {
+      "skill": "Correlation",
+      "type": "mc",
+      "again": true,
+      "q": "Which statement goes beyond the chart?",
+      "options": [
+       "The share rose every five years.",
+       "The share was 22% in 2020.",
+       "Government subsidies caused the rise.",
+       "The share almost quadrupled from 2010 to 2025."
+      ]
+     },
+     {
+      "skill": "Statistics",
+      "type": "mc",
+      "ptitle": "Data",
+      "passage": "Ages of five city council members: 34, 41, 45, 45, 70",
+      "q": "What is the median age?",
+      "options": [
+       "45",
+       "47",
+       "41",
+       "36"
+      ]
+     },
+     {
+      "skill": "Reasoning",
+      "type": "mc",
+      "ptitle": "Two sources",
+      "passage": "Source A: “The new highway has been a total success. Everyone loves it.” — Statement by the highway's builder\n\nSource B: “Average commute times on the route fell from 48 to 35 minutes in the first year.” — State transportation department report",
+      "q": "Which source better supports the claim that the highway shortened commutes?",
+      "options": [
+       "Source B, because it gives measured data from a government report",
+       "Source A, because the builder knows the highway best",
+       "Both equally",
+       "Neither"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Test day, practised.",
+   "sub": "Social Studies Mock Test & Error Analysis"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Take** a 40-question mock test with a clock.",
+      "**Find** the skill and the evidence behind each error.",
+      "**Name** your strongest and weakest skills.",
+      "**Write** your readiness plan."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The mock test",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Questions",
+       "Time"
+      ],
+      "rows": [
+       [
+        "Part 1",
+        "20",
+        "35 minutes"
+       ],
+       [
+        "Pause",
+        "—",
+        "5 minutes"
+       ],
+       [
+        "Part 2",
+        "20",
+        "35 minutes"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "The real test is one 70-minute section with no break."
+    }
+   ]
+  },
+  {
+   "h": "Test-day skills",
+   "blocks": [
+    {
+     "list": [
+      "Manage time: about 2 minutes per question.",
+      "Analyze the passage, chart or map first.",
+      "Find the evidence that proves your answer.",
+      "Reason: what does the evidence allow?",
+      "Eliminate traps, then answer."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After the test: error analysis",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Ask",
+       "Example"
+      ],
+      "rows": [
+       [
+        "What skill was tested?",
+        "federalism"
+       ],
+       [
+        "What evidence did I miss?",
+        "the word “states” in line 2"
+       ],
+       [
+        "Why was I wrong?",
+        "skill · misread · trap · time · math"
+       ],
+       [
+        "What will I do next time?",
+        "underline key words"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "My readiness plan",
+   "blocks": [
+    {
+     "list": [
+      "My strongest skills",
+      "My weakest skills",
+      "My most common mistake",
+      "My best strategy",
+      "What I will practise before the GED®"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From skill to session",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Weak skill",
+       "Review"
+      ],
+      "rows": [
+       [
+        "civics",
+        "Sessions 2–3"
+       ],
+       [
+        "history",
+        "Session 4"
+       ],
+       [
+        "economics",
+        "Session 5"
+       ],
+       [
+        "geography",
+        "Session 6"
+       ],
+       [
+        "sources, reasoning, data",
+        "Sessions 7–9"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Before the real test",
+   "blocks": [
+    {
+     "list": [
+      "Check your test date, place and ID on ged.com.",
+      "Sleep well. Eat before the test.",
+      "Read the question first. Trust your method."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "Every answer is in front of you. Read, identify, reason, answer."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Mock test",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Well done!",
+   "sub": "You finished all twelve Social Studies sessions."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "The mock test",
+   "blocks": [
+    {
+     "p": "Today's mock test has the same length and timing as the GED® Social Studies test: about 70 minutes, with questions from all four content areas, using passages, charts, tables and maps. For class, it is split into two parts with a short pause."
+    },
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Questions",
+       "Time"
+      ],
+      "rows": [
+       [
+        "Part 1",
+        "20",
+        "35 minutes"
+       ],
+       [
+        "Pause",
+        "—",
+        "5 minutes"
+       ],
+       [
+        "Part 2",
+        "20",
+        "35 minutes"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "The real test is one 70-minute section with no break. Check ged.com for the official details before your test."
+    }
+   ]
+  },
+  {
+   "h": "1 · Test-day skills",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Skill",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Time management",
+        "about 2 minutes per question; move on when stuck; never leave a blank"
+       ],
+       [
+        "Passage analysis",
+        "read the question first; read the source line; use the right tool"
+       ],
+       [
+        "Finding evidence",
+        "point to the sentence, number or label that proves the answer"
+       ],
+       [
+        "Reasoning",
+        "say only what the evidence allows; after is not because"
+       ],
+       [
+        "Answer elimination",
+        "cross out extreme, off-topic and opposite answers"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "2 · Error analysis",
+   "blocks": [
+    {
+     "p": "After the test you see your score, your skills (✓ strong or ! practise) and the numbers of the questions you got wrong. You do not see the answers, so you can try again. For each wrong question, fill in your **error log**."
+    },
+    {
+     "table": {
+      "head": [
+       "Question",
+       "Why it matters"
+      ],
+      "rows": [
+       [
+        "What skill was tested?",
+        "tells you which session to review"
+       ],
+       [
+        "What evidence did I miss?",
+        "trains you to look for the proof"
+       ],
+       [
+        "Why was I wrong? (skill · misread · trap · time · math)",
+        "tells you which habit to fix"
+       ],
+       [
+        "What will I do next time?",
+        "turns a mistake into a strategy"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "3 · Your readiness plan",
+   "blocks": [
+    {
+     "steps": [
+      "**My strongest skills:** the skills marked ✓ strong.",
+      "**My weakest skills:** the skills marked ! practise.",
+      "**My most common mistake:** the reason that appears most in my error log.",
+      "**My best strategy:** the method that works best for me.",
+      "**What I will practise before the GED®:** which sessions, workbooks and quizzes, and when."
+     ]
+    },
+    {
+     "weak": "I will study more.",
+     "label": "too general"
+    },
+    {
+     "strong": "I missed 3 federalism questions because I mixed up state and national powers. I will redo the Session 2 workbook on Tuesday and make a three-column chart.",
+     "label": "specific"
+    }
+   ]
+  },
+  {
+   "h": "4 · Where to review",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Skill",
+       "Session"
+      ],
+      "rows": [
+       [
+        "founding ideas, principles, federalism, amendments",
+        "2"
+       ],
+       [
+        "branches, rights, clauses, elections, citizenship, policy",
+        "3"
+       ],
+       [
+        "eras, causes and effects, amendments, civil rights",
+        "4"
+       ],
+       [
+        "supply and demand, inflation, unemployment, policy, trade",
+        "5"
+       ],
+       [
+        "maps, density, migration, resources",
+        "6"
+       ],
+       [
+        "sources and bias",
+        "7"
+       ],
+       [
+        "claims, inference, cause, correlation",
+        "8"
+       ],
+       [
+        "charts, statistics, predictions",
+        "9"
+       ]
+      ]
+     }
+    },
+    {
+     "remember": "You have practised every skill on this test. Go step by step."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "mock test",
+   "a full practice test in the same style and length as the real one"
+  ],
+  [
+   "error analysis",
+   "studying each mistake: the skill, the missed evidence and the reason"
+  ],
+  [
+   "readiness plan",
+   "your personal plan to prepare for the GED® test"
+  ],
+  [
+   "strongest skill",
+   "a skill you answered correctly most of the time"
+  ],
+  [
+   "weakest skill",
+   "a skill you need to practise"
+  ],
+  [
+   "answer elimination",
+   "crossing out wrong options before choosing"
+  ],
+  [
+   "time management",
+   "keeping a steady pace through the test"
+  ],
+  [
+   "evidence",
+   "the words, numbers or labels that prove an answer"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Test format",
+   "type": "drag",
+   "q": "Put today's mock test in order.",
+   "items": [
+    "Part 1: 20 questions",
+    "Pause",
+    "Part 2: 20 questions",
+    "Error log and readiness plan"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Two timed parts with a pause, then the analysis."
+  },
+  {
+   "level": "easy",
+   "skill": "Test-day skills",
+   "type": "drag",
+   "q": "Match the skill to the action.",
+   "items": [
+    "Time management",
+    "Finding evidence",
+    "Answer elimination"
+   ],
+   "targets": [
+    "move on after about 2 minutes",
+    "point to the sentence that proves it",
+    "cross out extreme and off-topic options"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "why": "Each test-day skill has a clear action."
+  },
+  {
+   "level": "easy",
+   "skill": "Error analysis",
+   "type": "drag",
+   "q": "Which reason?",
+   "items": [
+    "I mixed up the 14th and 15th Amendments.",
+    "I missed the word EXCEPT.",
+    "I chose “never”.",
+    "I typed 30 instead of 300."
+   ],
+   "targets": [
+    "I did not know the skill",
+    "I misread the question",
+    "I fell for a trap answer",
+    "I made a calculation mistake"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Name the reason, then fix it."
+  },
+  {
+   "level": "guided",
+   "skill": "Readiness plan",
+   "type": "mc",
+   "q": "Which readiness-plan sentence is best?",
+   "options": [
+    "I missed 4 chart questions because I did not check the scale; I will redo the Session 9 workbook on Monday.",
+    "I need to study.",
+    "Social Studies is hard.",
+    "I hope I pass."
+   ],
+   "answer": 0,
+   "why": "A good plan says what, why, and exactly what you will do and when."
+  },
+  {
+   "level": "guided",
+   "skill": "Study plan",
+   "type": "drag",
+   "q": "Which session should you review?",
+   "items": [
+    "checks and balances",
+    "the Civil War amendments",
+    "opportunity cost",
+    "push and pull factors"
+   ],
+   "targets": [
+    "Session 2–3",
+    "Session 4",
+    "Session 5",
+    "Session 6"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Match each weak skill to its session."
+  },
+  {
+   "level": "guided",
+   "skill": "Error analysis",
+   "type": "mc",
+   "q": "A student chose an answer from memory, but the passage said something different. What evidence did they miss?",
+   "options": [
+    "the page number",
+    "what the passage actually says",
+    "the font",
+    "nothing"
+   ],
+   "answer": 1,
+   "why": "On the GED, the answer must come from the source in front of you."
+  },
+  {
+   "level": "application",
+   "skill": "Error analysis",
+   "type": "mc",
+   "q": "Most of a student's errors are in the second part, and many questions near the end are blank. What is the most likely problem?",
+   "options": [
+    "time management",
+    "not knowing civics",
+    "misreading",
+    "calculation"
+   ],
+   "answer": 0,
+   "why": "Errors and blanks at the end of a timed part point to pacing."
+  },
+  {
+   "level": "application",
+   "skill": "Readiness plan",
+   "type": "mc",
+   "q": "A student's strongest skills are civics and maps; weakest is economics. Where should most practice time go?",
+   "options": [
+    "civics only",
+    "maps only",
+    "nowhere",
+    "economics (Session 5)"
+   ],
+   "answer": 3,
+   "why": "Spend most time on the weakest skill, while keeping strong skills fresh."
+  },
+  {
+   "level": "application",
+   "skill": "Test-day skills",
+   "type": "mc",
+   "q": "Which is the best first step on a chart question?",
+   "options": [
+    "Choose the tallest bar.",
+    "Read the answer choices only.",
+    "Read the title, variables and scale.",
+    "Skip it."
+   ],
+   "answer": 2,
+   "why": "The Data Strategy starts with title, variables and scale."
+  },
+  {
+   "level": "challenge",
+   "skill": "Reasoning",
+   "type": "mc",
+   "q": "Two answers seem correct. One says “caused”; the other says “was followed by.” The chart only shows two lines over time. Which is safer?",
+   "options": [
+    "“was followed by”",
+    "“caused”",
+    "both",
+    "neither"
+   ],
+   "answer": 0,
+   "why": "A chart shows timing and patterns, not proof of cause."
+  },
+  {
+   "level": "challenge",
+   "skill": "Error analysis",
+   "type": "mc",
+   "q": "Why does the mock test show which questions you got wrong but not the answers?",
+   "options": [
+    "Because there are no answers.",
+    "So you can find the evidence yourself and take the test again.",
+    "To make it confusing.",
+    "Because the answers are secret forever."
+   ],
+   "answer": 1,
+   "why": "Finding the missed evidence yourself builds the skill, and you can retake the test."
+  },
+  {
+   "level": "challenge",
+   "skill": "Readiness plan",
+   "type": "drag",
+   "q": "Put the readiness plan in order.",
+   "items": [
+    "My strongest skills",
+    "My weakest skills",
+    "My most common mistake",
+    "My best strategy",
+    "What I will practise before the GED"
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": "From what you know, to what to fix, to how and when you will practise."
+  }
+ ],
+ "checklist": [
+  "take a full timed mock test and answer every question",
+  "manage my time at about 2 minutes per question",
+  "find the skill and the missed evidence for each error",
+  "name my strongest and weakest skills",
+  "name my most common mistake and my best strategy",
+  "write a specific readiness plan for the GED® Social Studies test"
+ ]
+}

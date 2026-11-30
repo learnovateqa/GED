@@ -1,0 +1,1184 @@
+{
+ "n": 10,
+ "title": "Mixed GED Social Studies Practice Test I",
+ "minutes": 120,
+ "intro": "You take your first full mixed practice test: civics, history, economics and geography, with sources, charts and maps, under a clock. Then you keep an error log: for every question you got wrong, you name the skill, the reason and your next strategy.",
+ "mock": {
+  "title": "Social Studies practice test I",
+  "intro": "35 mixed questions in two parts with a short pause between them. **Part 1:** 18 questions (35 minutes). **Pause:** 5 minutes. **Part 2:** 17 questions (35 minutes). The real GED® Social Studies test is one 70-minute section with no break; today's pause is for practice only.",
+  "breakAfter": 1,
+  "breakMinutes": 5,
+  "sections": [
+   {
+    "title": "Part 1",
+    "minutes": 35,
+    "items": [
+     {
+      "skill": "Separation of powers",
+      "type": "mc",
+      "ptitle": "Passage",
+      "passage": "The Constitution gives Congress the power to make laws, the President the power to carry them out, and the courts the power to decide what the laws mean.",
+      "q": "Which principle does this passage describe?",
+      "options": [
+       "federalism",
+       "popular sovereignty",
+       "separation of powers",
+       "judicial review"
+      ]
+     },
+     {
+      "skill": "Checks and balances",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "The Senate votes against a treaty the President signed with another country.",
+      "q": "Which principle is shown?",
+      "options": [
+       "federalism",
+       "checks and balances",
+       "rule of law",
+       "due process"
+      ]
+     },
+     {
+      "skill": "Federalism",
+      "type": "drag",
+      "q": "Which level of government has each power?",
+      "items": [
+       "coin money",
+       "issue driver's licenses",
+       "collect taxes",
+       "make treaties"
+      ],
+      "targets": [
+       "National",
+       "State",
+       "Both"
+      ]
+     },
+     {
+      "skill": "Rights",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "A city passes a rule that bans a religious group from meeting in a public park, while other groups may meet there.",
+      "q": "Which amendment is most likely being violated?",
+      "options": [
+       "the 1st",
+       "the 2nd",
+       "the 8th",
+       "the 22nd"
+      ]
+     },
+     {
+      "skill": "Founding documents",
+      "type": "mc",
+      "ptitle": "Declaration of Independence, 1776",
+      "passage": "“…Governments are instituted among Men, deriving their just powers from the consent of the governed.”",
+      "q": "Which principle does this phrase express?",
+      "options": [
+       "popular sovereignty",
+       "judicial review",
+       "federal supremacy",
+       "separation of church and state"
+      ]
+     },
+     {
+      "skill": "Bill to law",
+      "type": "drag",
+      "q": "Put the steps in order.",
+      "items": [
+       "A bill is introduced.",
+       "A committee studies it.",
+       "Both houses pass it.",
+       "The President signs it."
+      ],
+      "targets": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ]
+     },
+     {
+      "skill": "Elections",
+      "type": "fill",
+      "ptitle": "Table",
+      "passage": "| Candidate | Electoral votes |\n| Candidate X | 306 |\n| Candidate Y | 232 |",
+      "q": "Use the table.",
+      "text": "Candidate X won by {0} electoral votes.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Citizenship",
+      "type": "mc",
+      "q": "Which is a civic duty required by law?",
+      "options": [
+       "joining a political party",
+       "volunteering",
+       "attending town meetings",
+       "paying taxes"
+      ]
+     },
+     {
+      "skill": "Civil War",
+      "type": "mc",
+      "ptitle": "Passage",
+      "passage": "The 13th Amendment, ratified in 1865, states: “Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States.”",
+      "q": "What did the 13th Amendment do?",
+      "options": [
+       "gave women the vote",
+       "created the Electoral College",
+       "abolished slavery in the United States",
+       "ended the Great Depression"
+      ]
+     },
+     {
+      "skill": "Industrialization",
+      "type": "mc",
+      "ptitle": "Chart",
+      "passage": "[bar] Children aged 10–15 working for wages in the U.S. (millions)\n1880: 1.1\n1900: 1.75\n1920: 1.06",
+      "q": "Which statement does the chart support?",
+      "options": [
+       "Child labor rose every year.",
+       "Child labor peaked in 1900 among these years and then fell by 1920.",
+       "No children worked in 1920.",
+       "Child labor laws caused all of the fall."
+      ]
+     },
+     {
+      "skill": "Cause and effect",
+      "type": "mc",
+      "ptitle": "Passage",
+      "passage": "In 1929 the stock market crashed. Banks that had lent money for stocks failed, and people lost their savings. Businesses could not borrow and cut jobs. By 1933, about one in four workers was unemployed.",
+      "q": "What was an effect of bank failures?",
+      "options": [
+       "People lost their savings, and businesses cut jobs.",
+       "Unemployment fell.",
+       "The stock market rose.",
+       "Banks lent more money."
+      ]
+     },
+     {
+      "skill": "Supply and demand",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "A disease kills many chickens, and egg supplies fall sharply. People still want eggs.",
+      "q": "What will most likely happen to egg prices?",
+      "options": [
+       "They will fall.",
+       "They will stay the same.",
+       "Eggs will be free.",
+       "They will rise."
+      ]
+     },
+     {
+      "skill": "Opportunity cost",
+      "type": "mc",
+      "q": "A town uses its budget to repair roads instead of building a new library. The library is the:",
+      "options": [
+       "tariff",
+       "inflation",
+       "opportunity cost",
+       "demand"
+      ]
+     },
+     {
+      "skill": "Map skills",
+      "type": "mc",
+      "ptitle": "Map",
+      "passage": "[map] Average yearly income, Country T\nkey: over $50,000 | $30,000–50,000 | under $30,000\nCapital: government, banks : 1\nNorth Coast: ports : 2\nMountain Zone: mining : 3\nFarm Belt: wheat : 3\nscale: 0 — 100 — 200 miles",
+      "q": "Which region has the highest average income?",
+      "options": [
+       "North Coast",
+       "Capital",
+       "Mountain Zone",
+       "Farm Belt"
+      ]
+     },
+     {
+      "skill": "Map skills",
+      "type": "mc",
+      "again": true,
+      "q": "Which question can the map NOT answer?",
+      "options": [
+       "How many people live in the Farm Belt?",
+       "Which regions earn under $30,000?",
+       "Where are the ports?",
+       "Which region has banks?"
+      ]
+     },
+     {
+      "skill": "Migration",
+      "type": "drag",
+      "q": "Push or pull?",
+      "items": [
+       "civil war at home",
+       "jobs in the new country",
+       "a failed harvest",
+       "relatives already living there"
+      ],
+      "targets": [
+       "Push",
+       "Pull"
+      ]
+     },
+     {
+      "skill": "Sources",
+      "type": "mc",
+      "q": "Which is a primary source about the 1960s civil rights marches?",
+      "options": [
+       "a 2019 history textbook",
+       "an encyclopedia article",
+       "a documentary made in 2015",
+       "a speech recorded at a 1963 march"
+      ]
+     },
+     {
+      "skill": "Bias",
+      "type": "hotspot",
+      "ptitle": "Newspaper, 1912",
+      "q": "Tap the sentence that shows the writer's bias.",
+      "sentences": [
+       "Workers at the mill walked out on Monday.",
+       "About 2,000 people joined the strike.",
+       "These lazy agitators are ruining our proud city.",
+       "The mill owners have not commented."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Part 2",
+    "minutes": 35,
+    "items": [
+     {
+      "skill": "Judicial review",
+      "type": "mc",
+      "q": "Which power lets the Supreme Court declare a law unconstitutional?",
+      "options": [
+       "the veto",
+       "impeachment",
+       "judicial review",
+       "the Elastic Clause"
+      ]
+     },
+     {
+      "skill": "Equal protection",
+      "type": "mc",
+      "ptitle": "Scenario",
+      "passage": "A state law says only people of one race may serve on juries.",
+      "q": "Which part of the Constitution does this law most clearly violate?",
+      "options": [
+       "the 2nd Amendment",
+       "the Equal Protection Clause of the 14th Amendment",
+       "the Commerce Clause",
+       "the 22nd Amendment"
+      ]
+     },
+     {
+      "skill": "Clauses",
+      "type": "mc",
+      "q": "Congress passes a law setting safety rules for trucks that drive between states. Which power does it use?",
+      "options": [
+       "the Commerce Clause",
+       "the 10th Amendment",
+       "the veto",
+       "judicial review"
+      ]
+     },
+     {
+      "skill": "Types of government",
+      "type": "mc",
+      "ptitle": "Description",
+      "passage": "In Country Q, a king inherits the throne, but an elected parliament makes the laws and the king's powers are limited by a constitution.",
+      "q": "What kind of government is this?",
+      "options": [
+       "absolute monarchy",
+       "direct democracy",
+       "dictatorship",
+       "constitutional monarchy"
+      ]
+     },
+     {
+      "skill": "Amendments",
+      "type": "dropdown",
+      "q": "Complete the sentence.",
+      "text": "An amendment is proposed by {0} of both houses of Congress and ratified by {1} of the states.",
+      "blanks": [
+       {
+        "options": [
+         "one-half",
+         "two-thirds",
+         "all"
+        ]
+       },
+       {
+        "options": [
+         "one-half",
+         "two-thirds",
+         "three-fourths"
+        ]
+       }
+      ]
+     },
+     {
+      "skill": "Civics data",
+      "type": "mc",
+      "ptitle": "Chart",
+      "passage": "[line] Turnout in presidential elections, Country V (%)\n2008: 62\n2012: 58\n2016: 60\n2020: 66\nunit: %",
+      "q": "In which year was turnout highest?",
+      "options": [
+       "2020",
+       "2008",
+       "2012",
+       "2016"
+      ]
+     },
+     {
+      "skill": "Civics data",
+      "type": "fill",
+      "again": true,
+      "q": "Use the chart.",
+      "text": "From 2012 to 2020, turnout rose by {0} percentage points.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Correlation",
+      "type": "mc",
+      "again": true,
+      "q": "Which conclusion goes beyond the chart?",
+      "options": [
+       "Turnout was lowest in 2012.",
+       "Turnout rose from 2016 to 2020.",
+       "Turnout rose in 2020 because of a new voting law.",
+       "Turnout was 62% in 2008."
+      ]
+     },
+     {
+      "skill": "Reconstruction",
+      "type": "mc",
+      "q": "Which amendment made all persons born in the United States citizens?",
+      "options": [
+       "the 14th",
+       "the 13th",
+       "the 15th",
+       "the 19th"
+      ]
+     },
+     {
+      "skill": "20th century",
+      "type": "drag",
+      "q": "Put the events in order.",
+      "items": [
+       "Stock market crash",
+       "Pearl Harbor attack",
+       "Brown v. Board of Education",
+       "Voting Rights Act"
+      ],
+      "targets": [
+       "1929",
+       "1941",
+       "1954",
+       "1965"
+      ]
+     },
+     {
+      "skill": "Primary sources",
+      "type": "mc",
+      "ptitle": "Letter, 1863 (adapted)",
+      "passage": "“Dear Mother, we marched twenty miles today with little food. Many of the men have no shoes. Still, we believe the Union must be saved.” — Letter from a Union soldier",
+      "q": "What can you infer about the writer's conditions?",
+      "options": [
+       "They were comfortable.",
+       "They were difficult and short of supplies.",
+       "The army had too much food.",
+       "The war had ended."
+      ]
+     },
+     {
+      "skill": "Inflation",
+      "type": "mc",
+      "q": "Inflation falls from 8% to 4%. What is happening to prices?",
+      "options": [
+       "They are still rising, but more slowly.",
+       "They are falling.",
+       "They are not changing.",
+       "They are rising faster."
+      ]
+     },
+     {
+      "skill": "Fiscal policy",
+      "type": "mc",
+      "q": "During a recession, a government lowers taxes and spends more on public works. This is:",
+      "options": [
+       "monetary policy",
+       "a tariff",
+       "a monopoly",
+       "fiscal policy"
+      ]
+     },
+     {
+      "skill": "Statistics",
+      "type": "fill",
+      "ptitle": "Data",
+      "passage": "Monthly rainfall in a town (inches): 2, 3, 3, 4, 8",
+      "q": "Use the data.",
+      "text": "The mean monthly rainfall is {0} inches.",
+      "blanks": [
+       {}
+      ]
+     },
+     {
+      "skill": "Human-environment",
+      "type": "mc",
+      "q": "Farmers build terraces (steps) into steep hillsides to grow rice. This is an example of people:",
+      "options": [
+       "adapting by changing clothes",
+       "ignoring geography",
+       "modifying the environment",
+       "using a non-renewable resource"
+      ]
+     },
+     {
+      "skill": "Density",
+      "type": "mc",
+      "ptitle": "Table",
+      "passage": "| Region | Population | Area (sq. miles) |\n| Region A | 600,000 | 2,000 |\n| Region B | 900,000 | 9,000 |",
+      "q": "Which statement is true?",
+      "options": [
+       "Region A is more crowded, but Region B has more people.",
+       "Region B is more crowded.",
+       "Region A has more people.",
+       "Both have the same density."
+      ]
+     },
+     {
+      "skill": "Reasoning",
+      "type": "mc",
+      "ptitle": "Passage",
+      "passage": "After a city opened a new bus line in March, downtown shop sales rose in April. That month, the city also held a large festival downtown.",
+      "q": "Which conclusion is best supported?",
+      "options": [
+       "The bus line alone caused the rise.",
+       "Sales rose, but the festival may also explain the rise.",
+       "The festival hurt sales.",
+       "Sales fell in April."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "slides": [
+  {
+   "kind": "title",
+   "h": "Practice under the clock. Learn from every mistake.",
+   "sub": "Mixed GED Social Studies Practice Test I"
+  },
+  {
+   "h": "Today you will",
+   "blocks": [
+    {
+     "steps": [
+      "**Take** a mixed practice test with a clock.",
+      "**Use** your strategies on every question.",
+      "**Keep** an error log.",
+      "**Plan** what to practise next."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The practice test",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Questions",
+       "Time"
+      ],
+      "rows": [
+       [
+        "Part 1",
+        "18",
+        "35 minutes"
+       ],
+       [
+        "Pause",
+        "—",
+        "5 minutes"
+       ],
+       [
+        "Part 2",
+        "17",
+        "35 minutes"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "The real test is one 70-minute section with no break."
+    }
+   ]
+  },
+  {
+   "h": "What is on it",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Area",
+       "About"
+      ],
+      "rows": [
+       [
+        "Civics & Government",
+        "half"
+       ],
+       [
+        "U.S. History",
+        "one fifth"
+       ],
+       [
+        "Economics",
+        "15%"
+       ],
+       [
+        "Geography",
+        "15%"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Your method",
+   "blocks": [
+    {
+     "flow": [
+      "READ",
+      "IDENTIFY",
+      "REASON",
+      "ANSWER"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Pacing",
+   "blocks": [
+    {
+     "list": [
+      "About 2 minutes per question.",
+      "Charts and maps: run the checks first.",
+      "Stuck? Best answer, then move on.",
+      "Never leave a blank."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Which tool?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "You see",
+       "Use"
+      ],
+      "rows": [
+       [
+        "a source",
+        "WHO · WHEN · WHY · AUDIENCE · CLAIM · EVIDENCE"
+       ],
+       [
+        "a chart",
+        "title → variables → scale → compare → conclude"
+       ],
+       [
+        "a map",
+        "title, key, compass, scale, labels"
+       ],
+       [
+        "history",
+        "CAUSE → EVENT → EFFECT"
+       ],
+       [
+        "economics",
+        "name the idea, apply the rule"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "The error log",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Question",
+       "Answer"
+      ],
+      "rows": [
+       [
+        "What skill was tested?",
+        "e.g. federalism"
+       ],
+       [
+        "Why was I wrong?",
+        "skill · misread · trap · time · math"
+       ],
+       [
+        "What will I do next time?",
+        "one strategy"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Five reasons for errors",
+   "blocks": [
+    {
+     "list": [
+      "I did not know the skill.",
+      "I misread the question.",
+      "I fell for a trap answer.",
+      "I ran out of time.",
+      "I made a calculation mistake."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common traps",
+   "blocks": [
+    {
+     "mistake": "Extreme words: always, never, only, all."
+    },
+    {
+     "mistake": "Cause from a chart: caused, led to, because of."
+    },
+    {
+     "mistake": "Your own knowledge instead of the source."
+    }
+   ]
+  },
+  {
+   "h": "Remember",
+   "blocks": [
+    {
+     "remember": "A mistake in practice is a point you can win on test day."
+    }
+   ]
+  },
+  {
+   "h": "Now it is your turn",
+   "blocks": [
+    {
+     "flow": [
+      "Reviewer",
+      "Workbook",
+      "Practice test",
+      "Checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "h": "Thank you!",
+   "sub": "See you in Session 11: Targeted Review & Mixed Practice II."
+  }
+ ],
+ "reviewer": [
+  {
+   "h": "Why a practice test now?",
+   "blocks": [
+    {
+     "p": "You have studied every part of the Social Studies test: civics (Sessions 2–3), history (4), economics (5), geography (6), sources (7), reasoning (8) and data (9). Now you practise them **mixed together**, under a clock, the way they come on the test."
+    },
+    {
+     "table": {
+      "head": [
+       "Today's practice test",
+       ""
+      ],
+      "rows": [
+       [
+        "Part 1",
+        "18 questions, 35 minutes"
+       ],
+       [
+        "Pause",
+        "5 minutes"
+       ],
+       [
+        "Part 2",
+        "17 questions, 35 minutes"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "The real GED® Social Studies test is one 70-minute section with no break. The pause today is only for practice."
+    }
+   ]
+  },
+  {
+   "h": "1 · Choose the right tool",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "When you see…",
+       "Use…",
+       "From"
+      ],
+      "rows": [
+       [
+        "any question",
+        "READ → IDENTIFY → REASON → ANSWER",
+        "Session 1"
+       ],
+       [
+        "a civics scenario",
+        "Which branch or level? Is it a check or a right?",
+        "Sessions 2–3"
+       ],
+       [
+        "a history passage or timeline",
+        "CAUSE → EVENT → EFFECT · EVENT → CHANGE → CONSEQUENCE",
+        "Session 4"
+       ],
+       [
+        "an economics scenario",
+        "name the idea (supply? demand? inflation?), apply the rule",
+        "Session 5"
+       ],
+       [
+        "a map",
+        "title, key, compass, scale, labels",
+        "Session 6"
+       ],
+       [
+        "a source",
+        "author, audience, purpose, context, claim, evidence, bias",
+        "Session 7"
+       ],
+       [
+        "a claim",
+        "relevant · enough · reliable; after is not because",
+        "Session 8"
+       ],
+       [
+        "a chart",
+        "title → variables → scale → compare → interpret → conclude",
+        "Session 9"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "2 · Pacing",
+   "blocks": [
+    {
+     "list": [
+      "About **2 minutes** per question.",
+      "Read the **question first**, then the source.",
+      "On charts and maps, do the **checks first** (title, key, scale).",
+      "If you are stuck after about 2 minutes, choose your best answer and move on.",
+      "**Never leave a blank.** A blank is always wrong."
+     ]
+    },
+    {
+     "remember": "Each part has its own clock. When a part ends, you cannot go back to it."
+    }
+   ]
+  },
+  {
+   "h": "3 · The error log",
+   "blocks": [
+    {
+     "p": "After the test, you see your score, your skills (✓ strong or ! practise) and the numbers of the questions you got wrong. You do not see the answers, so you can take the test again. For each wrong question, fill in your **error log**:"
+    },
+    {
+     "table": {
+      "head": [
+       "Question",
+       "Example"
+      ],
+      "rows": [
+       [
+        "What skill was tested?",
+        "Federalism"
+       ],
+       [
+        "Why was I wrong?",
+        "I fell for a trap answer (“always”)."
+       ],
+       [
+        "What is my next strategy?",
+        "Cross out extreme words before I choose."
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Reason",
+       "Fix"
+      ],
+      "rows": [
+       [
+        "I did not know the skill",
+        "Review that session's reviewer and redo its workbook."
+       ],
+       [
+        "I misread the question",
+        "Underline NOT, BEST, MOST LIKELY, ACCORDING TO."
+       ],
+       [
+        "I fell for a trap answer",
+        "Predict first. Cross out extreme and off-topic answers."
+       ],
+       [
+        "I ran out of time",
+        "Move on after about 2 minutes; come back if time allows."
+       ],
+       [
+        "I made a calculation mistake",
+        "Use the calculator and check the units."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "4 · Where to review each skill",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Skill in your results",
+       "Review"
+      ],
+      "rows": [
+       [
+        "separation of powers, checks and balances, federalism, founding ideas, amendments",
+        "Session 2"
+       ],
+       [
+        "branches, bill to law, rights, clauses, elections, citizenship",
+        "Session 3"
+       ],
+       [
+        "eras, Civil War, Reconstruction, industrialization, 20th century",
+        "Session 4"
+       ],
+       [
+        "supply and demand, opportunity cost, inflation, fiscal policy",
+        "Session 5"
+       ],
+       [
+        "maps, density, migration, human-environment",
+        "Session 6"
+       ],
+       [
+        "sources, bias",
+        "Session 7"
+       ],
+       [
+        "reasoning, correlation, cause and effect",
+        "Session 8"
+       ],
+       [
+        "charts, statistics, civics data",
+        "Session 9"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "practice test",
+   "a test in the same style as the real one, for practice"
+  ],
+  [
+   "error log",
+   "a record of each mistake: the skill, the reason and the next strategy"
+  ],
+  [
+   "pacing",
+   "using time well, about 2 minutes per question"
+  ],
+  [
+   "trap answer",
+   "an option made to look right"
+  ],
+  [
+   "extreme words",
+   "always, never, only, all: often signs of a wrong answer"
+  ],
+  [
+   "strategy",
+   "a method you use to answer a question"
+  ],
+  [
+   "mixed practice",
+   "questions from different topics together"
+  ],
+  [
+   "skill",
+   "one ability the test measures"
+  ]
+ ],
+ "workbook": [
+  {
+   "level": "easy",
+   "skill": "Choosing a tool",
+   "type": "drag",
+   "q": "Which tool fits each question?",
+   "items": [
+    "a bar graph of unemployment",
+    "a 1912 newspaper editorial",
+    "a map of rainfall",
+    "a scenario about a veto"
+   ],
+   "targets": [
+    "Data Strategy",
+    "Source questions (who, why, bias)",
+    "Five-part map check",
+    "Branch / check or right?"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each kind of stimulus has its own tool."
+  },
+  {
+   "level": "easy",
+   "skill": "Pacing",
+   "type": "mc",
+   "q": "About how long should you spend on one question?",
+   "options": [
+    "about 2 minutes",
+    "10 seconds",
+    "10 minutes",
+    "as long as it takes"
+   ],
+   "answer": 0,
+   "why": "70 minutes for about 35 questions is about 2 minutes each."
+  },
+  {
+   "level": "easy",
+   "skill": "Error log",
+   "type": "drag",
+   "q": "Which reason caused each error?",
+   "items": [
+    "I did not know what federalism means.",
+    "I missed the word NOT.",
+    "I chose an answer with “always”.",
+    "I guessed the last four questions."
+   ],
+   "targets": [
+    "I did not know the skill",
+    "I misread the question",
+    "I fell for a trap answer",
+    "I ran out of time"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Naming the reason tells you the fix."
+  },
+  {
+   "level": "guided",
+   "skill": "Error log",
+   "type": "drag",
+   "q": "Match the reason to the fix.",
+   "items": [
+    "I did not know the skill",
+    "I misread the question",
+    "I fell for a trap answer",
+    "I made a calculation mistake"
+   ],
+   "targets": [
+    "Review the session and redo the workbook",
+    "Underline key words like NOT and BEST",
+    "Predict first, then cross out extreme answers",
+    "Use the calculator and check units"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Each reason has its own fix."
+  },
+  {
+   "level": "guided",
+   "skill": "Study plan",
+   "type": "drag",
+   "q": "Which session reviews each skill?",
+   "items": [
+    "checks and balances",
+    "supply and demand",
+    "population density",
+    "bias in a source"
+   ],
+   "targets": [
+    "Session 2–3",
+    "Session 5",
+    "Session 6",
+    "Session 7"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Your skill results tell you where to go back."
+  },
+  {
+   "level": "guided",
+   "skill": "Traps",
+   "type": "mc",
+   "q": "Which answer is most likely a trap?",
+   "options": [
+    "The law protected some workers.",
+    "The law was passed in 1938.",
+    "The law set a minimum wage.",
+    "The law always protected every citizen in every state."
+   ],
+   "answer": 3,
+   "why": "“Always” and “every” are extreme words."
+  },
+  {
+   "level": "application",
+   "skill": "Error log",
+   "type": "mc",
+   "q": "A student got most questions right in Part 1 but missed the last six in Part 2. What is the most likely reason?",
+   "options": [
+    "not knowing any civics",
+    "misreading every question",
+    "running out of time",
+    "the questions were wrong"
+   ],
+   "answer": 2,
+   "why": "Errors bunched at the end of a timed part point to pacing."
+  },
+  {
+   "level": "application",
+   "skill": "Error log",
+   "type": "mc",
+   "q": "Which error-log strategy is the most useful?",
+   "options": [
+    "Next time I will check the chart's scale before comparing bars.",
+    "I will try harder.",
+    "Social Studies is hard.",
+    "I will guess more."
+   ],
+   "answer": 0,
+   "why": "A good strategy is specific: what you will do and when."
+  },
+  {
+   "level": "application",
+   "skill": "Traps",
+   "type": "mc",
+   "q": "A question asks, “According to the passage, …”. What should you use?",
+   "options": [
+    "what you remember from school",
+    "only what the passage says",
+    "the longest answer",
+    "your opinion"
+   ],
+   "answer": 1,
+   "why": "“According to the passage” means the answer must be in the passage."
+  },
+  {
+   "level": "challenge",
+   "skill": "Reasoning",
+   "type": "mc",
+   "q": "Two answer choices both look true. What is the best next step?",
+   "options": [
+    "Find the words in the source that prove one of them.",
+    "Choose the longer one.",
+    "Choose the first one.",
+    "Leave it blank."
+   ],
+   "answer": 0,
+   "why": "The correct answer is the one the source supports."
+  },
+  {
+   "level": "challenge",
+   "skill": "Pacing",
+   "type": "mc",
+   "q": "You have 6 minutes left and 5 questions unanswered. What is best?",
+   "options": [
+    "Answer the quick ones first, then make your best choice on the rest.",
+    "Spend all 6 minutes on one question.",
+    "Leave them blank.",
+    "Restart the test."
+   ],
+   "answer": 0,
+   "why": "A blank is always wrong. Use the time to answer every question."
+  },
+  {
+   "level": "challenge",
+   "skill": "Study plan",
+   "type": "drag",
+   "q": "Put a good review routine in order.",
+   "items": [
+    "Look at the skills marked “practise”.",
+    "Fill in the error log.",
+    "Review those sessions.",
+    "Take the next practice test."
+   ],
+   "targets": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Find the weak skills, understand why, review, then test again."
+  }
+ ],
+ "checklist": [
+  "take a mixed practice test under a clock",
+  "choose the right tool for a source, a chart, a map or a scenario",
+  "keep about 2 minutes per question and answer every question",
+  "fill in an error log for every wrong question",
+  "name the reason for each error and a specific next strategy",
+  "find the session to review for each weak skill"
+ ]
+}
